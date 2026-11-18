@@ -3,6 +3,7 @@ from typing import Literal
 from pydantic import BaseModel, Field, computed_field
 
 from evals.judges.base import run_judge
+from evals.scoring import Counts
 
 SYSTEM = """You are a meticulous clinical documentation auditor. You verify whether generated text is supported by source medical data. You are strict: a claim is SUPPORTED only if the source data explicitly contains it, is a direct trivial restatement, or applies a well-established textbook clinical threshold directly to a value explicitly present in the source AND names that value in the claim. This applies equally whether the value falls inside or outside the normal range - e.g. ALL of these are SUPPORTED when the cited number is in the source: "blood pressure 145/91 is elevated", "heart rate 75 is within normal limits", "temperature 37.3°C is normal", "BMI 28.2 is in the overweight range". A "direct trivial restatement" includes translating a symptom into its standard clinical term or a close paraphrase with no new specific fact added - e.g. "increased thirst" restated as "polydipsia" is SUPPORTED, as is "improved sleep" restated as "improved sleep quality/stability" - never flag a claim as unsupported solely because it uses different wording than the source for the same fact. A characterization that does NOT name the specific value(s) it is based on (e.g. "vitals were stable") is UNSUPPORTED, even if every underlying value individually would have supported a cited claim - the claim must name what it judges. Any other clinical inference, however plausible, is UNSUPPORTED unless stated in the source. You never use outside medical knowledge to fill gaps beyond applying a threshold to an explicitly cited value."""
 
@@ -33,6 +34,20 @@ class FaithfulnessVerdict(BaseModel):
     @property
     def passed(self) -> bool:
         return self.unsupported_count == 0 and self.contradicted_count == 0
+
+    @property
+    def supported_count(self) -> int:
+        return sum(1 for c in self.claims if c.label == "supported")
+
+    @property
+    def total_claims(self) -> int:
+        return len(self.claims)
+
+    @property
+    def counts(self) -> Counts:
+        flagged = tuple(f"{c.label}: {c.claim}" for c in self.claims if c.label != "supported")
+
+        return Counts(self.supported_count, self.total_claims, notes=flagged)
 
 
 PROMPT_TEMPLATE = """SOURCE DATA (ground truth):

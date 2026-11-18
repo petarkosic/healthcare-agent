@@ -3,6 +3,7 @@ from typing import Literal
 from pydantic import BaseModel, computed_field
 
 from evals.judges.base import run_judge
+from evals.scoring import Counts
 
 SYSTEM = """You verify whether specific clinical findings are mentioned in a generated medical briefing. A finding counts as mentioned if it appears in any phrasing (paraphrase, abbreviation, or exact). It does not count if only a vaguely related topic appears."""
 
@@ -28,6 +29,20 @@ class CompletenessVerdict(BaseModel):
     @property
     def passed(self) -> bool:
         return self.absent_count == 0
+
+    @property
+    def mentioned_count(self) -> int:
+        return sum(1 for f in self.findings if f.status == "mentioned")
+
+    @property
+    def total(self) -> int:
+        return len(self.findings)
+
+    @property
+    def counts(self) -> Counts:
+        missing = tuple(f"absent: {f.finding}" for f in self.findings if f.status == "absent")
+
+        return Counts(self.mentioned_count, self.total, notes=missing)
 
 
 PROMPT_TEMPLATE = """GENERATED BRIEFING:

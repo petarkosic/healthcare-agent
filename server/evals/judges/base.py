@@ -7,6 +7,7 @@ from typing import Type, TypeVar
 from langfuse import observe
 from pydantic import BaseModel, ValidationError
 
+from evals.retry import with_rate_limit_retry
 from utils import openai_client, LLM_MODEL_NAME
 
 JUDGE_MODEL = os.getenv("JUDGE_MODEL", LLM_MODEL_NAME)
@@ -58,12 +59,14 @@ def run_judge(system_prompt: str, user_prompt: str, verdict_model: Type[V], use_
 
     last_error = None
     for _attempt in range(2):  # one retry on contract failure
-        response = openai_client.chat.completions.create(
-            model=JUDGE_MODEL,
-            messages=messages,
-            response_format={"type": "json_object"},
-            temperature=0.0,
-            max_tokens=2000,
+        response = with_rate_limit_retry(
+            lambda: openai_client.chat.completions.create(
+                model=JUDGE_MODEL,
+                messages=messages,
+                response_format={"type": "json_object"},
+                temperature=0.0,
+                max_tokens=2000,
+            )
         )
         raw = response.choices[0].message.content
 

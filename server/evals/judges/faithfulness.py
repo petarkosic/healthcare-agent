@@ -72,7 +72,8 @@ Ignore: formatting, hedging language, generic advice with no factual content ("c
 vague overall-assessment statements with no new specific fact ("doing well", "positive clinical
 progress", "stable overall"), and clinical judgment or recommendation statements that assert no new
 fact about the patient ("treatment is indicated", "needs intensified control", "transition to a
-different drug class") - these are judgment calls / actions, not factual claims, even when
+different drug class", "does not call for medication changes", "no change is needed", "no action is
+required") - these are judgment calls / actions, not factual claims, even when
 unaccompanied by a cited value. Judge facts only.
 
 Return JSON: {{"claims": [{{"claim": str, "label": str, "evidence": str}}]}}

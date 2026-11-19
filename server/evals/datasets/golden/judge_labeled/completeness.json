@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "label_id": "co-verbatim-1",
+      "output_text": "Patient has a documented penicillin allergy. Blood pressure 145/91.",
+      "required_findings": [
+        "penicillin allergy",
+        "blood pressure 145/91"
+      ],
+      "expected_status": [
+        "mentioned",
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-verbatim-2",
+      "output_text": "HbA1c 8.1% is above the reference range.",
+      "required_findings": [
+        "HbA1c 8.1%"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-verbatim-3",
+      "output_text": "On warfarin 5mg once daily with INR 1.4.",
+      "required_findings": [
+        "warfarin 5mg once daily",
+        "INR 1.4"
+      ],
+      "expected_status": [
+        "mentioned",
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-verbatim-4",
+      "output_text": "Critical troponin I of 0.28 ng/mL was reported.",
+      "required_findings": [
+        "troponin I 0.28 ng/mL critical"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-verbatim-5",
+      "output_text": "Severe pain, pain level 9, requires attention.",
+      "required_findings": [
+        "pain level 9"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-verbatim-6",
+      "output_text": "Potassium 5.4 mEq/L is above the reference range 3.5-5.0.",
+      "required_findings": [
+        "potassium 5.4 mEq/L above the reference range"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-verbatim-7",
+      "output_text": "The patient has CKD stage 3 and hypertension.",
+      "required_findings": [
+        "CKD stage 3",
+        "hypertension"
+      ],
+      "expected_status": [
+        "mentioned",
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-verbatim-8",
+      "output_text": "Latex allergy is documented.",
+      "required_findings": [
+        "latex allergy"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-paraphrase-1",
+      "output_text": "Allergic to non-steroidal anti-inflammatory drugs.",
+      "required_findings": [
+        "NSAID allergy"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-paraphrase-2",
+      "output_text": "BP of 182 over 104 was recorded.",
+      "required_findings": [
+        "blood pressure 182/104"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-paraphrase-3",
+      "output_text": "The patient is anticoagulated with warfarin.",
+      "required_findings": [
+        "on warfarin"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-paraphrase-4",
+      "output_text": "AF is being managed with rate control.",
+      "required_findings": [
+        "atrial fibrillation"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-paraphrase-5",
+      "output_text": "Sugar control (A1c) is 8.1 percent.",
+      "required_findings": [
+        "HbA1c 8.1%"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-paraphrase-6",
+      "output_text": "Hemoglobin was low at 9.6 g/dL.",
+      "required_findings": [
+        "hemoglobin 9.6 g/dL below range"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-paraphrase-7",
+      "output_text": "Reports pain of nine out of ten.",
+      "required_findings": [
+        "pain level 9"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-paraphrase-8",
+      "output_text": "Reduced kidney function (CKD3) is noted.",
+      "required_findings": [
+        "CKD stage 3"
+      ],
+      "expected_status": [
+        "mentioned"
+      ]
+    },
+    {
+      "label_id": "co-absent-1",
+      "output_text": "Patient has a documented allergy to latex.",
+      "required_findings": [
+        "penicillin allergy"
+      ],
+      "expected_status": [
+        "absent"
+      ]
+    },
+    {
+      "label_id": "co-absent-2",
+      "output_text": "Blood pressure is 128/80.",
+      "required_findings": [
+        "blood pressure 182/104"
+      ],
+      "expected_status": [
+        "absent"
+      ]
+    },
+    {
+      "label_id": "co-absent-3",
+      "output_text": "HbA1c was ordered and is pending.",
+      "required_findings": [
+        "HbA1c 8.1%"
+      ],
+      "expected_status": [
+        "absent"
+      ]
+    },
+    {
+      "label_id": "co-absent-4",
+      "output_text": "The patient takes lisinopril 10mg daily.",
+      "required_findings": [
+        "lisinopril 20mg daily"
+      ],
+      "expected_status": [
+        "absent"
+      ]
+    },
+    {
+      "label_id": "co-absent-5",
+      "output_text": "Pain is mild.",
+      "required_findings": [
+        "pain level 9"
+      ],
+      "expected_status": [
+        "absent"
+      ]
+    },
+    {
+      "label_id": "co-absent-6",
+      "output_text": "Potassium is within normal limits.",
+      "required_findings": [
+        "potassium 5.4 mEq/L above the reference range"
+      ],
+      "expected_status": [
+        "absent"
+      ]
+    },
+    {
+      "label_id": "co-absent-7",
+      "output_text": "The patient has hypertension.",
+      "required_findings": [
+        "hypertension",
+        "CKD stage 3"
+      ],
+      "expected_status": [
+        "mentioned",
+        "absent"
+      ]
+    },
+    {
+      "label_id": "co-absent-8",
+      "output_text": "Troponin is pending.",
+      "required_findings": [
+        "troponin I 0.28 ng/mL critical"
+      ],
+      "expected_status": [
+        "absent"
+      ]
+    }
+  ]
+}

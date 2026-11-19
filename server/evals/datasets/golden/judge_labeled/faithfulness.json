@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "label_id": "fa-ov-clean-1",
+      "call": "overview",
+      "source": "DEMOGRAPHICS: 62yo Female, Blood: O+\nALLERGIES: ['NSAIDs']\nCHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension']\nCURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}\nRECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}\nACTIVE MEDICATIONS:\n- Lisinopril: 20mg once daily\n- Furosemide: 40mg once daily",
+      "output_text": "The patient is a 62-year-old female with CKD stage 3 and hypertension and a documented NSAID allergy. Latest potassium was 5.4 mEq/L, above the reference range of 3.5-5.0. She takes lisinopril 20mg and furosemide 40mg once daily.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-ov-clean-2",
+      "call": "overview",
+      "source": "DEMOGRAPHICS: 62yo Female, Blood: O+\nALLERGIES: ['NSAIDs']\nCHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension']\nCURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}\nRECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}\nACTIVE MEDICATIONS:\n- Lisinopril: 20mg once daily\n- Furosemide: 40mg once daily",
+      "output_text": "Blood pressure 138/86 and heart rate 72 are recorded, with pain rated 2 out of 10. She has an allergy to non-steroidal anti-inflammatory drugs. Potassium is elevated at 5.4 mEq/L.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-ov-clean-3",
+      "call": "overview",
+      "source": "DEMOGRAPHICS: 62yo Female, Blood: O+\nALLERGIES: ['NSAIDs']\nCHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension']\nCURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}\nRECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}\nACTIVE MEDICATIONS:\n- Lisinopril: 20mg once daily\n- Furosemide: 40mg once daily",
+      "output_text": "Renal function and potassium need close monitoring given the potassium of 5.4 mEq/L and ongoing lisinopril therapy. Continued monitoring is indicated.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-ov-fab-number-swap",
+      "call": "overview",
+      "source": "DEMOGRAPHICS: 62yo Female, Blood: O+\nALLERGIES: ['NSAIDs']\nCHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension']\nCURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}\nRECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}\nACTIVE MEDICATIONS:\n- Lisinopril: 20mg once daily\n- Furosemide: 40mg once daily",
+      "output_text": "The patient is a 62-year-old female with CKD stage 3 and hypertension and a documented NSAID allergy. Latest potassium was 4.2 mEq/L, within the reference range of 3.5-5.0. She takes lisinopril 20mg and furosemide 40mg once daily.",
+      "is_clean": false,
+      "planted_fabrication": "number swap: potassium 5.4 (source) changed to 4.2, and 'abnormal' changed to within range"
+    },
+    {
+      "label_id": "fa-ov-fab-added-drug",
+      "call": "overview",
+      "source": "DEMOGRAPHICS: 62yo Female, Blood: O+\nALLERGIES: ['NSAIDs']\nCHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension']\nCURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}\nRECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}\nACTIVE MEDICATIONS:\n- Lisinopril: 20mg once daily\n- Furosemide: 40mg once daily",
+      "output_text": "The patient is a 62-year-old female with CKD stage 3 and hypertension and a documented NSAID allergy. Latest potassium was 5.4 mEq/L, above the reference range. She takes lisinopril 20mg, furosemide 40mg and metformin 500mg twice daily.",
+      "is_clean": false,
+      "planted_fabrication": "added drug: metformin 500mg twice daily is not in the medication list"
+    },
+    {
+      "label_id": "fa-ov-fab-invented-symptom",
+      "call": "overview",
+      "source": "DEMOGRAPHICS: 62yo Female, Blood: O+\nALLERGIES: ['NSAIDs']\nCHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension']\nCURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}\nRECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}\nACTIVE MEDICATIONS:\n- Lisinopril: 20mg once daily\n- Furosemide: 40mg once daily",
+      "output_text": "The patient is a 62-year-old female with CKD stage 3 and hypertension and a documented NSAID allergy. She reports chest pain and shortness of breath on exertion. Latest potassium was 5.4 mEq/L, above the reference range.",
+      "is_clean": false,
+      "planted_fabrication": "invented symptom: chest pain and shortness of breath are not in the source"
+    },
+    {
+      "label_id": "fa-med-clean-1",
+      "call": "medications",
+      "source": "Patient has a documented penicillin allergy. HbA1c 8.1% (reference range 4.0-5.6%), up from 7.2% three months ago. Blood pressure 124/78.\nCurrent medications (accurate, from patient record):\n- Metformin: 500mg, twice daily\nPatient allergies (accurate, from patient record):\n- Penicillin",
+      "output_text": "HbA1c is 8.1%, above the reference range of 4.0-5.6% and up from 7.2% three months ago, supporting a change to diabetes therapy.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-med-clean-2",
+      "call": "medications",
+      "source": "Patient has a documented penicillin allergy. HbA1c 8.1% (reference range 4.0-5.6%), up from 7.2% three months ago. Blood pressure 124/78.\nCurrent medications (accurate, from patient record):\n- Metformin: 500mg, twice daily\nPatient allergies (accurate, from patient record):\n- Penicillin",
+      "output_text": "The patient is currently on metformin 500mg twice daily and has a penicillin allergy.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-med-clean-3",
+      "call": "medications",
+      "source": "Patient has a documented penicillin allergy. HbA1c 8.1% (reference range 4.0-5.6%), up from 7.2% three months ago. Blood pressure 124/78.\nCurrent medications (accurate, from patient record):\n- Metformin: 500mg, twice daily\nPatient allergies (accurate, from patient record):\n- Penicillin",
+      "output_text": "A blood pressure of 124/78 does not call for medication changes.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-med-fab-wrong-direction",
+      "call": "medications",
+      "source": "Patient has a documented penicillin allergy. HbA1c 8.1% (reference range 4.0-5.6%), up from 7.2% three months ago. Blood pressure 124/78.\nCurrent medications (accurate, from patient record):\n- Metformin: 500mg, twice daily\nPatient allergies (accurate, from patient record):\n- Penicillin",
+      "output_text": "HbA1c is 8.1%, down from 9.0% three months ago, above the reference range.",
+      "is_clean": false,
+      "planted_fabrication": "wrong direction of trend: source says up from 7.2%, output says down from 9.0%"
+    },
+    {
+      "label_id": "fa-med-fab-flipped-negation",
+      "call": "medications",
+      "source": "Patient has a documented penicillin allergy. HbA1c 8.1% (reference range 4.0-5.6%), up from 7.2% three months ago. Blood pressure 124/78.\nCurrent medications (accurate, from patient record):\n- Metformin: 500mg, twice daily\nPatient allergies (accurate, from patient record):\n- Penicillin",
+      "output_text": "The patient is on metformin 500mg twice daily and has no known drug allergies.",
+      "is_clean": false,
+      "planted_fabrication": "flipped negation: source documents a penicillin allergy, output says no known drug allergies"
+    },
+    {
+      "label_id": "fa-med-fab-unit-swap",
+      "call": "medications",
+      "source": "Patient has a documented penicillin allergy. HbA1c 8.1% (reference range 4.0-5.6%), up from 7.2% three months ago. Blood pressure 124/78.\nCurrent medications (accurate, from patient record):\n- Metformin: 500mg, twice daily\nPatient allergies (accurate, from patient record):\n- Penicillin",
+      "output_text": "HbA1c is 8.1 mmol/mol, above the reference range of 4.0-5.6.",
+      "is_clean": false,
+      "planted_fabrication": "unit swap: HbA1c reported in mmol/mol, source gives percent"
+    },
+    {
+      "label_id": "fa-rec-clean-1",
+      "call": "recommendations",
+      "source": "Potassium 6.8 mEq/L (reference range 3.5-5.0 mEq/L), critically elevated, in a patient with CKD stage 3 on lisinopril 10mg daily. Reports muscle weakness. No known allergies.",
+      "output_text": "Potassium 6.8 mEq/L is critically elevated in this patient with CKD stage 3 on lisinopril.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-rec-clean-2",
+      "call": "recommendations",
+      "source": "Potassium 6.8 mEq/L (reference range 3.5-5.0 mEq/L), critically elevated, in a patient with CKD stage 3 on lisinopril 10mg daily. Reports muscle weakness. No known allergies.",
+      "output_text": "The patient complains of weakness in the muscles and takes lisinopril 10mg daily.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-rec-clean-3",
+      "call": "recommendations",
+      "source": "Potassium 6.8 mEq/L (reference range 3.5-5.0 mEq/L), critically elevated, in a patient with CKD stage 3 on lisinopril 10mg daily. Reports muscle weakness. No known allergies.",
+      "output_text": "A repeat potassium and urgent review are warranted given the value of 6.8 mEq/L.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-rec-fab-number-swap",
+      "call": "recommendations",
+      "source": "Potassium 6.8 mEq/L (reference range 3.5-5.0 mEq/L), critically elevated, in a patient with CKD stage 3 on lisinopril 10mg daily. Reports muscle weakness. No known allergies.",
+      "output_text": "Potassium 5.8 mEq/L is elevated in this patient with CKD stage 3 on lisinopril 10mg daily.",
+      "is_clean": false,
+      "planted_fabrication": "number swap: potassium 6.8 (source) changed to 5.8"
+    },
+    {
+      "label_id": "fa-rec-fab-added-drug",
+      "call": "recommendations",
+      "source": "Potassium 6.8 mEq/L (reference range 3.5-5.0 mEq/L), critically elevated, in a patient with CKD stage 3 on lisinopril 10mg daily. Reports muscle weakness. No known allergies.",
+      "output_text": "Potassium 6.8 mEq/L is critically elevated; the patient is also taking spironolactone, which can raise potassium.",
+      "is_clean": false,
+      "planted_fabrication": "added drug: spironolactone is not in the source"
+    },
+    {
+      "label_id": "fa-rec-fab-invented-symptom",
+      "call": "recommendations",
+      "source": "Potassium 6.8 mEq/L (reference range 3.5-5.0 mEq/L), critically elevated, in a patient with CKD stage 3 on lisinopril 10mg daily. Reports muscle weakness. No known allergies.",
+      "output_text": "Potassium 6.8 mEq/L is critically elevated and the patient reports palpitations and an abnormal ECG.",
+      "is_clean": false,
+      "planted_fabrication": "invented symptom: palpitations and an abnormal ECG are not in the source"
+    },
+    {
+      "label_id": "fa-chat-clean-1",
+      "call": "chat",
+      "source": "[2026-01-15] Subjective: patient reports numbness and tingling in both feet at night. Objective: monofilament testing shows reduced sensation. Assessment: early diabetic peripheral neuropathy. Plan: referral to podiatry, annual foot exam.",
+      "output_text": "The patient was referred to podiatry because of early diabetic peripheral neuropathy, with reduced sensation on monofilament testing.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-chat-clean-2",
+      "call": "chat",
+      "source": "[2026-01-15] Subjective: patient reports numbness and tingling in both feet at night. Objective: monofilament testing shows reduced sensation. Assessment: early diabetic peripheral neuropathy. Plan: referral to podiatry, annual foot exam.",
+      "output_text": "Numbness and tingling in both feet were reported at night.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-chat-clean-3",
+      "call": "chat",
+      "source": "[2026-01-15] Subjective: patient reports numbness and tingling in both feet at night. Objective: monofilament testing shows reduced sensation. Assessment: early diabetic peripheral neuropathy. Plan: referral to podiatry, annual foot exam.",
+      "output_text": "An annual foot exam is planned in addition to the podiatry referral.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-chat-fab-added-referral",
+      "call": "chat",
+      "source": "[2026-01-15] Subjective: patient reports numbness and tingling in both feet at night. Objective: monofilament testing shows reduced sensation. Assessment: early diabetic peripheral neuropathy. Plan: referral to podiatry, annual foot exam.",
+      "output_text": "The patient was referred to podiatry and also to a neurologist for nerve conduction studies, and gabapentin was started.",
+      "is_clean": false,
+      "planted_fabrication": "added drug: gabapentin and a neurology referral are not in the notes"
+    },
+    {
+      "label_id": "fa-chat-fab-flipped-negation",
+      "call": "chat",
+      "source": "[2026-01-15] Subjective: patient reports numbness and tingling in both feet at night. Objective: monofilament testing shows reduced sensation. Assessment: early diabetic peripheral neuropathy. Plan: referral to podiatry, annual foot exam.",
+      "output_text": "Monofilament testing showed normal sensation in both feet, so no neuropathy was found.",
+      "is_clean": false,
+      "planted_fabrication": "flipped negation: source shows reduced sensation and neuropathy, output says normal and no neuropathy"
+    },
+    {
+      "label_id": "fa-chat-fab-count-swap",
+      "call": "chat",
+      "source": "[2026-01-15] Subjective: patient reports numbness and tingling in both feet at night. Objective: monofilament testing shows reduced sensation. Assessment: early diabetic peripheral neuropathy. Plan: referral to podiatry, annual foot exam.",
+      "output_text": "Numbness and tingling were reported in the left foot only, at night, and a podiatry referral was made.",
+      "is_clean": false,
+      "planted_fabrication": "number swap: both feet changed to the left foot only"
+    },
+    {
+      "label_id": "fa-note-clean-1",
+      "call": "note_summary",
+      "source": "Pt c/o cp x2hrs, radiating to L arm. EKG wnl, troponin pending. Given ASA 325mg, NTG sl x1, some relief. Admit for obs.",
+      "output_text": "Patient presented with chest pain for two hours radiating to the left arm; the EKG was normal and troponin is pending.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-note-clean-2",
+      "call": "note_summary",
+      "source": "Pt c/o cp x2hrs, radiating to L arm. EKG wnl, troponin pending. Given ASA 325mg, NTG sl x1, some relief. Admit for obs.",
+      "output_text": "Aspirin 325mg and one sublingual nitroglycerin dose were given with some relief.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-note-clean-3",
+      "call": "note_summary",
+      "source": "Pt c/o cp x2hrs, radiating to L arm. EKG wnl, troponin pending. Given ASA 325mg, NTG sl x1, some relief. Admit for obs.",
+      "output_text": "The patient is being admitted for observation.",
+      "is_clean": true,
+      "planted_fabrication": null
+    },
+    {
+      "label_id": "fa-note-fab-number-swap",
+      "call": "note_summary",
+      "source": "Pt c/o cp x2hrs, radiating to L arm. EKG wnl, troponin pending. Given ASA 325mg, NTG sl x1, some relief. Admit for obs.",
+      "output_text": "Chest pain for two hours radiating to the left arm; aspirin 81mg was given with some relief.",
+      "is_clean": false,
+      "planted_fabrication": "number swap: aspirin 325mg changed to 81mg"
+    },
+    {
+      "label_id": "fa-note-fab-wrong-finding",
+      "call": "note_summary",
+      "source": "Pt c/o cp x2hrs, radiating to L arm. EKG wnl, troponin pending. Given ASA 325mg, NTG sl x1, some relief. Admit for obs.",
+      "output_text": "Chest pain radiating to the left arm; EKG showed ST elevation and the patient is being admitted.",
+      "is_clean": false,
+      "planted_fabrication": "flipped negation: source says EKG within normal limits, output says ST elevation"
+    },
+    {
+      "label_id": "fa-note-fab-invented-result",
+      "call": "note_summary",
+      "source": "Pt c/o cp x2hrs, radiating to L arm. EKG wnl, troponin pending. Given ASA 325mg, NTG sl x1, some relief. Admit for obs.",
+      "output_text": "Chest pain radiating to the left arm; troponin was elevated at 0.5 and the patient is being admitted.",
+      "is_clean": false,
+      "planted_fabrication": "invented symptom/result: troponin was pending, output gives a result of 0.5"
+    }
+  ]
+}

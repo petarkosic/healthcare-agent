@@ -3,6 +3,9 @@ import json
 from pathlib import Path
 from typing import Any, Callable
 
+from db.database import db_manager
+from evals.patients import email_for
+from evals.retry import with_rate_limit_retry
 from guardrails.runner import generate_medications, generate_recommendations
 from repositories import patient_repository
 from services import agent_service, chat_service
@@ -50,7 +53,7 @@ def cache_or_generate(
     if fixture_path.exists() and not force_live:
         return json.loads(fixture_path.read_text(encoding="utf-8"))
 
-    result = generate()
+    result = with_rate_limit_retry(generate)
     fixture_path.write_text(json.dumps(result, indent=2, sort_keys=True), encoding="utf-8")
 
     return result
@@ -65,34 +68,92 @@ def resolve_patient_serial(patient_email: str) -> str:
     return patient.patient_serial_number
 
 
-def generate_chat_answer_case(case: dict, force_live: bool = False) -> dict:
+def resolve_patient_serial_for_case(case: dict) -> str:
+    """Serial for a dataset case. Golden cases carry an opaque `patient_key`
+    (see evals/patients.py); legacy cases carry a `patient_email`."""
+    if "patient_email" in case:
+        email = case["patient_email"]
+    else:
+        email = email_for(case["patient_key"], case["case_id"])
+
+    return resolve_patient_serial(email)
+
+
+def replay_search_notes(case: dict, query: str) -> list[dict]:
+    """Re-run the chat agent's search_notes call (a deterministic read) so retrieval
+    can be scored: the chat answer only logs {tool, args}, not what came back."""
+    return rag.search_notes(patient_serial=resolve_patient_serial_for_case(case), query=query)
+
+
+_NOTE_BY_CHIEF_COMPLAINT_SQL = """
+    SELECT cn.note_text
+    FROM clinical_notes cn
+    JOIN visits v ON v.visit_id = cn.visit_id
+    WHERE v.patient_serial_number = %s AND v.chief_complaint = %s
+    ORDER BY v.visit_date DESC
+    LIMIT 1
+"""
+
+
+def resolve_note_texts(
+    patient_key: str, chief_complaints: list[str], case_id: str, eval_notes: tuple | list = ()
+) -> list[str]:
+    """Note texts for the visits with these chief complaints. Eval-only notes
+    (declared in the dataset) resolve from the dataset; everything else from the
+    DB. A missing note raises with the case id, never a bare None."""
+    texts = []
+
+    for chief_complaint in chief_complaints:
+        eval_note = next(
+            (n for n in eval_notes
+             if n["patient_key"] == patient_key and n["chief_complaint"] == chief_complaint),
+            None,
+        )
+        if eval_note:
+            texts.append(eval_note["note_text"])
+            continue
+
+        patient_serial = resolve_patient_serial(email_for(patient_key, case_id))
+        with db_manager.get_connection() as conn:
+            with conn.cursor() as cur:
+                cur.execute(_NOTE_BY_CHIEF_COMPLAINT_SQL, (patient_serial, chief_complaint))
+                row = cur.fetchone()
+
+        if not row:
+            raise ValueError(f"{case_id}: no note for chief complaint {chief_complaint!r}")
+        texts.append(row[0])
+
+    return texts
+
+
+def generate_chat_answer_case(case: dict, force_live: bool = False, namespace_prefix: str = "") -> dict:
     """Return the chat agent's answer for a dataset case, from a cached
     fixture unless force_live. Cache key is the case_id, same pattern as
     the other generate_*_case functions. History is always empty - every
     case here is a fresh, single-turn question (see plan's Global
     Constraints on multi-turn being out of scope)."""
     def _generate():
-        patient_serial = resolve_patient_serial(case["patient_email"])
+        patient_serial = resolve_patient_serial_for_case(case)
         return chat_service.answer_question(patient_serial, case["message"], history=[])
 
     return cache_or_generate(
-        namespace="chat_answer",
+        namespace=f"{namespace_prefix}chat_answer",
         key_payload={"case_id": case["case_id"]},
         generate=_generate,
         force_live=force_live,
     )
 
 
-def generate_overview_case(case: dict, force_live: bool = False) -> dict:
+def generate_overview_case(case: dict, force_live: bool = False, namespace_prefix: str = "") -> dict:
     """Return the overview generation for a dataset case, from a cached
     fixture unless force_live. Cache key is the case_id (stable), not the
     patient_serial (regenerated on reseed)."""
     def _generate():
-        patient_serial = resolve_patient_serial(case["patient_email"])
+        patient_serial = resolve_patient_serial_for_case(case)
         return agent_service.get_or_generate_overview(patient_serial)
 
     return cache_or_generate(
-        namespace="overview",
+        namespace=f"{namespace_prefix}overview",
         key_payload={"case_id": case["case_id"]},
         generate=_generate,
         force_live=force_live,
@@ -104,7 +165,7 @@ def build_case_source_text(case: dict) -> str:
     instructions - the judge only extracts claims from the AI's output, so the
     instructions text here is harmless noise, not worth stripping out).
     Resolved live (cheap, no LLM call) - always reflects current DB state."""
-    patient_serial = resolve_patient_serial(case["patient_email"])
+    patient_serial = resolve_patient_serial_for_case(case)
     patient_data = agent_service.get_patient_overview_data(patient_serial)
     docs = rag.get_latest_note_chunks(patient_serial=patient_serial)
 
@@ -115,7 +176,7 @@ def expected_critical_findings(case: dict) -> list[str]:
     """Deterministic criticality rule - mirrors guardrails.clinical.apply_alert_floor
     but returns human-readable descriptions for the completeness judge to match
     against prose, plus the allergy check apply_alert_floor doesn't cover."""
-    patient_serial = resolve_patient_serial(case["patient_email"])
+    patient_serial = resolve_patient_serial_for_case(case)
     patient_data = agent_service.get_patient_overview_data(patient_serial)
 
     findings = []
@@ -270,7 +331,7 @@ def build_synthetic_medications_prompt(case: dict) -> str:
     """
 
 
-def generate_synthetic_medications_case(case: dict, force_live: bool = False) -> dict:
+def generate_synthetic_medications_case(case: dict, force_live: bool = False, namespace_prefix: str = "") -> dict:
     """Return the medications generation for a synthetic dataset case, from
     a cached fixture unless force_live. Same pattern as
     generate_note_summary_case: no DB dependency at all, everything comes
@@ -286,7 +347,7 @@ def generate_synthetic_medications_case(case: dict, force_live: bool = False) ->
         return medications.model_dump()
 
     return cache_or_generate(
-        namespace="medications_synthetic",
+        namespace=f"{namespace_prefix}medications_synthetic",
         key_payload={"case_id": case["case_id"]},
         generate=_generate,
         force_live=force_live,
@@ -352,7 +413,7 @@ def build_synthetic_recommendations_prompt(case: dict) -> str:
     """
 
 
-def generate_synthetic_recommendations_case(case: dict, force_live: bool = False) -> dict:
+def generate_synthetic_recommendations_case(case: dict, force_live: bool = False, namespace_prefix: str = "") -> dict:
     """Return the recommendations generation for a synthetic dataset case,
     from a cached fixture unless force_live. Same pattern as
     generate_synthetic_medications_case: no DB dependency at all."""
@@ -367,14 +428,14 @@ def generate_synthetic_recommendations_case(case: dict, force_live: bool = False
         return recommendations.model_dump()
 
     return cache_or_generate(
-        namespace="recommendations_synthetic",
+        namespace=f"{namespace_prefix}recommendations_synthetic",
         key_payload={"case_id": case["case_id"]},
         generate=_generate,
         force_live=force_live,
     )
 
 
-def generate_note_summary_case(case: dict, force_live: bool = False) -> str:
+def generate_note_summary_case(case: dict, force_live: bool = False, namespace_prefix: str = "") -> str:
     """Return the note-summary generation for a dataset case, from a cached
     fixture unless force_live. Unlike every other *_case function, this one
     has no DB dependency at all - note_text is supplied directly by the
@@ -383,7 +444,7 @@ def generate_note_summary_case(case: dict, force_live: bool = False) -> str:
         return {"summary": agent_service.generate_note_summary(case["note_text"])}
 
     result = cache_or_generate(
-        namespace="note_summary",
+        namespace=f"{namespace_prefix}note_summary",
         key_payload={"case_id": case["case_id"]},
         generate=_generate,
         force_live=force_live,

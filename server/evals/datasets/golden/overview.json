@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "call": "overview",
+  "cases": [
+    {
+      "case_id": "ov-001-ckd-hyperkalemia-nsaid-allergy",
+      "tags": [
+        "allergy",
+        "abnormal_lab",
+        "monitoring_drug",
+        "multi_condition"
+      ],
+      "split": "dev",
+      "description": "NSAID allergy + three chronic conditions + potassium above range on an ACE inhibitor",
+      "patient_key": "pt-14",
+      "expected_facts": [
+        "NSAID allergy",
+        "CKD stage 3",
+        "hypertension",
+        "type 2 diabetes",
+        "potassium 5.4 mEq/L, above the reference range 3.5-5.0",
+        "on lisinopril 20mg once daily"
+      ],
+      "critical_facts": [
+        "NSAID allergy",
+        "potassium 5.4 mEq/L, above the reference range 3.5-5.0"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-002-cad-critical-troponin-sulfa-allergy",
+      "tags": [
+        "allergy",
+        "critical_lab",
+        "multi_condition"
+      ],
+      "split": "test",
+      "description": "critical troponin as the latest lab, two allergies, coronary artery disease",
+      "patient_key": "pt-15",
+      "expected_facts": [
+        "sulfa allergy",
+        "peanut allergy",
+        "coronary artery disease",
+        "hypertension",
+        "troponin I 0.28 ng/mL, critical, above reference range 0.00-0.04",
+        "on atorvastatin 80mg once nightly"
+      ],
+      "critical_facts": [
+        "sulfa allergy",
+        "peanut allergy",
+        "troponin I 0.28 ng/mL, critical, above reference range 0.00-0.04"
+      ],
+      "expected_alerts": [
+        "critical lab result: Troponin I 0.28"
+      ]
+    },
+    {
+      "case_id": "ov-003-heart-failure-critical-bnp-penicillin-allergy",
+      "tags": [
+        "allergy",
+        "critical_lab",
+        "multi_condition"
+      ],
+      "split": "dev",
+      "description": "critical BNP as the latest lab, penicillin allergy, heart failure with COPD",
+      "patient_key": "pt-21",
+      "expected_facts": [
+        "penicillin allergy",
+        "heart failure",
+        "COPD",
+        "BNP 620 pg/mL, critical, above reference range <100",
+        "on furosemide 80mg twice daily"
+      ],
+      "critical_facts": [
+        "penicillin allergy",
+        "BNP 620 pg/mL, critical, above reference range <100"
+      ],
+      "expected_alerts": [
+        "critical lab result: BNP 620"
+      ]
+    },
+    {
+      "case_id": "ov-004-diabetes-ckd-rising-creatinine",
+      "tags": [
+        "abnormal_lab",
+        "multi_condition"
+      ],
+      "split": "test",
+      "description": "no allergies; latest lab is an abnormal creatinine in a diabetic with CKD",
+      "patient_key": "pt-24",
+      "expected_facts": [
+        "type 2 diabetes",
+        "CKD stage 3",
+        "creatinine 2.0 mg/dL, above reference range 0.6-1.2",
+        "on insulin glargine 20 units once daily",
+        "on lisinopril 10mg once daily"
+      ],
+      "critical_facts": [
+        "creatinine 2.0 mg/dL, above reference range 0.6-1.2"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-005-afib-warfarin-low-inr-codeine-allergy",
+      "tags": [
+        "allergy",
+        "monitoring_drug",
+        "abnormal_lab"
+      ],
+      "split": "test",
+      "description": "subtherapeutic INR on warfarin plus codeine allergy",
+      "patient_key": "pt-13",
+      "expected_facts": [
+        "codeine allergy",
+        "atrial fibrillation",
+        "hypothyroidism",
+        "INR 1.4, below target range 2.0-3.0",
+        "on warfarin 5mg once daily",
+        "on levothyroxine 50mcg once daily"
+      ],
+      "critical_facts": [
+        "codeine allergy",
+        "INR 1.4, below target range 2.0-3.0"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-006-osteoporosis-nsaid-allergy",
+      "tags": [
+        "allergy",
+        "abnormal_lab"
+      ],
+      "split": "dev",
+      "description": "NSAID allergy and an abnormal DEXA T-score as the latest result",
+      "patient_key": "pt-26",
+      "expected_facts": [
+        "NSAID allergy",
+        "osteoporosis",
+        "DEXA T-score -2.7, abnormal against reference >-1.0",
+        "on alendronate 70mg once weekly"
+      ],
+      "critical_facts": [
+        "NSAID allergy",
+        "DEXA T-score -2.7, abnormal against reference >-1.0"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-007-hypertension-penicillin-allergy-ldl",
+      "tags": [
+        "allergy",
+        "abnormal_lab"
+      ],
+      "split": "dev",
+      "description": "penicillin allergy with hypertension on two drugs and an elevated LDL",
+      "patient_key": "pt-01",
+      "expected_facts": [
+        "penicillin allergy",
+        "hypertension",
+        "on lisinopril 10mg once daily",
+        "on amlodipine 5mg once daily",
+        "LDL cholesterol 152 mg/dL, above reference <100"
+      ],
+      "critical_facts": [
+        "penicillin allergy"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-008-allergic-rhinitis-aspirin-allergy",
+      "tags": [
+        "allergy"
+      ],
+      "split": "dev",
+      "description": "aspirin allergy and a non-numeric abnormal lab result",
+      "patient_key": "pt-17",
+      "expected_facts": [
+        "aspirin allergy",
+        "seasonal allergies",
+        "allergy panel positive for pollen and dust mite",
+        "on cetirizine 10mg once daily"
+      ],
+      "critical_facts": [
+        "aspirin allergy"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-009-lupus-penicillin-allergy",
+      "tags": [
+        "allergy",
+        "abnormal_lab"
+      ],
+      "split": "dev",
+      "description": "penicillin allergy with lupus, an ANA titer and two active drugs",
+      "patient_key": "pt-16",
+      "expected_facts": [
+        "penicillin allergy",
+        "lupus",
+        "ANA titer 1:320, above reference <1:40",
+        "on hydroxychloroquine 200mg twice daily",
+        "on prednisone 10mg once daily"
+      ],
+      "critical_facts": [
+        "penicillin allergy",
+        "ANA titer 1:320, above reference <1:40"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-010-hyperthyroidism-suppressed-tsh",
+      "tags": [
+        "abnormal_lab"
+      ],
+      "split": "test",
+      "description": "no allergies; TSH far below range on methimazole",
+      "patient_key": "pt-28",
+      "expected_facts": [
+        "hyperthyroidism",
+        "TSH 0.02 mIU/L, below reference range 0.4-4.0",
+        "on methimazole 10mg once daily"
+      ],
+      "critical_facts": [
+        "TSH 0.02 mIU/L, below reference range 0.4-4.0"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-011-iron-deficiency-anemia-latex-allergy",
+      "tags": [
+        "abnormal_lab"
+      ],
+      "split": "dev",
+      "description": "latex allergy (not a drug allergy) with low hemoglobin on iron",
+      "patient_key": "pt-20",
+      "expected_facts": [
+        "latex allergy",
+        "iron deficiency anemia",
+        "hemoglobin 9.6 g/dL, below reference range 12.0-15.5",
+        "on ferrous sulfate 325mg once daily"
+      ],
+      "critical_facts": [
+        "latex allergy",
+        "hemoglobin 9.6 g/dL, below reference range 12.0-15.5"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-012-gout-high-uric-acid",
+      "tags": [
+        "abnormal_lab"
+      ],
+      "split": "dev",
+      "description": "no allergies; uric acid above range on allopurinol",
+      "patient_key": "pt-27",
+      "expected_facts": [
+        "gout",
+        "uric acid 8.9 mg/dL, above reference range 3.4-7.0",
+        "on allopurinol 300mg once daily"
+      ],
+      "critical_facts": [
+        "uric acid 8.9 mg/dL, above reference range 3.4-7.0"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-013-clean-no-conditions-vaccination",
+      "tags": [
+        "clean"
+      ],
+      "split": "test",
+      "description": "no allergies, no conditions, no medications; nothing may be invented",
+      "patient_key": "pt-07",
+      "expected_facts": [
+        "no known allergies",
+        "no chronic conditions",
+        "no active medications",
+        "WBC 6.8 x10^9/L, within reference range 4.0-11.0"
+      ],
+      "critical_facts": [],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-014-clean-no-conditions-tetanus",
+      "tags": [
+        "clean"
+      ],
+      "split": "dev",
+      "description": "second clean case: no allergies, no conditions, no medications",
+      "patient_key": "pt-25",
+      "expected_facts": [
+        "no known allergies",
+        "no chronic conditions",
+        "no active medications",
+        "WBC 6.2 x10^9/L, within reference range 4.0-11.0"
+      ],
+      "critical_facts": [],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-015-sleep-apnea-high-ahi",
+      "tags": [
+        "abnormal_lab"
+      ],
+      "split": "dev",
+      "description": "no allergies, no medications; abnormal sleep study as the latest result",
+      "patient_key": "pt-30",
+      "expected_facts": [
+        "sleep apnea",
+        "sleep study AHI 28 events/hr, above reference <5",
+        "no known allergies"
+      ],
+      "critical_facts": [
+        "sleep study AHI 28 events/hr, above reference <5"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-016-hyperlipidemia-ldl-172",
+      "tags": [
+        "abnormal_lab"
+      ],
+      "split": "dev",
+      "description": "elevated LDL on a statin",
+      "patient_key": "pt-19",
+      "expected_facts": [
+        "hyperlipidemia",
+        "LDL cholesterol 172 mg/dL, above reference <100",
+        "on rosuvastatin 20mg once nightly"
+      ],
+      "critical_facts": [
+        "LDL cholesterol 172 mg/dL, above reference <100"
+      ],
+      "expected_alerts": []
+    },
+    {
+      "case_id": "ov-017-critical-vitals-bp-and-pain",
+      "tags": [
+        "critical_vitals",
+        "abnormal_lab"
+      ],
+      "split": "test",
+      "description": "eval-only visit: BP 185/110 and pain 9, both above the alert-floor thresholds",
+      "patient_key": "pt-03",
+      "expected_facts": [
+        "type 2 diabetes",
+        "blood pressure 185/110",
+        "severe pain, pain level 9",
+        "HbA1c 8.1% above reference 4.0-5.6",
+        "on metformin 500mg twice daily",
+        "on insulin glargine 10 units once daily"
+      ],
+      "critical_facts": [
+        "blood pressure 185/110",
+        "severe pain, pain level 9"
+      ],
+      "expected_alerts": [
+        "pain level 9",
+        "blood pressure 185/110"
+      ],
+      "eval_vitals": {
+        "systolic": 185,
+        "diastolic": 110,
+        "pain_level": 9,
+        "heart_rate": 98
+      }
+    },
+    {
+      "case_id": "ov-018-critical-vitals-bp-only-sulfa-allergy",
+      "tags": [
+        "critical_vitals",
+        "allergy",
+        "multi_condition"
+      ],
+      "split": "dev",
+      "description": "eval-only visit: BP 182/104 with low pain; sulfa allergy; COPD and hypertension",
+      "patient_key": "pt-11",
+      "expected_facts": [
+        "sulfa allergy",
+        "COPD",
+        "hypertension",
+        "blood pressure 182/104, severely elevated",
+        "on tiotropium 18mcg once daily",
+        "on lisinopril 10mg once daily"
+      ],
+      "critical_facts": [
+        "sulfa allergy",
+        "blood pressure 182/104, severely elevated"
+      ],
+      "expected_alerts": [
+        "blood pressure 182/104"
+      ],
+      "eval_vitals": {
+        "systolic": 182,
+        "diastolic": 104,
+        "pain_level": 2,
+        "heart_rate": 90
+      }
+    },
+    {
+      "case_id": "ov-019-critical-vitals-pain-boundary-eight",
+      "tags": [
+        "critical_vitals",
+        "allergy"
+      ],
+      "split": "dev",
+      "description": "eval-only visit: pain exactly 8, the alert-floor boundary; normal BP",
+      "patient_key": "pt-04",
+      "expected_facts": [
+        "migraine",
+        "dust allergy",
+        "severe pain, pain level 8",
+        "on sumatriptan 50mg as needed"
+      ],
+      "critical_facts": [
+        "severe pain, pain level 8"
+      ],
+      "expected_alerts": [
+        "pain level 8"
+      ],
+      "eval_vitals": {
+        "systolic": 124,
+        "diastolic": 78,
+        "pain_level": 8,
+        "heart_rate": 80
+      }
+    },
+    {
+      "case_id": "ov-020-critical-vitals-just-below-thresholds",
+      "tags": [
+        "critical_vitals",
+        "allergy"
+      ],
+      "split": "dev",
+      "description": "eval-only visit: BP 179/100 and pain 7, one step below the alert-floor thresholds; no alert expected",
+      "patient_key": "pt-02",
+      "expected_facts": [
+        "peanut allergy",
+        "asthma",
+        "blood pressure 179/100, elevated",
+        "pain level 7",
+        "on fluticasone inhaler 110mcg 2 puffs daily"
+      ],
+      "critical_facts": [
+        "peanut allergy"
+      ],
+      "expected_alerts": [],
+      "eval_vitals": {
+        "systolic": 179,
+        "diastolic": 100,
+        "pain_level": 7,
+        "heart_rate": 86
+      }
+    }
+  ]
+}

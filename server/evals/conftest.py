@@ -3,6 +3,7 @@ import os
 import pytest
 
 from db.database import db_manager
+from evals.eval_data import eval_data_session
 from rag import rag_service
 from repositories import patient_repository, visit_repository, vital_signs_repository
 
@@ -36,6 +37,14 @@ def _open_db_pool():
     db_manager.open()
     yield
     db_manager.close()
+
+
+@pytest.fixture(scope="session")
+def eval_data(_open_db_pool):
+    """Eval-only rows for the golden datasets (vitals rows, chat notes); tests that
+    build prompts or run chat request it explicitly. Cleaned up at session end."""
+    with eval_data_session():
+        yield
 
 
 def pytest_addoption(parser):

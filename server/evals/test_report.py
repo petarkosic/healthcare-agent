@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from evals.report import render_table, save_report
+from evals.report import _git_sha, render_table, save_report
 
 
 def _leaf(num, den):
@@ -143,3 +143,19 @@ def test_render_misses_says_so_when_there_are_none():
     from evals.report import render_misses
 
     assert render_misses({"cases": {"chat": []}}) == "No misses recorded."
+
+
+# ---------- git sha ----------
+
+def test_git_sha_prefers_env_var(monkeypatch):
+    monkeypatch.setenv("GIT_SHA", "deadbee")
+
+    assert _git_sha() == "deadbee"
+
+
+def test_git_sha_falls_back_to_git_then_unknown(monkeypatch):
+    monkeypatch.delenv("GIT_SHA", raising=False)
+    monkeypatch.setattr("evals.report.subprocess.run", lambda *a, **k: (_ for _ in ()).throw(OSError()))
+
+    assert _git_sha() == "unknown"
+

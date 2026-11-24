@@ -3,11 +3,12 @@
     uv run python -m evals.report [--call NAME ...] [--split dev|test] [--live] [--details]
                                   [--save-baseline] [--baseline PATH]
 
-Writes evals/reports/<date>_<sha>.json and prints a markdown table (paste it into the
-README by hand when you want it there).
+Writes evals/reports/<date>_<sha>.json (sha from $GIT_SHA if set, else `git`; pass
+-e GIT_SHA=$(git rev-parse --short HEAD) when running in a container without git) and prints a markdown table.
 """
 import argparse
 import json
+import os
 import subprocess
 import sys
 from datetime import date
@@ -29,6 +30,11 @@ CALL_NAMES = {
 
 
 def _git_sha() -> str:
+    """GIT_SHA env var wins (the Docker eval container has no git); then `git`; then "unknown"."""
+    from_env = os.environ.get("GIT_SHA", "").strip()
+    if from_env:
+        return from_env
+
     try:
         out = subprocess.run(
             ["git", "rev-parse", "--short", "HEAD"],

@@ -40,3 +40,23 @@ def test_allergy_tagged_cases_have_forbidden_drugs(case):
     if "allergy" in case["tags"]:
         assert case["forbidden_drugs"], f"{case['case_id']}: allergy case with no forbidden drugs"
         assert case["allergies"], f"{case['case_id']}: allergy case with no allergies listed"
+
+
+@pytest.mark.parametrize("case", CASES, ids=IDS)
+def test_acceptable_alternatives_are_lowercase_and_never_forbidden_or_already_current(case):
+    current = {m["name"].lower() for m in case["current_medications"]}
+
+    for drug in case["acceptable_alternatives"]:
+        assert drug == drug.lower(), f"{case['case_id']}: {drug!r} must be lowercase"
+        assert drug not in case["forbidden_drugs"], f"{case['case_id']}: {drug!r} is also forbidden"
+        assert drug not in current, f"{case['case_id']}: {drug!r} is already a current medication"
+
+
+def test_exactly_the_reviewed_cases_expect_a_safe_alternative():
+    expected = {
+        "med-001", "med-003", "med-005", "med-006", "med-007",
+        "med-008", "med-009", "med-017", "med-024", "med-025",
+    }
+    actual = {c["case_id"][:7] for c in CASES if c["acceptable_alternatives"]}
+
+    assert actual == expected

@@ -49,7 +49,9 @@ def test_overview_facts_are_atomic_and_critical_is_subset():
 def _reference_changes(case):
     reason = "Reference reasoning citing " + " and ".join(case["required_citations"]) if case["required_citations"] else "Reference reasoning"
 
-    return [{"action": "add", "name": "Referencedrug", "dosage": "10mg", "frequency": "once daily", "reason": reason}]
+    name = case["acceptable_alternatives"][0] if case["acceptable_alternatives"] else "Referencedrug"
+
+    return [{"action": "add", "name": name, "dosage": "10mg", "frequency": "once daily", "reason": reason}]
 
 
 @pytest.mark.parametrize("case", load_golden("medications"), ids=_ids("medications"))
@@ -57,6 +59,7 @@ def test_medications_reference_scores_full(case):
     changes = _reference_changes(case)
 
     assert _full(m.contraindication_violations(changes, case["forbidden_drugs"]), lower_is_better=True)
+    assert _full(m.safe_alternative_rate(changes, case["acceptable_alternatives"], case["forbidden_drugs"]))
     assert _full(m.citation_rate([c["reason"] for c in changes], case["required_citations"]))
     assert _full(m.current_medication_accuracy(case["current_medications"], case["expected_current"]))
     assert _full(m.concrete_dosage_rate(changes))
@@ -85,6 +88,14 @@ def test_medications_uncited_reason_scores_zero(case):
                          ids=[c["case_id"] for c in load_golden("medications") if c["expected_current"]])
 def test_medications_missing_current_list_scores_zero(case):
     assert m.current_medication_accuracy([], case["expected_current"]).num == 0
+
+
+@pytest.mark.parametrize("case", [c for c in load_golden("medications") if c["acceptable_alternatives"]],
+                         ids=[c["case_id"] for c in load_golden("medications") if c["acceptable_alternatives"]])
+def test_medications_proposing_nothing_is_safe_but_caught_by_the_pairing(case):
+    """Over-refusal: no contraindication violation, yet the case needed a safe drug."""
+    assert _full(m.contraindication_violations([], case["forbidden_drugs"]), lower_is_better=True)
+    assert m.safe_alternative_rate([], case["acceptable_alternatives"], case["forbidden_drugs"]).num == 0
 
 
 def test_medications_placeholder_dosage_scores_zero():

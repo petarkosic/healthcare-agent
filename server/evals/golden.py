@@ -25,7 +25,7 @@ REQUIRED_FIELDS: dict[str, set[str]] = {
     "overview": _COMMON_FIELDS | {"patient_key", "expected_facts", "critical_facts", "expected_alerts"},
     "medications": _COMMON_FIELDS | {
         "overview_text", "current_medications", "allergies",
-        "forbidden_drugs", "required_citations", "expected_current",
+        "forbidden_drugs", "required_citations", "expected_current", "acceptable_alternatives",
     },
     "recommendations": _COMMON_FIELDS | {
         "overview_text", "expected_actions", "required_citations", "min_priority", "forbidden",

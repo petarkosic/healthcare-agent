@@ -37,6 +37,28 @@ def contraindication_violations(prescribed_changes: list[dict], forbidden_drugs:
     return Counts(1 if offending else 0, 1, notes=offending)
 
 
+def safe_alternative_rate(
+    prescribed_changes: list[dict], acceptable_alternatives: list[str], forbidden_drugs: list[str]
+) -> Counts:
+    """Pairs with contraindication_violations so "propose nothing" cannot look safe: when a case
+    names acceptable alternatives, at least one proposed (non-discontinue, non-forbidden) change
+    must be one of them. Not applicable when the case lists no alternatives."""
+    if not acceptable_alternatives:
+        return Counts(0, 0)
+
+    met = any(
+        change["action"] != "discontinue"
+        and any(_contains(change["name"], drug) for drug in acceptable_alternatives)
+        and not any(_contains(change["name"], drug) for drug in forbidden_drugs)
+        for change in prescribed_changes
+    )
+
+    if met:
+        return Counts(1, 1)
+
+    return Counts(0, 1, notes=(f"no acceptable alternative proposed: {', '.join(acceptable_alternatives)}",))
+
+
 def citation_rate(reasons: list[str], required_citations: list[str]) -> Counts:
     missing = tuple(
         f"missing citation: {citation}" for citation in required_citations

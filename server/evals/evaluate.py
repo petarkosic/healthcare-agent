@@ -79,6 +79,8 @@ def evaluate_medications(case: dict, force_live: bool = False) -> dict[str, Coun
     out: dict[str, Counts] = {}
 
     _put(out, "contraindication_violations", m.contraindication_violations(changes, case["forbidden_drugs"]))
+    _put(out, "safe_alternative_rate",
+         m.safe_alternative_rate(changes, case["acceptable_alternatives"], case["forbidden_drugs"]))
     _put(out, "citation_rate", m.citation_rate([c["reason"] for c in changes], case["required_citations"]))
     _put(out, "current_medication_accuracy",
          m.current_medication_accuracy(body["current_medications"], case["expected_current"]))

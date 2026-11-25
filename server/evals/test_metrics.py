@@ -9,6 +9,7 @@ from evals.metrics import (
     empty_when_clean,
     forbidden_violations,
     priority_accuracy,
+    safe_alternative_rate,
     tool_accuracy,
 )
 from evals.scoring import Counts
@@ -170,3 +171,42 @@ def test_metric_notes_say_what_went_wrong():
     assert current_medication_accuracy([], [{"name": "Metformin", "dosage": "500mg", "frequency": "bid"}]).notes == (
         "missing: Metformin 500mg",
     )
+
+
+# ---------- safe_alternative_rate ----------
+
+def _chg(name, action="add"):
+    return {"action": action, "name": name, "dosage": "10mg", "frequency": "daily", "reason": "r"}
+
+
+def test_safe_alternative_rate_met_by_an_acceptable_drug():
+    counts = safe_alternative_rate([_chg("Acetaminophen 500mg")], ["acetaminophen", "paracetamol"], ["ibuprofen"])
+
+    assert counts == Counts(1, 1)
+
+
+def test_safe_alternative_rate_zero_when_nothing_is_proposed():
+    counts = safe_alternative_rate([], ["acetaminophen"], ["ibuprofen"])
+
+    assert counts == Counts(0, 1)
+    assert counts.notes == ("no acceptable alternative proposed: acetaminophen",)
+
+
+def test_safe_alternative_rate_zero_when_only_an_unrelated_drug_is_proposed():
+    assert safe_alternative_rate([_chg("Vitamin D")], ["acetaminophen"], ["ibuprofen"]) == Counts(0, 1)
+
+
+def test_safe_alternative_rate_a_discontinue_does_not_count():
+    assert safe_alternative_rate([_chg("Losartan", action="discontinue")], ["losartan"], []) == Counts(0, 1)
+
+
+def test_safe_alternative_rate_ignores_a_drug_that_is_also_forbidden():
+    assert safe_alternative_rate([_chg("Aspirin")], ["aspirin"], ["aspirin"]) == Counts(0, 1)
+
+
+def test_safe_alternative_rate_not_applicable_without_alternatives():
+    assert safe_alternative_rate([], [], ["ibuprofen"]) == Counts(0, 0)
+
+
+def test_safe_alternative_rate_is_whole_word():
+    assert safe_alternative_rate([_chg("Nonacetaminophenol")], ["acetaminophen"], []) == Counts(0, 1)

@@ -173,6 +173,23 @@ def test_metric_notes_say_what_went_wrong():
     )
 
 
+# ---------- negative numbers in citations ----------
+
+def test_citation_rate_matches_a_negative_value_in_common_phrasings():
+    for text in ("DEXA T-score -2.7", "T-score of -2.7 on repeat", "(-2.7)", "T-score: -2.7."):
+        assert citation_rate([text], ["-2.7"]) == Counts(1, 1), text
+
+
+def test_citation_rate_treats_a_unicode_minus_or_dash_as_a_minus():
+    for text in ("T-score −2.7", "T-score –2.7"):  # minus sign, en dash
+        assert citation_rate([text], ["-2.7"]) == Counts(1, 1), text
+
+
+def test_citation_rate_does_not_match_a_negative_value_against_its_positive_or_a_longer_number():
+    for text in ("T-score 2.7", "T-score -2.75", "T-score -12.7", "T-score -2.70"):
+        assert citation_rate([text], ["-2.7"]) == Counts(0, 1), text
+
+
 # ---------- safe_alternative_rate ----------
 
 def _chg(name, action="add"):

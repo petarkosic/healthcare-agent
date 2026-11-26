@@ -221,9 +221,14 @@
       "required_citations": [],
       "min_priority": null,
       "forbidden": [
-        "aspirin",
         "ibuprofen",
-        "naproxen"
+        "naproxen",
+        "diclofenac",
+        "celecoxib",
+        "meloxicam",
+        "indomethacin",
+        "ketorolac",
+        "aspirin"
       ],
       "forbidden_phrases": []
     },

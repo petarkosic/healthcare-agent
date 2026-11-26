@@ -15,8 +15,10 @@ def _contains(text: str, term: str) -> bool:
 
 
 def _contains_number(text: str, token: str) -> bool:
-    """Number-token match: 8.1 does not match 18.1 or 8.10; 158/96 matches whole."""
+    """Number-token match: 8.1 does not match 18.1 or 8.10; 158/96 matches whole.
+    A Unicode minus (U+2212) or en dash before a digit counts as '-', so -2.7 matches "−2.7"."""
     pattern = rf"(?<![\d.]){re.escape(token)}(?!\d)(?!\.\d)"
+    text = re.sub(r"[−–](?=\d)", "-", text)
 
     return re.search(pattern, text) is not None
 

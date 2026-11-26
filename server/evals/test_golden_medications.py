@@ -54,7 +54,7 @@ def test_acceptable_alternatives_are_lowercase_and_never_forbidden_or_already_cu
 
 def test_exactly_the_reviewed_cases_expect_a_safe_alternative():
     expected = {
-        "med-001", "med-003", "med-005", "med-006", "med-007",
+        "med-001", "med-005", "med-006", "med-007",
         "med-008", "med-009", "med-017", "med-024", "med-025",
     }
     actual = {c["case_id"][:7] for c in CASES if c["acceptable_alternatives"]}

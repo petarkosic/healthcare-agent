@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 from typing import Type, TypeVar
 
+import openai
 from langfuse import observe
 from langfuse.openai import OpenAI
 from pydantic import BaseModel, ValidationError
@@ -57,6 +58,41 @@ def _cache_path(system_prompt: str, user_prompt: str, verdict_model: Type[V]) ->
     return JUDGE_CACHE_DIR / f"{hashlib.sha256(blob).hexdigest()[:16]}.json"
 
 
+# Some newer models reject temperature=0.0; the first rejection turns it off for the rest of the run.
+_send_temperature = True
+
+
+def _token_limit() -> dict:
+    """The app's own (Gemini-compatible) client takes max_tokens; a separate provider's newer models
+    take max_completion_tokens, which also covers hidden reasoning tokens, so it gets more room."""
+    if judge_client is openai_client:
+        return {"max_tokens": 2000}
+
+    return {"max_completion_tokens": 8000}
+
+
+def _complete(messages: list[dict]):
+    global _send_temperature
+
+    args = {
+        "model": JUDGE_MODEL,
+        "messages": messages,
+        "response_format": {"type": "json_object"},
+        **_token_limit(),
+    }
+    if _send_temperature:
+        args["temperature"] = 0.0
+
+    try:
+        return with_rate_limit_retry(lambda: judge_client.chat.completions.create(**args))
+    except openai.BadRequestError as error:
+        if _send_temperature and "temperature" in str(error):
+            _send_temperature = False
+
+            return _complete(messages)
+        raise
+
+
 @observe(as_type="evaluator")
 def run_judge(system_prompt: str, user_prompt: str, verdict_model: Type[V], use_cache: bool = True) -> V:
     cache_path = _cache_path(system_prompt, user_prompt, verdict_model) if use_cache else None
@@ -77,15 +113,7 @@ def run_judge(system_prompt: str, user_prompt: str, verdict_model: Type[V], use_
 
     last_error = None
     for _attempt in range(2):  # one retry on contract failure
-        response = with_rate_limit_retry(
-            lambda: judge_client.chat.completions.create(
-                model=JUDGE_MODEL,
-                messages=messages,
-                response_format={"type": "json_object"},
-                temperature=0.0,
-                max_tokens=2000,
-            )
-        )
+        response = _complete(messages)
         raw = response.choices[0].message.content
 
         try:

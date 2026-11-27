@@ -2,6 +2,8 @@
 import json
 from types import SimpleNamespace
 
+import httpx
+import openai
 import pytest
 from pydantic import BaseModel
 
@@ -13,13 +15,23 @@ class Verdict(BaseModel):
 
 
 class _FakeClient:
-    def __init__(self, passed: bool):
+    def __init__(self, passed: bool, reject_temperature: bool = False):
         self.calls = 0
         self.passed = passed
+        self.reject_temperature = reject_temperature
+        self.kwargs: list[dict] = []
         self.chat = SimpleNamespace(completions=SimpleNamespace(create=self._create))
 
     def _create(self, **kwargs):
         self.calls += 1
+        self.kwargs.append(kwargs)
+        if self.reject_temperature and "temperature" in kwargs:
+            request = httpx.Request("POST", "http://llm.example/v1")
+            raise openai.BadRequestError(
+                "Unsupported value: 'temperature' does not support 0.0 with this model.",
+                response=httpx.Response(400, request=request),
+                body=None,
+            )
         message = SimpleNamespace(content=json.dumps({"passed": self.passed}))
 
         return SimpleNamespace(choices=[SimpleNamespace(message=message)])
@@ -95,6 +107,43 @@ def test_judge_gets_its_own_client_when_a_judge_key_is_set(monkeypatch):
     assert client is not base.openai_client
     assert client.api_key == "sk-judge"
     assert str(client.base_url).startswith("https://judge.example/v1")
+
+
+def test_a_separate_judge_provider_gets_max_completion_tokens(cache_dir, monkeypatch):
+    client = _use_client(monkeypatch, passed=True)  # judge_client is not the app's client
+
+    _judge()
+
+    sent = client.kwargs[0]
+    assert "max_completion_tokens" in sent
+    assert "max_tokens" not in sent
+
+
+def test_the_app_client_used_as_judge_keeps_max_tokens(cache_dir, monkeypatch):
+    client = _use_client(monkeypatch, passed=True)
+    monkeypatch.setattr(base, "openai_client", client)  # judge_client is the app's client
+
+    _judge()
+
+    sent = client.kwargs[0]
+    assert sent["max_tokens"] == 2000
+    assert "max_completion_tokens" not in sent
+
+
+def test_a_model_that_rejects_temperature_is_retried_without_it(cache_dir, monkeypatch):
+    monkeypatch.setattr(base, "_send_temperature", True)
+    client = _FakeClient(passed=True, reject_temperature=True)
+    monkeypatch.setattr(base, "judge_client", client)
+
+    assert _judge().passed is True
+
+    assert "temperature" in client.kwargs[0]
+    assert "temperature" not in client.kwargs[1]
+    assert base._send_temperature is False
+
+    _judge(use_cache=False)  # remembered: no more wasted first attempts
+
+    assert "temperature" not in client.kwargs[2]
 
 
 def test_use_cache_false_neither_reads_nor_writes(cache_dir, monkeypatch):

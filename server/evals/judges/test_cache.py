@@ -35,7 +35,7 @@ def cache_dir(tmp_path, monkeypatch):
 
 def _use_client(monkeypatch, passed: bool) -> _FakeClient:
     client = _FakeClient(passed)
-    monkeypatch.setattr(base, "openai_client", client)
+    monkeypatch.setattr(base, "judge_client", client)
 
     return client
 
@@ -78,6 +78,23 @@ def test_live_mode_still_writes_the_verdict_for_later_replay(cache_dir, monkeypa
     _judge()
 
     assert len(list(cache_dir.glob("*.json"))) == 1
+
+
+def test_judge_uses_the_app_client_when_no_judge_key_is_set(monkeypatch):
+    monkeypatch.delenv("JUDGE_API_KEY", raising=False)
+
+    assert base._build_judge_client() is base.openai_client
+
+
+def test_judge_gets_its_own_client_when_a_judge_key_is_set(monkeypatch):
+    monkeypatch.setenv("JUDGE_API_KEY", "sk-judge")
+    monkeypatch.setenv("JUDGE_BASE_URL", "https://judge.example/v1")
+
+    client = base._build_judge_client()
+
+    assert client is not base.openai_client
+    assert client.api_key == "sk-judge"
+    assert str(client.base_url).startswith("https://judge.example/v1")
 
 
 def test_use_cache_false_neither_reads_nor_writes(cache_dir, monkeypatch):

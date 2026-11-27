@@ -5,12 +5,27 @@ from pathlib import Path
 from typing import Type, TypeVar
 
 from langfuse import observe
+from langfuse.openai import OpenAI
 from pydantic import BaseModel, ValidationError
 
 from evals.retry import with_rate_limit_retry
 from utils import openai_client, LLM_MODEL_NAME
 
-JUDGE_MODEL = os.getenv("JUDGE_MODEL", LLM_MODEL_NAME)
+JUDGE_MODEL = os.getenv("JUDGE_MODEL") or LLM_MODEL_NAME  # compose passes "" when unset
+
+def _build_judge_client():
+    """The judge can run on a different provider than the app, so it never grades its own work.
+    JUDGE_API_KEY (+ optional JUDGE_BASE_URL, JUDGE_MODEL) selects it; without a key the app's
+    client is used."""
+    api_key = os.getenv("JUDGE_API_KEY")
+
+    if not api_key:
+        return openai_client
+
+    return OpenAI(api_key=api_key, base_url=os.getenv("JUDGE_BASE_URL") or None, timeout=60.0, max_retries=1)
+
+
+judge_client = _build_judge_client()
 
 # Judge verdicts are cached next to the generation fixtures and meant to be
 # committed, so the same (model, prompts, schema) always gives the same verdict
@@ -63,7 +78,7 @@ def run_judge(system_prompt: str, user_prompt: str, verdict_model: Type[V], use_
     last_error = None
     for _attempt in range(2):  # one retry on contract failure
         response = with_rate_limit_retry(
-            lambda: openai_client.chat.completions.create(
+            lambda: judge_client.chat.completions.create(
                 model=JUDGE_MODEL,
                 messages=messages,
                 response_format={"type": "json_object"},

@@ -1,0 +1,90 @@
+"""Judge verdict cache: offline, the LLM client is faked."""
+import json
+from types import SimpleNamespace
+
+import pytest
+from pydantic import BaseModel
+
+from evals.judges import base
+
+
+class Verdict(BaseModel):
+    passed: bool
+
+
+class _FakeClient:
+    def __init__(self, passed: bool):
+        self.calls = 0
+        self.passed = passed
+        self.chat = SimpleNamespace(completions=SimpleNamespace(create=self._create))
+
+    def _create(self, **kwargs):
+        self.calls += 1
+        message = SimpleNamespace(content=json.dumps({"passed": self.passed}))
+
+        return SimpleNamespace(choices=[SimpleNamespace(message=message)])
+
+
+@pytest.fixture
+def cache_dir(tmp_path, monkeypatch):
+    monkeypatch.setattr(base, "JUDGE_CACHE_DIR", tmp_path)
+    monkeypatch.delenv("JUDGE_NO_CACHE", raising=False)
+
+    return tmp_path
+
+
+def _use_client(monkeypatch, passed: bool) -> _FakeClient:
+    client = _FakeClient(passed)
+    monkeypatch.setattr(base, "openai_client", client)
+
+    return client
+
+
+def _judge(**kwargs) -> Verdict:
+    return base.run_judge("system", "user", Verdict, **kwargs)
+
+
+def test_a_verdict_is_written_then_replayed_without_calling_the_llm(cache_dir, monkeypatch):
+    client = _use_client(monkeypatch, passed=True)
+
+    assert _judge().passed is True
+    assert len(list(cache_dir.glob("*.json"))) == 1
+
+    assert _judge().passed is True
+    assert client.calls == 1
+
+
+def test_live_mode_rejudges_ignoring_an_existing_entry_and_overwrites_it(cache_dir, monkeypatch):
+    _use_client(monkeypatch, passed=True)
+    _judge()
+
+    monkeypatch.setenv("JUDGE_NO_CACHE", "1")
+    client = _use_client(monkeypatch, passed=False)
+
+    assert _judge().passed is False
+    assert client.calls == 1
+
+    monkeypatch.delenv("JUDGE_NO_CACHE")
+    replay = _use_client(monkeypatch, passed=True)
+
+    assert _judge().passed is False  # the live verdict replaced the old one
+    assert replay.calls == 0
+
+
+def test_live_mode_still_writes_the_verdict_for_later_replay(cache_dir, monkeypatch):
+    monkeypatch.setenv("JUDGE_NO_CACHE", "1")
+    _use_client(monkeypatch, passed=True)
+
+    _judge()
+
+    assert len(list(cache_dir.glob("*.json"))) == 1
+
+
+def test_use_cache_false_neither_reads_nor_writes(cache_dir, monkeypatch):
+    client = _use_client(monkeypatch, passed=True)
+
+    _judge(use_cache=False)
+    _judge(use_cache=False)
+
+    assert client.calls == 2
+    assert list(cache_dir.glob("*.json")) == []

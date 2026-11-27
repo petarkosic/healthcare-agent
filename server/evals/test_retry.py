@@ -56,6 +56,28 @@ def test_gives_up_and_raises_after_the_last_attempt():
     assert len(waits) == 2
 
 
+def test_retries_after_a_timeout_and_waits_the_default_time():
+    timeout = openai.APITimeoutError(request=httpx.Request("POST", "http://llm.example/v1"))
+    flaky, waits = _Flaky(failures=1, error=timeout), []
+
+    assert with_rate_limit_retry(flaky, default_wait=20.0, sleep=waits.append) == "ok"
+    assert waits == [21.0]
+
+
+def test_retries_after_a_connection_error_or_server_overload():
+    request = httpx.Request("POST", "http://llm.example/v1")
+    errors = [
+        openai.APIConnectionError(request=request),
+        openai.InternalServerError("overloaded", response=httpx.Response(503, request=request), body=None),
+    ]
+
+    for error in errors:
+        flaky = _Flaky(failures=1, error=error)
+
+        assert with_rate_limit_retry(flaky, sleep=lambda s: None) == "ok"
+        assert flaky.calls == 2
+
+
 def test_other_errors_are_not_retried():
     calls = []
 

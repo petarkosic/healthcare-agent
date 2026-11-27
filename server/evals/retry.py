@@ -7,6 +7,9 @@ import openai
 
 T = TypeVar("T")
 
+# APITimeoutError is a subclass of APIConnectionError.
+_TRANSIENT = (openai.RateLimitError, openai.APIConnectionError, openai.InternalServerError)
+
 _RETRY_HINT = re.compile(r"retry in ([\d.]+)s", re.IGNORECASE)
 
 
@@ -16,12 +19,13 @@ def with_rate_limit_retry(
     default_wait: float = 20.0,
     sleep: Callable[[float], None] = time.sleep,
 ) -> T:
-    """Call fn(); on a 429, wait the provider's suggested time (plus a second) and try again.
-    Any other error propagates immediately; the last 429 is re-raised after `attempts` tries."""
+    """Call fn(); on a 429, a timeout, a dropped connection or a 5xx, wait the provider's suggested
+    time (or default_wait) plus a second and try again. Any other error propagates immediately;
+    the last transient error is re-raised after `attempts` tries."""
     for attempt in range(attempts):
         try:
             return fn()
-        except openai.RateLimitError as error:
+        except _TRANSIENT as error:
             if attempt == attempts - 1:
                 raise
             hint = _RETRY_HINT.search(str(error))

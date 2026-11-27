@@ -14,7 +14,8 @@ JUDGE_MODEL = os.getenv("JUDGE_MODEL", LLM_MODEL_NAME)
 
 # Judge verdicts are cached next to the generation fixtures and meant to be
 # committed, so the same (model, prompts, schema) always gives the same verdict
-# and reruns cost nothing. Set JUDGE_NO_CACHE=1 (or pass pytest --live) to judge live.
+# and reruns cost nothing. Set JUDGE_NO_CACHE=1 (or pass pytest --live) to judge live:
+# the cached verdict is ignored and replaced by the fresh one.
 JUDGE_CACHE_DIR = Path(__file__).parent.parent / "fixtures" / "judge"
 
 V = TypeVar("V", bound=BaseModel)
@@ -43,9 +44,11 @@ def _cache_path(system_prompt: str, user_prompt: str, verdict_model: Type[V]) ->
 
 @observe(as_type="evaluator")
 def run_judge(system_prompt: str, user_prompt: str, verdict_model: Type[V], use_cache: bool = True) -> V:
-    cache_path = _cache_path(system_prompt, user_prompt, verdict_model) if use_cache and _cache_enabled() else None
+    cache_path = _cache_path(system_prompt, user_prompt, verdict_model) if use_cache else None
 
-    if cache_path is not None and cache_path.exists():
+    # JUDGE_NO_CACHE (live mode) skips the read so the judge runs fresh, but the fresh verdict is
+    # still written below, replacing any old entry, so later runs can replay it.
+    if cache_path is not None and _cache_enabled() and cache_path.exists():
         try:
             cached = json.loads(cache_path.read_text(encoding="utf-8"))
             return verdict_model.model_validate(cached["verdict"])

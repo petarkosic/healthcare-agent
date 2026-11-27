@@ -35,8 +35,10 @@ services:
       GOOGLE_REDIRECT_URI: ${GOOGLE_REDIRECT_URI}
       FRONTEND_URL: ${FRONTEND_URL}
       OAUTHLIB_INSECURE_TRANSPORT: 1 # dev only — allows HTTP redirect
+      TOKEN_ENCRYPTION_KEY: ${TOKEN_ENCRYPTION_KEY}
     volumes:
       - ./server:/app
+      - /app/.venv
       - server-cache:/app/.cache
     ports:
       - '8000:8000'

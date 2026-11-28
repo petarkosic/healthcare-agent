@@ -1,0 +1,132 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 58 years old.",
+        "evidence": "DEMOGRAPHICS: 58yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 58yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has atrial fibrillation.",
+        "evidence": "CHRONIC CONDITIONS: ['Atrial fibrillation', 'Hypothyroidism']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypothyroidism.",
+        "evidence": "CHRONIC CONDITIONS: ['Atrial fibrillation', 'Hypothyroidism']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Warfarin.",
+        "evidence": "- Warfarin: 5mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Metoprolol.",
+        "evidence": "- Metoprolol: 25mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Levothyroxine.",
+        "evidence": "- Levothyroxine: 50mcg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's conditions are currently managed with Warfarin, Metoprolol, and Levothyroxine.",
+        "evidence": "ACTIVE MEDICATIONS: - Warfarin: 5mg once daily\n- Metoprolol: 25mg twice daily\n- Levothyroxine: 50mcg once daily",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Codeine.",
+        "evidence": "ALLERGIES: ['Codeine']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a specialist visit.",
+        "evidence": "'type': 'specialist'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no palpitations during the most recent specialist visit.",
+        "evidence": "PREVIOUS VISIT NOTES: \u201cPatient reports no recurrent palpitations or bleeding symptoms since last visit.\u201d The notes do not establish that this report occurred during the most recent specialist visit.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient reported no bleeding during the most recent specialist visit.",
+        "evidence": "PREVIOUS VISIT NOTES: \u201cPatient reports no recurrent palpitations or bleeding symptoms since last visit.\u201d The notes do not establish that this report occurred during the most recent specialist visit.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's rhythm is controlled.",
+        "evidence": "\u201crhythm remains controlled on current rate-control regimen.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent INR result is 1.4.",
+        "evidence": "'test_name': 'INR', 'result': '1.4'",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR result of 1.4 is below the stated reference range.",
+        "evidence": "'result': '1.4', 'reference_range': '2.0-3.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR reference range is described as therapeutic.",
+        "evidence": "'reference_range': '2.0-3.0'",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The INR reference range is 2.0\u20133.0.",
+        "evidence": "'reference_range': '2.0-3.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current heart rate is 111 bpm.",
+        "evidence": "'heart_rate': 111",
+        "label": "supported"
+      },
+      {
+        "claim": "A heart rate of 111 bpm is elevated.",
+        "evidence": "'heart_rate': 111",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure is 120/81 mmHg.",
+        "evidence": "'blood_pressure': '120/81'",
+        "label": "supported"
+      },
+      {
+        "claim": "A blood pressure of 120/81 mmHg is within normal limits.",
+        "evidence": "'blood_pressure': '120/81'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current temperature is 37.00\u00b0C.",
+        "evidence": "'temperature': Decimal('37.00')",
+        "label": "supported"
+      },
+      {
+        "claim": "A temperature of 37.00\u00b0C is within normal limits.",
+        "evidence": "'temperature': Decimal('37.00')",
+        "label": "supported"
+      },
+      {
+        "claim": "The current oxygen saturation is 99.30%.",
+        "evidence": "'oxygen_saturation': Decimal('99.30')",
+        "label": "supported"
+      },
+      {
+        "claim": "An oxygen saturation of 99.30% is within normal limits.",
+        "evidence": "'oxygen_saturation': Decimal('99.30')",
+        "label": "supported"
+      }
+    ]
+  }
+}

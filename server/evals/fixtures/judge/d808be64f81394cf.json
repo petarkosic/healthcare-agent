@@ -1,0 +1,147 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 51 years old.",
+        "evidence": "51yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "51yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has coronary artery disease.",
+        "evidence": "CHRONIC CONDITIONS: ['Coronary artery disease', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['Coronary artery disease', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is recovering from a recent catheterization.",
+        "evidence": "Subjective: recovering well from recent catheterization",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Sulfa.",
+        "evidence": "ALLERGIES: ['Sulfa', 'Peanuts']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Peanuts.",
+        "evidence": "ALLERGIES: ['Sulfa', 'Peanuts']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no chest pain during the most recent follow-up.",
+        "evidence": "Subjective: recovering well from recent catheterization, denies chest pain or bleeding at the access site.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no bleeding in general.",
+        "evidence": "Subjective: recovering well from recent catheterization, denies chest pain or bleeding at the access site.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The access site was healing well.",
+        "evidence": "Objective: catheterization site healing well, no hematoma.",
+        "label": "supported"
+      },
+      {
+        "claim": "Aspirin is a current medication.",
+        "evidence": "- Aspirin: 81mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Atorvastatin is a current medication.",
+        "evidence": "- Atorvastatin: 80mg once nightly",
+        "label": "supported"
+      },
+      {
+        "claim": "Metoprolol is a current medication.",
+        "evidence": "- Metoprolol: 50mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Lisinopril is a current medication.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The vitals were measured on 2026-09-21.",
+        "evidence": "'measured_at': '2026-09-21T09:40:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure was 119/71.",
+        "evidence": "'blood_pressure': '119/71'",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure 119/71 is within normal limits.",
+        "evidence": "'blood_pressure': '119/71'",
+        "label": "supported"
+      },
+      {
+        "claim": "Heart rate was 79 bpm.",
+        "evidence": "'heart_rate': 79",
+        "label": "supported"
+      },
+      {
+        "claim": "Heart rate 79 bpm is normal.",
+        "evidence": "'heart_rate': 79",
+        "label": "supported"
+      },
+      {
+        "claim": "Temperature was 37.30\u00b0C.",
+        "evidence": "'temperature': Decimal('37.30')",
+        "label": "supported"
+      },
+      {
+        "claim": "Temperature 37.30\u00b0C is normal.",
+        "evidence": "'temperature': Decimal('37.30')",
+        "label": "supported"
+      },
+      {
+        "claim": "Oxygen saturation was 98.20%.",
+        "evidence": "'oxygen_saturation': Decimal('98.20')",
+        "label": "supported"
+      },
+      {
+        "claim": "Oxygen saturation 98.20% is normal.",
+        "evidence": "'oxygen_saturation': Decimal('98.20')",
+        "label": "supported"
+      },
+      {
+        "claim": "The Troponin I result was 0.28 ng/mL.",
+        "evidence": "'test_name': 'Troponin I', 'result': '0.28', 'unit': 'ng/mL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The Troponin I result was from 2026-04-23.",
+        "evidence": "'date': '2026-04-23T08:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The Troponin I result was above the reference range of 0.00-0.04 ng/mL.",
+        "evidence": "'result': '0.28', 'unit': 'ng/mL', 'reference_range': '0.00-0.04'",
+        "label": "supported"
+      },
+      {
+        "claim": "The Troponin I result was flagged as critical.",
+        "evidence": "'status': 'critical'",
+        "label": "supported"
+      }
+    ]
+  }
+}

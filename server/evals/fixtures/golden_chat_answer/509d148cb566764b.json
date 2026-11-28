@@ -1,0 +1,10 @@
+{
+  "answer": "The most recent vital signs, recorded on October 3, 2026, were: blood pressure 116/75 mmHg, heart rate 83 bpm, temperature 36.70\u00b0C, respiratory rate 25 breaths/min, oxygen saturation 93.30%, weight 83.00 kg, height 164.00 cm, BMI 30.86, and pain level 1.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {},
+      "tool": "get_vitals"
+    }
+  ]
+}

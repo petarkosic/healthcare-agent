@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has worsening anxiety.",
+        "evidence": "worsening anxiety",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has poor sleep.",
+        "evidence": "poor sleep over the past several weeks",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has racing thoughts at bedtime.",
+        "evidence": "racing thoughts at bedtime",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has difficulty falling asleep.",
+        "evidence": "difficulty falling asleep",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies safety concerns.",
+        "evidence": "denies any safety concerns",
+        "label": "supported"
+      },
+      {
+        "claim": "Sertraline was initiated.",
+        "evidence": "Discussed starting sertraline",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Sleep hygiene measures were implemented.",
+        "evidence": "basic sleep hygiene measures",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

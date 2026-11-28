@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "continue cetirizine for allergic rhinitis",
+        "status": "mentioned",
+        "where": "\u201cContinue current cetirizine regimen for allergic rhinitis\u201d"
+      },
+      {
+        "finding": "recommend a non-aspirin option for headache pain",
+        "status": "mentioned",
+        "where": "\u201cUse acetaminophen for headache relief\u201d"
+      }
+    ]
+  }
+}

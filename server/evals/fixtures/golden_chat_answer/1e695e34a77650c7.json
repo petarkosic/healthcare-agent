@@ -1,0 +1,28 @@
+{
+  "answer": "I could not find a specific LDL cholesterol result in the patient's chart.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "test_name": "LDL cholesterol"
+      },
+      "tool": "get_labs"
+    },
+    {
+      "args": {},
+      "tool": "get_labs"
+    },
+    {
+      "args": {
+        "query": "LDL cholesterol"
+      },
+      "tool": "search_notes"
+    },
+    {
+      "args": {
+        "test_name": "lipid panel"
+      },
+      "tool": "get_labs"
+    }
+  ]
+}

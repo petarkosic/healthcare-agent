@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 62 years old.",
+        "evidence": "DEMOGRAPHICS: 62yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 62yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented NSAID allergy.",
+        "evidence": "ALLERGIES: ['NSAIDs']",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium result is the latest.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The potassium result was 5.4 mEq/L.",
+        "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium 5.4 mEq/L is above the reference range of 3.5-5.0.",
+        "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes lisinopril 20 mg once daily.",
+        "evidence": "- Lisinopril: 20mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes furosemide 40 mg once daily.",
+        "evidence": "- Furosemide: 40mg once daily",
+        "label": "supported"
+      }
+    ]
+  }
+}

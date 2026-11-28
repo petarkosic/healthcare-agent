@@ -1,0 +1,31 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Review glycemic control and adjust insulin regimen."
+      },
+      "priority": "urgent",
+      "reason": "The patient's HbA1c is 9.4%, indicating uncontrolled Type 2 diabetes requiring immediate therapeutic adjustment.",
+      "recommendation": "Schedule an urgent appointment with an endocrinologist or primary care provider for glycemic management"
+    },
+    {
+      "follow_up": {
+        "offset_days": 14,
+        "reason": "Monitor renal function markers and assess ACE inhibitor therapy impact."
+      },
+      "priority": "high",
+      "reason": "Creatinine has increased from 1.6 mg/dL to 2.0 mg/dL, indicating worsening renal function.",
+      "recommendation": "Consult a nephrologist to evaluate the progression of CKD stage 3"
+    },
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Assess stability of renal function."
+      },
+      "priority": "high",
+      "reason": "Rising creatinine levels in the context of ACE inhibitor use require close monitoring of renal function and potassium levels.",
+      "recommendation": "Perform repeat serum creatinine and electrolyte testing"
+    }
+  ]
+}

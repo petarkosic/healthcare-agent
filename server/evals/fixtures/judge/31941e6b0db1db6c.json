@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 62 years old.",
+        "evidence": "62yo",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "CKD stage 3",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "Hypertension",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented NSAID allergy.",
+        "evidence": "ALLERGIES: ['NSAIDs']",
+        "label": "supported"
+      },
+      {
+        "claim": "The latest potassium result was 5.4 mEq/L.",
+        "evidence": "'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium 5.4 mEq/L was above the reference range.",
+        "evidence": "'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes lisinopril 20 mg.",
+        "evidence": "Lisinopril: 20mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes furosemide 40 mg.",
+        "evidence": "Furosemide: 40mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes metformin 500 mg twice daily.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

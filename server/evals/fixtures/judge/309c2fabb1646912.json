@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Fasting glucose is persistently above target most mornings.",
+        "evidence": "Fasting glucose still running above target most mornings",
+        "label": "supported"
+      },
+      {
+        "claim": "No overnight hypoglycemia was reported.",
+        "evidence": "no overnight hypoglycemia reported",
+        "label": "supported"
+      },
+      {
+        "claim": "Point-of-care glucose was elevated at today's visit.",
+        "evidence": "Point-of-care glucose elevated at today's visit",
+        "label": "supported"
+      },
+      {
+        "claim": "Increase the insulin dose per sliding scale.",
+        "evidence": "Increasing the insulin dose per sliding scale",
+        "label": "supported"
+      }
+    ]
+  }
+}

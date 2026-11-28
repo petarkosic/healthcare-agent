@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has an anxiety disorder.",
+        "evidence": "Assessment: anxiety disorder",
+        "label": "supported"
+      },
+      {
+        "claim": "The anxiety disorder is stable on current therapy.",
+        "evidence": "anxiety disorder, stable on current therapy",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports improved anxiety symptoms.",
+        "evidence": "reports overall improvement in anxiety symptoms",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies new triggers.",
+        "evidence": "denies new triggers",
+        "label": "supported"
+      },
+      {
+        "claim": "Affect is appropriate.",
+        "evidence": "affect appropriate",
+        "label": "supported"
+      },
+      {
+        "claim": "No acute distress is noted.",
+        "evidence": "no acute distress noted",
+        "label": "supported"
+      }
+    ]
+  }
+}

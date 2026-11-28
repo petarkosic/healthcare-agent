@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "BNP 620 pg/mL",
+        "status": "mentioned",
+        "where": "\u201cBNP result was 620 pg/mL\u201d"
+      },
+      {
+        "finding": "reference range <100 pg/mL",
+        "status": "mentioned",
+        "where": "\u201creference range for BNP is <100 pg/mL\u201d"
+      }
+    ]
+  }
+}

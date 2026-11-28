@@ -1,0 +1,30 @@
+{
+  "answer": "According to the clinical notes from November 7, 2024, the patient reported no dizziness or excessive urination following the diuretic dose change. The clinician noted no orthostatic drop on examination and confirmed that electrolytes were within normal limits at that time.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "status": "active"
+      },
+      "tool": "get_medications"
+    },
+    {
+      "args": {
+        "query": "dizziness water pill diuretic electrolyte"
+      },
+      "tool": "search_notes"
+    },
+    {
+      "args": {
+        "test_name": "potassium"
+      },
+      "tool": "get_labs"
+    },
+    {
+      "args": {
+        "test_name": "sodium"
+      },
+      "tool": "get_labs"
+    }
+  ]
+}

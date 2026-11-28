@@ -1,0 +1,12 @@
+{
+  "answer": "According to the note from February 15, 2025, the home glucose log showed that readings were trending toward the target range, and the patient denied any hypoglycemic episodes.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "home glucose log"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

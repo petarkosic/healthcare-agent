@@ -1,0 +1,18 @@
+{
+  "answer": "I could not find a specific report for an echocardiogram in the patient's recent clinical notes. The notes document a history of heart failure and recent exacerbations, but do not contain the results of a recent echocardiogram.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "echocardiogram"
+      },
+      "tool": "search_notes"
+    },
+    {
+      "args": {
+        "query": "echo"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

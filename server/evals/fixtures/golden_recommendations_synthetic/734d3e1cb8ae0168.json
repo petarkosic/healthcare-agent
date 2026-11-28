@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 14,
+        "reason": "Assess efficacy of antihistamine treatment and symptom resolution."
+      },
+      "priority": "routine",
+      "reason": "Patient is experiencing mild seasonal allergy symptoms.",
+      "recommendation": "Initiate an over-the-counter antihistamine for symptom relief"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Patient is otherwise stable and no contraindications were noted.",
+      "recommendation": "Maintain current medication regimen"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "To ensure mild allergy symptoms do not progress to secondary infection or other conditions.",
+      "recommendation": "Monitor for worsening respiratory symptoms or fever"
+    }
+  ]
+}

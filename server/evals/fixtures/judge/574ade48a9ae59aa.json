@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "LDL cholesterol is 152 mg/dL.",
+        "evidence": "LDL cholesterol 152 mg/dL",
+        "label": "supported"
+      },
+      {
+        "claim": "LDL cholesterol at 152 mg/dL exceeds the reference range of <100 mg/dL.",
+        "evidence": "LDL cholesterol 152 mg/dL (reference range <100 mg/dL)",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented penicillin allergy.",
+        "evidence": "Documented penicillin allergy",
+        "label": "supported"
+      },
+      {
+        "claim": "The amlodipine dose was increased.",
+        "evidence": "blood pressure was rechecked after the amlodipine dose increase",
+        "label": "supported"
+      },
+      {
+        "claim": "The amlodipine dose increase was recent.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

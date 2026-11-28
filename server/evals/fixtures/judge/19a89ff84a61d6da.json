@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "continue alendronate and review adherence",
+        "status": "absent",
+        "where": "\u201cContinue alendronate therapy as prescribed\u201d is mentioned, but reviewing adherence is not."
+      },
+      {
+        "finding": "ensure adequate calcium and vitamin D intake",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "arrange repeat bone density testing",
+        "status": "mentioned",
+        "where": "\u201cSchedule a follow-up DEXA scan in 12 months\u201d"
+      }
+    ]
+  }
+}

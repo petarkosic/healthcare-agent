@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "metformin 1000mg twice daily",
+        "status": "mentioned",
+        "where": "\u201cMetformin: 1000mg, twice daily.\u201d"
+      },
+      {
+        "finding": "sitagliptin 100mg once daily",
+        "status": "mentioned",
+        "where": "\u201cSitagliptin: 100mg, once daily.\u201d"
+      }
+    ]
+  }
+}

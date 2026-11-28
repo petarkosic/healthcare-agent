@@ -1,0 +1,81 @@
+{
+  "answer": "The patient's blood pressure readings have remained consistently elevated, with systolic values ranging between 142 and 146 mmHg and diastolic values between 86 and 95 mmHg over the recorded period from April 2024 to September 2026.",
+  "chart_data": {
+    "label": "Blood Pressure Trend",
+    "lines": [
+      {
+        "name": "Systolic",
+        "points": [
+          {
+            "date": "2024-04-21",
+            "value": 146.0
+          },
+          {
+            "date": "2024-07-30",
+            "value": 146.0
+          },
+          {
+            "date": "2024-11-07",
+            "value": 142.0
+          },
+          {
+            "date": "2025-02-15",
+            "value": 146.0
+          },
+          {
+            "date": "2025-05-26",
+            "value": 146.0
+          },
+          {
+            "date": "2026-04-20",
+            "value": 143.0
+          },
+          {
+            "date": "2026-09-19",
+            "value": 145.0
+          }
+        ]
+      },
+      {
+        "name": "Diastolic",
+        "points": [
+          {
+            "date": "2024-04-21",
+            "value": 86.0
+          },
+          {
+            "date": "2024-07-30",
+            "value": 95.0
+          },
+          {
+            "date": "2024-11-07",
+            "value": 94.0
+          },
+          {
+            "date": "2025-02-15",
+            "value": 87.0
+          },
+          {
+            "date": "2025-05-26",
+            "value": 90.0
+          },
+          {
+            "date": "2026-04-20",
+            "value": 89.0
+          },
+          {
+            "date": "2026-09-19",
+            "value": 89.0
+          }
+        ]
+      }
+    ],
+    "type": "line"
+  },
+  "tool_calls": [
+    {
+      "args": {},
+      "tool": "get_vitals"
+    }
+  ]
+}

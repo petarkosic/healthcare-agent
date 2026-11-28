@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "urgent repeat potassium and ECG",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "hold lisinopril pending evaluation",
+        "status": "mentioned",
+        "where": "\u201cDiscontinue lisinopril immediately\u201d"
+      }
+    ]
+  }
+}

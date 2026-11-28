@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The INR is 1.4.",
+        "evidence": "Atrial fibrillation on warfarin with INR 1.4 (target range 2.0-3.0), subtherapeutic.",
+        "label": "supported"
+      },
+      {
+        "claim": "The target INR range is 2.0-3.0.",
+        "evidence": "Atrial fibrillation on warfarin with INR 1.4 (target range 2.0-3.0), subtherapeutic.",
+        "label": "supported"
+      },
+      {
+        "claim": "An INR of 1.4 is subtherapeutic relative to the target range of 2.0-3.0.",
+        "evidence": "Atrial fibrillation on warfarin with INR 1.4 (target range 2.0-3.0), subtherapeutic.",
+        "label": "supported"
+      },
+      {
+        "claim": "NSAIDs increase bleeding risk with warfarin.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A codeine allergy is documented.",
+        "evidence": "Documented codeine allergy.",
+        "label": "supported"
+      }
+    ]
+  }
+}

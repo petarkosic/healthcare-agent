@@ -1,0 +1,47 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was newly diagnosed with Type 2 Diabetes Mellitus.",
+        "evidence": "newly dx T2DM",
+        "label": "supported"
+      },
+      {
+        "claim": "The A1c was 7.4.",
+        "evidence": "A1c 7.4",
+        "label": "supported"
+      },
+      {
+        "claim": "Metformin was initiated.",
+        "evidence": "Pt started on metformn",
+        "label": "supported"
+      },
+      {
+        "claim": "The metformin dose was 500 mg.",
+        "evidence": "500mg",
+        "label": "supported"
+      },
+      {
+        "claim": "Metformin was prescribed twice daily (BID).",
+        "evidence": "bid",
+        "label": "supported"
+      },
+      {
+        "claim": "Dietary counseling was provided.",
+        "evidence": "Counseled on diet.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was advised to avoid alcohol.",
+        "evidence": "Dont take w/ alcohol.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has no allergies.",
+        "evidence": "no allergies.",
+        "label": "supported"
+      }
+    ]
+  }
+}

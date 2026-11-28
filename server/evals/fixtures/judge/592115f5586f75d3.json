@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "readings trending toward target",
+        "status": "mentioned",
+        "where": "\u201creadings were trending toward the target range\u201d"
+      },
+      {
+        "finding": "foot exam unremarkable",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

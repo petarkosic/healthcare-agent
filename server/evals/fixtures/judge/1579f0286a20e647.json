@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "hyperthyroidism panel review after methimazole start",
+        "status": "mentioned",
+        "where": "\u201cfor a hyperthyroidism panel review after starting methimazole\u201d"
+      }
+    ]
+  }
+}

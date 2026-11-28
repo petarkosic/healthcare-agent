@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "new-onset atrial fibrillation identified on ECG",
+        "status": "absent",
+        "where": "\u201cNew-onset atrial fibrillation with controlled ventricular rate.\u201d ECG identification is not mentioned."
+      },
+      {
+        "finding": "intermittent palpitations over the past month, no syncope",
+        "status": "absent",
+        "where": "\u201cIntermittent palpitations; no syncope.\u201d The past-month timeframe is not mentioned."
+      },
+      {
+        "finding": "started warfarin for anticoagulation",
+        "status": "mentioned",
+        "where": "\u201cInitiated warfarin for anticoagulation.\u201d"
+      },
+      {
+        "finding": "started metoprolol for rate control",
+        "status": "mentioned",
+        "where": "\u201cmetoprolol for rate control.\u201d"
+      },
+      {
+        "finding": "counseled on INR monitoring and bleeding precautions",
+        "status": "mentioned",
+        "where": "\u201cCounseled on INR monitoring and bleeding precautions.\u201d"
+      }
+    ]
+  }
+}

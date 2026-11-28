@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The INR is 2.4.",
+        "evidence": "Atrial fibrillation on warfarin 5mg daily, INR 2.4 (target range 2.0-3.0).",
+        "label": "supported"
+      },
+      {
+        "claim": "The target INR range is 2.0-3.0.",
+        "evidence": "INR 2.4 (target range 2.0-3.0).",
+        "label": "supported"
+      },
+      {
+        "claim": "An INR of 2.4 is within the target range of 2.0-3.0.",
+        "evidence": "INR 2.4 (target range 2.0-3.0).",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has knee pain rated 5/10.",
+        "evidence": "Reports knee pain after gardening, pain 5/10.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is on warfarin.",
+        "evidence": "Atrial fibrillation on warfarin 5mg daily, INR 2.4 (target range 2.0-3.0).",
+        "label": "supported"
+      },
+      {
+        "claim": "NSAIDs pose an increased bleeding risk for this patient while on warfarin.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

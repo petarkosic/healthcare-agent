@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 3,
+        "reason": "Assess persistence of sinus symptoms and determine if antibiotic therapy is required, ensuring avoidance of sulfa-based medications."
+      },
+      "priority": "high",
+      "reason": "Patient reports facial pain and nasal drainage, which are clinical indicators of a sinus infection.",
+      "recommendation": "Schedule an appointment for evaluation of suspected sinusitis"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Patient has confirmed COPD with an FEV1/FVC ratio of 0.58, indicating obstructive lung disease.",
+      "recommendation": "Continue current COPD maintenance therapy with tiotropium and rescue inhaler"
+    },
+    {
+      "follow_up": {
+        "offset_days": 30,
+        "reason": "Monitor blood pressure control and medication adherence."
+      },
+      "priority": "routine",
+      "reason": "Patient has a documented history of hypertension requiring ongoing pharmacological control.",
+      "recommendation": "Continue lisinopril as prescribed for hypertension management"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has systemic lupus erythematosus.",
+        "evidence": "Assessment: systemic lupus erythematosus",
+        "label": "supported"
+      },
+      {
+        "claim": "The disease activity is stable.",
+        "evidence": "disease activity appears stable",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports stable joint pain.",
+        "evidence": "reports joint pain and fatigue level stable",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports stable fatigue.",
+        "evidence": "reports joint pain and fatigue level stable",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies a new rash.",
+        "evidence": "denies new rash or photosensitivity",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies photosensitivity.",
+        "evidence": "denies new rash or photosensitivity",
+        "label": "supported"
+      },
+      {
+        "claim": "There is no active synovitis on physical examination.",
+        "evidence": "joint exam without active synovitis",
+        "label": "supported"
+      },
+      {
+        "claim": "The skin exam is unremarkable.",
+        "evidence": "skin exam unremarkable",
+        "label": "supported"
+      }
+    ]
+  }
+}

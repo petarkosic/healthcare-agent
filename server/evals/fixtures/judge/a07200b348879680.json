@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Rescue inhaler use increased.",
+        "evidence": "reports using rescue inhaler 2-3 times this week, more than usual",
+        "label": "supported"
+      },
+      {
+        "claim": "Rescue inhaler was used 2\u20133 times this week.",
+        "evidence": "reports using rescue inhaler 2-3 times this week",
+        "label": "supported"
+      },
+      {
+        "claim": "There were no nocturnal symptoms.",
+        "evidence": "denies nocturnal symptoms",
+        "label": "supported"
+      },
+      {
+        "claim": "There was a mild expiratory wheeze on exam.",
+        "evidence": "mild expiratory wheeze on exam",
+        "label": "supported"
+      },
+      {
+        "claim": "The lungs were otherwise clear.",
+        "evidence": "otherwise clear",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has asthma.",
+        "evidence": "Assessment: asthma",
+        "label": "supported"
+      },
+      {
+        "claim": "Asthma control was borderline.",
+        "evidence": "control borderline",
+        "label": "supported"
+      }
+    ]
+  }
+}

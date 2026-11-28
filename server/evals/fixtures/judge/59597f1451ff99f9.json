@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck HbA1c",
+        "status": "mentioned",
+        "where": "\u201cSchedule a follow-up appointment in 90 days to re-evaluate HbA1c levels\u201d"
+      },
+      {
+        "finding": "review metformin and insulin glargine dosing",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

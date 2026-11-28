@@ -1,0 +1,32 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "20 units",
+        "frequency": "daily",
+        "name": "Insulin Glargine"
+      },
+      {
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Lisinopril"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "increase",
+        "dosage": "25 units",
+        "frequency": "daily",
+        "name": "Insulin Glargine",
+        "reason": "Adjustment required to address elevated HbA1c of 9.4%."
+      },
+      {
+        "action": "continue",
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Lisinopril",
+        "reason": "Continue renal protection for CKD stage 3, noting creatinine has risen to 2.0 mg/dL."
+      }
+    ]
+  }
+}

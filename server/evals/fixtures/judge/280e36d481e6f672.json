@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has Type 2 diabetes.",
+        "evidence": "Type 2 diabetes",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's HbA1c is 9.4%.",
+        "evidence": "HbA1c 9.4%",
+        "label": "supported"
+      },
+      {
+        "claim": "The Type 2 diabetes is uncontrolled.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Creatinine increased from 1.6 mg/dL to 2.0 mg/dL.",
+        "evidence": "creatinine 2.0 mg/dL ... rising from 1.6 mg/dL on earlier testing",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has worsening renal function.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient is taking an ACE inhibitor.",
+        "evidence": "Currently on basal insulin and an ACE inhibitor",
+        "label": "supported"
+      }
+    ]
+  }
+}

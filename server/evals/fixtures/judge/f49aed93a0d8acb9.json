@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The clinical note is dated May 26, 2025.",
+        "evidence": "[2025-05-26] Subjective:",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied lightheadedness after the recent ACE-inhibitor dose increase.",
+        "evidence": "denies lightheadedness or cough since recent ACE-inhibitor dose increase.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied dizziness after the recent ACE-inhibitor dose increase.",
+        "evidence": "denies lightheadedness or cough since recent ACE-inhibitor dose increase.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied cough after the recent ACE-inhibitor dose increase.",
+        "evidence": "denies lightheadedness or cough since recent ACE-inhibitor dose increase.",
+        "label": "supported"
+      },
+      {
+        "claim": "The ACE inhibitor was lisinopril.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

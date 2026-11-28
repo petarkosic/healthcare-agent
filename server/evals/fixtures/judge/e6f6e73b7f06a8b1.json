@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "sudden severe pain and swelling of the right great toe overnight",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "right first MTP joint erythematous, warm, and tender",
+        "status": "mentioned",
+        "where": "\u201cErythema, warmth, and exquisite tenderness to light touch at the affected joint.\u201d"
+      },
+      {
+        "finding": "acute gout flare",
+        "status": "mentioned",
+        "where": "\u201cAcute gout flare.\u201d"
+      },
+      {
+        "finding": "start a short-course NSAID",
+        "status": "mentioned",
+        "where": "\u201cInitiate short-course NSAID\u201d"
+      },
+      {
+        "finding": "uric acid level ordered",
+        "status": "mentioned",
+        "where": "\u201cobtain uric acid level\u201d"
+      },
+      {
+        "finding": "start allopurinol once the flare settles",
+        "status": "mentioned",
+        "where": "\u201cstart allopurinol following resolution of the flare\u201d"
+      }
+    ]
+  }
+}

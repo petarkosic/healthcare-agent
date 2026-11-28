@@ -1,0 +1,17 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "Troponin I result of 0.28 ng/mL is above the reference range of 0.00-0.04 ng/mL and is flagged as critical.",
+      "Documented allergies to Sulfa and Peanuts."
+    ],
+    "overview": "The patient is a 51-year-old male with coronary artery disease and hypertension, currently recovering from a recent catheterization. The patient has documented allergies to Sulfa and Peanuts. During the most recent follow-up, the patient reported no chest pain or bleeding, and the access site was healing well. Current medications include Aspirin, Atorvastatin, Metoprolol, and Lisinopril. Vitals measured on 2026-09-21 show blood pressure 119/71 is within normal limits, heart rate 79 bpm is normal, temperature 37.30\u00b0C is normal, and oxygen saturation 98.20% is normal. A previous Troponin I result of 0.28 ng/mL from 2026-04-23 is above the reference range of 0.00-0.04 ng/mL and is flagged as critical.",
+    "suggested_questions": [
+      "Have you experienced any new or worsening chest pain, shortness of breath, or palpitations since your last visit?",
+      "Are you experiencing any side effects from your current cardiac medications, such as muscle aches or dizziness?",
+      "Have you been able to begin the cardiac rehabilitation program as discussed?",
+      "Are you strictly avoiding all products containing sulfa or peanuts?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "PPW3Eptv"
+}

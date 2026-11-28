@@ -1,0 +1,77 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 47 years old.",
+        "evidence": "DEMOGRAPHICS: 47yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 47yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Penicillin.",
+        "evidence": "ALLERGIES: ['Penicillin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The visit occurred on 2026-11-27.",
+        "evidence": "'date': '2026-11-27T10:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied lightheadedness after the Amlodipine dose increase.",
+        "evidence": "Subjective: denies lightheadedness or swelling since the Amlodipine dose increase.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied swelling after the Amlodipine dose increase.",
+        "evidence": "Subjective: denies lightheadedness or swelling since the Amlodipine dose increase.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current blood pressure was 138/85.",
+        "evidence": "'blood_pressure': '138/85'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure of 138/85 was improved compared to previous visits.",
+        "evidence": "Objective: BP improved compared to the last two visits.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Lisinopril 10 mg once daily.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Amlodipine 5 mg once daily.",
+        "evidence": "- Amlodipine: 5mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "A lipid panel was recorded on 2026-03-12.",
+        "evidence": "'date': '2026-03-12T09:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL result was 152 mg/dL.",
+        "evidence": "'result': '152', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL result was above the reference range of <100 mg/dL.",
+        "evidence": "'result': '152', 'unit': 'mg/dL', 'reference_range': '<100', 'status': 'abnormal'",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "The patient was started on warfarin when their atrial fibrillation was first identified on April 17, 2026.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "heart rhythm atrial fibrillation blood thinner"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

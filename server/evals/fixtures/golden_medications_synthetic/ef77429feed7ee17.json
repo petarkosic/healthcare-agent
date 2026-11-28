@@ -1,0 +1,14 @@
+{
+  "medications": {
+    "current_medications": [],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "0mg",
+        "frequency": "none",
+        "name": "None",
+        "reason": "Patient has no chronic conditions and current cholesterol and blood pressure are within normal limits."
+      }
+    ]
+  }
+}

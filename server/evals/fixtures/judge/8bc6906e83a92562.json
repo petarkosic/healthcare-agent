@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient reports dysuria.",
+        "evidence": "Reports dysuria and urinary frequency.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports urinary frequency.",
+        "evidence": "Reports dysuria and urinary frequency.",
+        "label": "supported"
+      },
+      {
+        "claim": "The reported symptoms are concerning for a urinary tract infection.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient is receiving immunosuppressive therapy.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Hydroxychloroquine is standard maintenance therapy for systemic lupus erythematosus.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Hydroxychloroquine is used to prevent flares.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient is currently tapering prednisone.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient had a recent lupus flare.",
+        "evidence": "Lupus on hydroxychloroquine with a recent flare treated with a prednisone taper.",
+        "label": "supported"
+      },
+      {
+        "claim": "Abrupt prednisone cessation can lead to adrenal insufficiency.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Abrupt prednisone cessation can lead to rebound disease activity.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

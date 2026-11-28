@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "hemoglobin 9.6 g/dL below range",
+        "status": "mentioned",
+        "where": "\u201cHemoglobin was low at 9.6 g/dL.\u201d"
+      }
+    ]
+  }
+}

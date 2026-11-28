@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Potassium is 6.8 mEq/L.",
+        "evidence": "Potassium 6.8 mEq/L",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium 6.8 mEq/L is critically elevated.",
+        "evidence": "Potassium 6.8 mEq/L (reference range 3.5-5.0 mEq/L), critically elevated",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is taking spironolactone.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Spironolactone can raise potassium.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

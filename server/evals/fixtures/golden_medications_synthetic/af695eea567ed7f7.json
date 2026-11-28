@@ -1,0 +1,20 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "500mg",
+        "frequency": "as needed",
+        "name": "Acetaminophen"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "500mg",
+        "frequency": "as needed",
+        "name": "Acetaminophen",
+        "reason": "Patient has a documented NSAID allergy; acetaminophen is a safe alternative for mild back pain."
+      }
+    ]
+  }
+}

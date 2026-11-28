@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "HbA1c is 7.8%.",
+        "evidence": "HbA1c 7.8%",
+        "label": "supported"
+      },
+      {
+        "claim": "HbA1c is 7.8%.",
+        "evidence": "HbA1c 7.8%",
+        "label": "supported"
+      }
+    ]
+  }
+}

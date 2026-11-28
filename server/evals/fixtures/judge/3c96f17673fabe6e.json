@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Aspirin 325 mg was given.",
+        "evidence": "Given ASA 325mg",
+        "label": "supported"
+      },
+      {
+        "claim": "One sublingual nitroglycerin dose was given.",
+        "evidence": "NTG sl x1",
+        "label": "supported"
+      },
+      {
+        "claim": "There was some relief.",
+        "evidence": "some relief",
+        "label": "supported"
+      }
+    ]
+  }
+}

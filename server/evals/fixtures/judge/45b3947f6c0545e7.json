@@ -1,0 +1,62 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The potassium level is 6.8 mEq/L.",
+        "evidence": "Potassium 6.8 mEq/L",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium level is critically elevated.",
+        "evidence": "critically elevated",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports muscle weakness.",
+        "evidence": "Reports muscle weakness",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports palpitations.",
+        "evidence": "Reports muscle weakness and palpitations.",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium level is associated with the symptoms of muscle weakness and palpitations.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The potassium level poses a risk of life-threatening cardiac arrhythmias.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Lisinopril is an ACE inhibitor.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Lisinopril can exacerbate hyperkalemia.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Lisinopril can exacerbate hyperkalemia particularly in patients with stage 3 CKD.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Dietary restriction can prevent further elevation of serum potassium.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient is in a critical state.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

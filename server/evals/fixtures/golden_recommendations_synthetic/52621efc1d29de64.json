@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Review home blood pressure logs to determine if a diagnosis of hypertension is confirmed."
+      },
+      "priority": "routine",
+      "reason": "The patient's office reading of 140/90 mmHg is at the hypertension threshold and requires confirmation of sustained elevation.",
+      "recommendation": "Initiate home blood pressure monitoring twice daily for one week"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Non-pharmacological interventions are the first-line approach for stage 1 hypertension in asymptomatic patients.",
+      "recommendation": "Implement lifestyle modifications including a low-sodium diet and regular aerobic exercise"
+    },
+    {
+      "follow_up": {
+        "offset_days": 14,
+        "reason": "Re-evaluate blood pressure status to determine if pharmacological intervention is necessary."
+      },
+      "priority": "high",
+      "reason": "A single reading of 140/90 mmHg is insufficient for a definitive diagnosis of hypertension without further clinical assessment.",
+      "recommendation": "Schedule a follow-up office visit for repeat blood pressure measurement"
+    }
+  ]
+}

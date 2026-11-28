@@ -1,0 +1,37 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "5mg",
+        "frequency": "daily",
+        "name": "Warfarin"
+      },
+      {
+        "dosage": "25mg",
+        "frequency": "twice daily",
+        "name": "Metoprolol"
+      },
+      {
+        "dosage": "50mcg",
+        "frequency": "daily",
+        "name": "Levothyroxine"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "change",
+        "dosage": "Adjusted per provider",
+        "frequency": "daily",
+        "name": "Warfarin",
+        "reason": "INR is 1.4, which is subtherapeutic relative to the target range of 2.0-3.0"
+      },
+      {
+        "action": "add",
+        "dosage": "500mg",
+        "frequency": "as needed",
+        "name": "Acetaminophen",
+        "reason": "Analgesic for pain; avoids NSAIDs which increase bleeding risk with warfarin and avoids codeine due to documented allergy"
+      }
+    ]
+  }
+}

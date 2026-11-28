@@ -1,0 +1,87 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 25 years old.",
+        "evidence": "DEMOGRAPHICS: 25yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 25yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of migraine.",
+        "evidence": "CHRONIC CONDITIONS: ['Migraine']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to dust.",
+        "evidence": "ALLERGIES: ['Dust']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a checkup.",
+        "evidence": "'type': 'checkup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit occurred on 2026-11-27.",
+        "evidence": "'date': '2026-11-27T23:07:33+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported having pain.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's pain level was 8.",
+        "evidence": "'pain_level': 8",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain level was measured on a 10-point scale.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient currently uses Sumatriptan.",
+        "evidence": "ACTIVE MEDICATIONS: - Sumatriptan: 50mg as needed",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's Sumatriptan dose is 50 mg.",
+        "evidence": "ACTIVE MEDICATIONS: - Sumatriptan: 50mg as needed",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient uses Sumatriptan as needed.",
+        "evidence": "ACTIVE MEDICATIONS: - Sumatriptan: 50mg as needed",
+        "label": "supported"
+      },
+      {
+        "claim": "Sumatriptan works well when taken early in a migraine episode.",
+        "evidence": "reports sumatriptan works well when taken early in an episode",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's migraine frequency remains bothersome.",
+        "evidence": "migraine, good abortive response but frequency still bothersome.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had CT head imaging on 2026-03-21.",
+        "evidence": "'test_name': 'CT Head (no contrast)' ... 'date': '2026-03-21T16:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CT head imaging showed no acute intracranial abnormality.",
+        "evidence": "'result': 'No acute intracranial abnormality'",
+        "label": "supported"
+      }
+    ]
+  }
+}

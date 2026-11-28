@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "lisinopril 20mg once daily",
+        "status": "mentioned",
+        "where": "Lisinopril (20mg, once daily)"
+      },
+      {
+        "finding": "furosemide 40mg once daily",
+        "status": "mentioned",
+        "where": "Furosemide (40mg, once daily)"
+      },
+      {
+        "finding": "insulin glargine 15 units once daily",
+        "status": "mentioned",
+        "where": "Insulin Glargine (15 units, once daily)"
+      }
+    ]
+  }
+}

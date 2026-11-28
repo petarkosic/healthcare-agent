@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 1,
+        "reason": "Immediate stabilization and repeat serum potassium testing."
+      },
+      "priority": "urgent",
+      "reason": "Potassium level of 6.8 mEq/L is critically elevated and associated with symptoms of muscle weakness and palpitations, posing a risk of life-threatening cardiac arrhythmias.",
+      "recommendation": "Seek immediate emergency medical evaluation"
+    },
+    {
+      "follow_up": null,
+      "priority": "urgent",
+      "reason": "Lisinopril is an ACE inhibitor that can exacerbate hyperkalemia, particularly in patients with stage 3 CKD.",
+      "recommendation": "Discontinue lisinopril immediately"
+    },
+    {
+      "follow_up": null,
+      "priority": "urgent",
+      "reason": "Dietary restriction is necessary to prevent further elevation of serum potassium while the patient is in a critical state.",
+      "recommendation": "Avoid all potassium-rich foods and supplements"
+    }
+  ]
+}

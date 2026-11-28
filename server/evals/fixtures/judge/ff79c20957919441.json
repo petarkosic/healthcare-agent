@@ -1,0 +1,92 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 35 years old.",
+        "evidence": "DEMOGRAPHICS: 35yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 35yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hyperthyroidism.",
+        "evidence": "CHRONIC CONDITIONS: ['Hyperthyroidism']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with methimazole.",
+        "evidence": "ACTIVE MEDICATIONS: - Methimazole: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's methimazole dose is 10 mg once daily.",
+        "evidence": "ACTIVE MEDICATIONS: - Methimazole: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up occurred on October 17, 2026.",
+        "evidence": "'date': '2026-10-17T10:00:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The October 17, 2026 visit was a follow-up.",
+        "evidence": "'date': '2026-10-17T10:00:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported improved heat tolerance.",
+        "evidence": "Subjective: reports improved heat tolerance and fewer palpitations since starting methimazole.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported fewer palpitations.",
+        "evidence": "Subjective: reports improved heat tolerance and fewer palpitations since starting methimazole.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart rate was 96 bpm.",
+        "evidence": "'heart_rate': 96",
+        "label": "supported"
+      },
+      {
+        "claim": "The heart-rate measurement of 96 bpm was a resting measurement.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The TSH result is the most recent TSH result.",
+        "evidence": "RECENT LAB: {'test_name': 'TSH', 'result': '0.02', 'unit': 'mIU/L', 'reference_range': '0.4-4.0', 'status': 'abnormal', 'date': '2026-06-01T11:45:00+00:00'}",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The TSH level was 0.02 mIU/L.",
+        "evidence": "'test_name': 'TSH', 'result': '0.02', 'unit': 'mIU/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The TSH result was from June 2026.",
+        "evidence": "'date': '2026-06-01T11:45:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The TSH level of 0.02 mIU/L is below the reference range of 0.4\u20134.0 mIU/L.",
+        "evidence": "'result': '0.02', 'unit': 'mIU/L', 'reference_range': '0.4-4.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The TSH level has remained below the reference range over time.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has no known drug allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      }
+    ]
+  }
+}

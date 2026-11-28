@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is currently using a nasal steroid spray.",
+        "evidence": "Currently using a nasal steroid spray.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has sinus congestion.",
+        "evidence": "Patient with sinus congestion",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented penicillin allergy.",
+        "evidence": "a documented penicillin allergy",
+        "label": "supported"
+      }
+    ]
+  }
+}

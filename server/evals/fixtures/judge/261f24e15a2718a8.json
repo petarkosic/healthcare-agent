@@ -1,0 +1,47 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has a documented aspirin allergy.",
+        "evidence": "Documented aspirin allergy",
+        "label": "supported"
+      },
+      {
+        "claim": "Acetaminophen is a safe pain-relief option for this patient.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has seasonal allergic rhinitis.",
+        "evidence": "Seasonal allergic rhinitis",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's symptoms are currently well-controlled.",
+        "evidence": "controlled on cetirizine",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's allergic rhinitis is controlled on acetaminophen.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The allergy panel was positive for dust mite.",
+        "evidence": "Allergy panel positive for pollen and dust mite.",
+        "label": "supported"
+      },
+      {
+        "claim": "Dust mites may contribute to the patient's nasal congestion.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has nasal congestion.",
+        "evidence": "with nasal congestion and sneezing",
+        "label": "supported"
+      }
+    ]
+  }
+}

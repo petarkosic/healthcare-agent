@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Recheck serum potassium levels to monitor for improvement after medication adjustment."
+      },
+      "priority": "high",
+      "reason": "Your potassium level is elevated at 5.4 mEq/L in the setting of CKD stage 3 and current ACE-inhibitor use, which increases the risk of hyperkalemia.",
+      "recommendation": "Consult with your primary care provider regarding the adjustment or discontinuation of your ACE-inhibitor therapy."
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "You have a documented NSAID allergy, and NSAIDs are contraindicated in patients with CKD stage 3 due to the risk of further renal impairment.",
+      "recommendation": "Use acetaminophen for joint pain relief instead of NSAIDs."
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Your potassium level is currently above the reference range, and dietary modification is necessary to help manage hyperkalemia in the context of CKD.",
+      "recommendation": "Adhere to a low-potassium diet and avoid salt substitutes containing potassium."
+    }
+  ]
+}

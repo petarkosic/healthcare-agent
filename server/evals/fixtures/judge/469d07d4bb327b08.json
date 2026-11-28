@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "pain level 9",
+        "status": "mentioned",
+        "where": "\u201cpain level 9\u201d"
+      }
+    ]
+  }
+}

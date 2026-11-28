@@ -1,0 +1,32 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "1000mg",
+        "frequency": "twice daily",
+        "name": "Metformin"
+      },
+      {
+        "dosage": "100mg",
+        "frequency": "once daily",
+        "name": "Sitagliptin"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "1000mg",
+        "frequency": "twice daily",
+        "name": "Metformin",
+        "reason": "HbA1c is 7.8%, indicating a need for ongoing management to improve glycemic control."
+      },
+      {
+        "action": "continue",
+        "dosage": "100mg",
+        "frequency": "once daily",
+        "name": "Sitagliptin",
+        "reason": "HbA1c is 7.8%, indicating a need for ongoing management to improve glycemic control."
+      }
+    ]
+  }
+}

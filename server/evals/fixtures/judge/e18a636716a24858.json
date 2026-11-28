@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was started on Metformin on 2026-04-14.",
+        "evidence": "[2026-04-14] Plan: start metformin",
+        "label": "supported"
+      },
+      {
+        "claim": "Sitagliptin was added on 2026-11-27.",
+        "evidence": "[2026-11-27] Plan: add sitagliptin to current regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "Sitagliptin was added as a second medication.",
+        "evidence": "[2026-11-27] Assessment: type 2 diabetes, not yet at goal on metformin monotherapy. Plan: add sitagliptin to current regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "There are no documented side effects following the addition of Sitagliptin.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

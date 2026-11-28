@@ -1,0 +1,12 @@
+{
+  "answer": "The patient is taking Warfarin (5mg once daily) for atrial fibrillation and Metoprolol (25mg twice daily) for rate control to manage their heart rhythm condition.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "status": "active"
+      },
+      "tool": "get_medications"
+    }
+  ]
+}

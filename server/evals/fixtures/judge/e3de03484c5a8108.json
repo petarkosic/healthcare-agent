@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "TSH 0.08 mIU/L",
+        "status": "mentioned",
+        "where": "\u201c0.08 mIU/L on 2025-05-26\u201d"
+      },
+      {
+        "finding": "TSH 0.02 mIU/L",
+        "status": "mentioned",
+        "where": "\u201c0.02 mIU/L on 2026-06-01\u201d"
+      }
+    ]
+  }
+}

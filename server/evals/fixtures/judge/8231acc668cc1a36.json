@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has atrial fibrillation.",
+        "evidence": "Cardiology follow-up for atrial fibrillation.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is asymptomatic.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has no palpitations.",
+        "evidence": "Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no bleeding symptoms.",
+        "evidence": "Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The rhythm is controlled.",
+        "evidence": "rhythm remains controlled on current rate-control regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR was reviewed.",
+        "evidence": "INR reviewed in clinic",
+        "label": "supported"
+      },
+      {
+        "claim": "Continue current anticoagulation medication(s).",
+        "evidence": "Continuing current anticoagulation and rate-control medications",
+        "label": "supported"
+      },
+      {
+        "claim": "Continue current rate-control medication(s).",
+        "evidence": "Continuing current anticoagulation and rate-control medications",
+        "label": "supported"
+      },
+      {
+        "claim": "Adjust doses as needed based on INR trends.",
+        "evidence": "with dose adjustment as needed based on INR trend.",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Potassium is 6.8 mEq/L.",
+        "evidence": "Potassium 6.8 mEq/L",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium is critically elevated.",
+        "evidence": "critically elevated",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "in a patient with CKD stage 3",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is on lisinopril.",
+        "evidence": "on lisinopril 10mg daily",
+        "label": "supported"
+      }
+    ]
+  }
+}

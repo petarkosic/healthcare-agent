@@ -1,0 +1,17 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "Blood pressure 147/91 mmHg is elevated",
+      "Creatinine 2.0 mg/dL is above the reference range"
+    ],
+    "overview": "The 78-year-old patient with type 2 diabetes and stage 3 chronic kidney disease was seen for a follow-up on October 9, 2026. The patient reports no new symptoms, and a foot exam was unremarkable. Current medications include Insulin Glargine 20 units daily and Lisinopril 10mg daily. The patient has no known allergies. Clinical findings include an elevated blood pressure of 147/91 mmHg and an abnormal creatinine level of 2.0 mg/dL, which is above the reference range of 0.6-1.2 mg/dL. The current plan is to continue the existing medication regimen with a follow-up for repeat labs in three months.",
+    "suggested_questions": [
+      "Have you noticed any swelling in your legs or ankles recently?",
+      "Are you experiencing any dizziness or lightheadedness with your current blood pressure medication?",
+      "How have your daily blood glucose readings been trending since your last visit?",
+      "Are you experiencing any changes in your urinary frequency or output?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "P1GnpMNt"
+}

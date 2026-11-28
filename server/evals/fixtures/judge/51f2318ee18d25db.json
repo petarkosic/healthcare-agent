@@ -1,0 +1,117 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 49 years old.",
+        "evidence": "49yo",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of gout.",
+        "evidence": "'Gout' in CHRONIC CONDITIONS",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking allopurinol 300 mg daily.",
+        "evidence": "ACTIVE MEDICATIONS: - Allopurinol: 300mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up was on October 15, 2026.",
+        "evidence": "'date': '2026-10-15T10:00:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported that toe pain had fully resolved.",
+        "evidence": "Subjective: toe pain from the flare has fully resolved",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied new joint symptoms.",
+        "evidence": "denies new joint symptoms since starting allopurinol",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no tenderness.",
+        "evidence": "Objective: right first MTP joint no longer tender",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no erythema.",
+        "evidence": "no erythema",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no swelling.",
+        "evidence": "no ... swelling",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure was 118/79.",
+        "evidence": "'blood_pressure': '118/79'",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure 118/79 is within normal limits.",
+        "evidence": "'blood_pressure': '118/79'",
+        "label": "supported"
+      },
+      {
+        "claim": "Heart rate was 67 bpm.",
+        "evidence": "'heart_rate': 67",
+        "label": "supported"
+      },
+      {
+        "claim": "Heart rate 67 bpm is within normal limits.",
+        "evidence": "'heart_rate': 67",
+        "label": "supported"
+      },
+      {
+        "claim": "Temperature was 37.30\u00b0C.",
+        "evidence": "'temperature': Decimal('37.30')",
+        "label": "supported"
+      },
+      {
+        "claim": "Temperature 37.30\u00b0C is within normal limits.",
+        "evidence": "'temperature': Decimal('37.30')",
+        "label": "supported"
+      },
+      {
+        "claim": "Oxygen saturation was 96.10%.",
+        "evidence": "'oxygen_saturation': Decimal('96.10')",
+        "label": "supported"
+      },
+      {
+        "claim": "Oxygen saturation 96.10% is within normal limits.",
+        "evidence": "'oxygen_saturation': Decimal('96.10')",
+        "label": "supported"
+      },
+      {
+        "claim": "The previous uric acid level was 8.9 mg/dL.",
+        "evidence": "'test_name': 'Uric Acid', 'result': '8.9', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The uric acid reference range was 3.4\u20137.0 mg/dL.",
+        "evidence": "'reference_range': '3.4-7.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The uric acid level was abnormal.",
+        "evidence": "'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      }
+    ]
+  }
+}

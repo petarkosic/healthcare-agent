@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The visit concerns a flare of right knee pain.",
+        "evidence": "Orthopedic evaluation for a flare of right knee pain",
+        "label": "supported"
+      },
+      {
+        "claim": "The flare has lasted one week.",
+        "evidence": "over the past week",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain is worse with stairs.",
+        "evidence": "worse with stairs",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain is worse with prolonged standing.",
+        "evidence": "worse with stairs and prolonged standing",
+        "label": "supported"
+      },
+      {
+        "claim": "There is mild joint line tenderness.",
+        "evidence": "mild joint line tenderness",
+        "label": "supported"
+      },
+      {
+        "claim": "There is trace effusion.",
+        "evidence": "trace effusion",
+        "label": "supported"
+      },
+      {
+        "claim": "Range of motion is stable compared to baseline.",
+        "evidence": "stable range of motion compared to baseline",
+        "label": "supported"
+      },
+      {
+        "claim": "Activity modification was recommended/discussed.",
+        "evidence": "Discussed activity modification",
+        "label": "supported"
+      },
+      {
+        "claim": "NSAIDs are to be continued as needed.",
+        "evidence": "will continue NSAID as needed",
+        "label": "supported"
+      }
+    ]
+  }
+}

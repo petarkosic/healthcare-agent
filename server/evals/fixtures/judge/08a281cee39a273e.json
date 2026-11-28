@@ -1,0 +1,47 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has seasonal allergic rhinitis.",
+        "evidence": "Seasonal allergic rhinitis",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's seasonal allergic rhinitis is controlled.",
+        "evidence": "controlled on cetirizine",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has sneezing.",
+        "evidence": "sneezing",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has nasal congestion.",
+        "evidence": "nasal congestion",
+        "label": "supported"
+      },
+      {
+        "claim": "A medication provides pain relief for the headache.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient reports a headache.",
+        "evidence": "reports a headache",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain-relief medication is a safe alternative for a patient with aspirin allergy.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has a documented aspirin allergy.",
+        "evidence": "Documented aspirin allergy",
+        "label": "supported"
+      }
+    ]
+  }
+}

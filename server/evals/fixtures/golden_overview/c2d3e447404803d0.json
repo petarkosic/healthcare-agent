@@ -1,0 +1,17 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "BNP level of 620 pg/mL is critical and significantly above the reference range of <100 pg/mL.",
+      "Documented allergy to Penicillin."
+    ],
+    "overview": "The patient is a 66-year-old male with a documented allergy to Penicillin, chronic heart failure, and COPD. During the most recent follow-up on 2026-10-03, the patient reported improved breathing and reduced swelling. Clinical assessment noted clearer lungs and mild residual lower extremity edema, with a plan to continue the current diuretic regimen of Furosemide 80mg twice daily. Current vitals include blood pressure 116/75, heart rate 83 bpm, temperature 36.70\u00b0C, oxygen saturation 93.30%, and BMI 30.86. A previous BNP lab result of 620 pg/mL from 2026-05-11 is critical as it is above the reference range of <100 pg/mL.",
+    "suggested_questions": [
+      "Have you noticed any recent fluctuations in your daily weight?",
+      "Are you experiencing any new or worsening shortness of breath during physical activity?",
+      "Are you consistently adhering to your daily medication schedule for heart failure and COPD?",
+      "Have you noticed any increase in swelling in your legs or ankles since your last visit?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "Pu2p9sTw"
+}

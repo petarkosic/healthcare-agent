@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck HbA1c",
+        "status": "mentioned",
+        "where": "\u201cSchedule a repeat HbA1c test\u201d"
+      },
+      {
+        "finding": "counsel on diet and exercise",
+        "status": "mentioned",
+        "where": "\u201cAdopt a balanced diet focusing on low-glycemic index foods and increased physical activity\u201d"
+      }
+    ]
+  }
+}

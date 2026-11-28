@@ -1,0 +1,27 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Cetirizine"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Cetirizine",
+        "reason": "Maintains control of seasonal allergic rhinitis symptoms including sneezing and congestion."
+      },
+      {
+        "action": "add",
+        "dosage": "500mg",
+        "frequency": "as needed",
+        "name": "Acetaminophen",
+        "reason": "Provides pain relief for headache; safe alternative for patients with a documented aspirin allergy."
+      }
+    ]
+  }
+}

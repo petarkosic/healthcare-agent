@@ -1,0 +1,62 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "BNP was 620 pg/mL.",
+        "evidence": "BNP 620 pg/mL",
+        "label": "supported"
+      },
+      {
+        "claim": "BNP was critically elevated at the acute presentation.",
+        "evidence": "critically elevated at the acute presentation",
+        "label": "supported"
+      },
+      {
+        "claim": "The BNP finding indicates acute decompensated heart failure.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Weight gain was reported since the acute presentation.",
+        "evidence": "with weight gain and exertional dyspnea reported since",
+        "label": "supported"
+      },
+      {
+        "claim": "Exertional dyspnea was reported since the acute presentation.",
+        "evidence": "with weight gain and exertional dyspnea reported since",
+        "label": "supported"
+      },
+      {
+        "claim": "The weight gain and exertional dyspnea support a diagnosis of acute decompensated heart failure.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has a documented penicillin allergy.",
+        "evidence": "Documented penicillin allergy.",
+        "label": "supported"
+      },
+      {
+        "claim": "Weight gain indicates fluid retention.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has heart failure.",
+        "evidence": "Heart failure and COPD.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has COPD.",
+        "evidence": "Heart failure and COPD.",
+        "label": "supported"
+      },
+      {
+        "claim": "COPD complicates the management of exertional dyspnea.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

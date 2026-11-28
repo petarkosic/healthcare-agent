@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has chronic kidney disease.",
+        "evidence": "Assessment: chronic kidney disease",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies decreased urine output.",
+        "evidence": "Subjective: denies decreased urine output, swelling, or shortness of breath.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies swelling.",
+        "evidence": "Subjective: denies decreased urine output, swelling, or shortness of breath.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies shortness of breath.",
+        "evidence": "Subjective: denies decreased urine output, swelling, or shortness of breath.",
+        "label": "supported"
+      },
+      {
+        "claim": "Physical exam is negative for peripheral edema.",
+        "evidence": "Objective: no peripheral edema on exam.",
+        "label": "supported"
+      }
+    ]
+  }
+}

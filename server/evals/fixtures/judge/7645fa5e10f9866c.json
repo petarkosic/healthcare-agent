@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's blood pressure is 140/90 mmHg.",
+        "evidence": "Blood pressure 140/90 mmHg",
+        "label": "supported"
+      },
+      {
+        "claim": "The 140/90 mmHg reading was obtained in an office.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A blood pressure of 140/90 mmHg is exactly at the hypertension threshold.",
+        "evidence": "exactly at the hypertension threshold",
+        "label": "supported"
+      },
+      {
+        "claim": "Non-pharmacological interventions are the first-line approach for stage 1 hypertension.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has stage 1 hypertension.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient is asymptomatic.",
+        "evidence": "Asymptomatic.",
+        "label": "supported"
+      },
+      {
+        "claim": "The overview describes a single reading of 140/90 mmHg.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A single reading of 140/90 mmHg is insufficient for a definitive hypertension diagnosis.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A definitive hypertension diagnosis requires further clinical assessment.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck INR",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "adjust warfarin dose to reach the target INR range",
+        "status": "mentioned",
+        "where": "\u201cContact the anticoagulation clinic or primary provider to adjust warfarin dosage\u201d; the target range is stated as \u201c2.0-3.0\u201d"
+      }
+    ]
+  }
+}

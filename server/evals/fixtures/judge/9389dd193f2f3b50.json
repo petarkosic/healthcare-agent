@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has atrial fibrillation.",
+        "evidence": "confirms atrial fibrillation",
+        "label": "supported"
+      },
+      {
+        "claim": "The atrial fibrillation is new-onset.",
+        "evidence": "new-onset atrial fibrillation",
+        "label": "supported"
+      },
+      {
+        "claim": "The ventricular rate is controlled.",
+        "evidence": "with controlled ventricular rate",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports intermittent palpitations.",
+        "evidence": "Patient reports intermittent palpitations over the past month",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies syncope.",
+        "evidence": "denies syncope",
+        "label": "supported"
+      },
+      {
+        "claim": "Warfarin was started for anticoagulation.",
+        "evidence": "Started on warfarin for anticoagulation",
+        "label": "supported"
+      },
+      {
+        "claim": "Metoprolol was started for rate control.",
+        "evidence": "metoprolol for rate control",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was counseled on INR monitoring requirements.",
+        "evidence": "counseled on INR monitoring requirements",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was counseled on bleeding precautions.",
+        "evidence": "bleeding precautions",
+        "label": "supported"
+      }
+    ]
+  }
+}

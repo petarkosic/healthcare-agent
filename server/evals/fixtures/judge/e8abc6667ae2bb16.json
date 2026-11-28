@@ -1,0 +1,62 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has shortness of breath.",
+        "evidence": "c/o SOB",
+        "label": "supported"
+      },
+      {
+        "claim": "The shortness of breath has lasted 3 days.",
+        "evidence": "SOB x3d",
+        "label": "supported"
+      },
+      {
+        "claim": "The shortness of breath is exertional.",
+        "evidence": "worse w/ exertion",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has orthopnea.",
+        "evidence": "+orthopnea",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient uses two pillows.",
+        "evidence": "2 pillow",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has bilateral lower extremity edema.",
+        "evidence": "bilat LE edema",
+        "label": "supported"
+      },
+      {
+        "claim": "The bilateral lower extremity edema is 2+.",
+        "evidence": "bilat LE edema 2+",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has gained 4 lbs.",
+        "evidence": "wt up 4lb",
+        "label": "supported"
+      },
+      {
+        "claim": "The weight gain is 4 lbs.",
+        "evidence": "wt up 4lb",
+        "label": "supported"
+      },
+      {
+        "claim": "BNP is pending.",
+        "evidence": "BNP pending",
+        "label": "supported"
+      },
+      {
+        "claim": "Furosemide is to be increased to 40 mg twice daily.",
+        "evidence": "cont furosemide 40 daily, inc to bid",
+        "label": "supported"
+      }
+    ]
+  }
+}

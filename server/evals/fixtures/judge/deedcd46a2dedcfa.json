@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "started on warfarin",
+        "status": "mentioned",
+        "where": "\u201cThe patient was started on warfarin\u201d"
+      }
+    ]
+  }
+}

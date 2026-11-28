@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The current HbA1c is 7.8%.",
+        "evidence": "HbA1c 7.8%",
+        "label": "supported"
+      },
+      {
+        "claim": "The 4.0-5.6% range is a target range.",
+        "evidence": "HbA1c 7.8% (reference range 4.0-5.6%)",
+        "label": "unsupported"
+      },
+      {
+        "claim": "HbA1c 7.8% is above the target range of 4.0-5.6%.",
+        "evidence": "HbA1c 7.8% (reference range 4.0-5.6%), above range at diagnosis",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient is on metformin and sitagliptin.",
+        "evidence": "Type 2 diabetes on metformin and sitagliptin",
+        "label": "supported"
+      },
+      {
+        "claim": "The HbA1c of 7.8% is elevated.",
+        "evidence": "HbA1c 7.8% (reference range 4.0-5.6%), above range at diagnosis",
+        "label": "supported"
+      }
+    ]
+  }
+}

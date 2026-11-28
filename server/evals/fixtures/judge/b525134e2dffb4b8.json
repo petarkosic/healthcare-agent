@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no dizziness or excessive urination since the diuretic dose change",
+        "status": "mentioned",
+        "where": "\u201ctolerating the current diuretic dose without dizziness or polyuria\u201d"
+      },
+      {
+        "finding": "no orthostatic drop on exam",
+        "status": "mentioned",
+        "where": "\u201cPhysical exam shows no orthostatic hypotension\u201d"
+      },
+      {
+        "finding": "electrolytes reviewed and fine",
+        "status": "mentioned",
+        "where": "\u201celectrolytes are within normal limits\u201d"
+      },
+      {
+        "finding": "continue as-is",
+        "status": "mentioned",
+        "where": "\u201cPlan is to continue current therapy\u201d"
+      },
+      {
+        "finding": "recheck electrolytes at the next visit",
+        "status": "absent",
+        "where": "\u201crecheck electrolytes\u201d"
+      }
+    ]
+  }
+}

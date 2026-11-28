@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck blood pressure",
+        "status": "mentioned",
+        "where": "\u201cMonitor blood pressure at home twice daily\u201d"
+      },
+      {
+        "finding": "reinforce medication adherence and schedule follow-up",
+        "status": "mentioned",
+        "where": "\u201cSchedule an urgent follow-up appointment\u201d and \u201cPerform a medication adherence review\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "The most recent Troponin I result from April 23, 2026, was 0.28 ng/mL. This result was flagged as critical, as it is above the reference range of 0.00-0.04 ng/mL.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "test_name": "troponin"
+      },
+      "tool": "get_labs"
+    }
+  ]
+}

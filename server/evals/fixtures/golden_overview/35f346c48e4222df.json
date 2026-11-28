@@ -1,0 +1,16 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "Documented allergy to latex",
+      "Hemoglobin 9.6 g/dL is below the reference range of 12.0-15.5 g/dL"
+    ],
+    "overview": "The patient is a 29-year-old female with a documented allergy to latex and a chronic condition of iron deficiency anemia. During the most recent follow-up on 2026-10-01, the patient reported improved energy levels while taking Ferrous Sulfate 325mg daily. Clinical examination showed improved conjunctival pallor. The most recent hemoglobin result from 2026-05-08 was 9.6 g/dL, which is below the reference range of 12.0-15.5 g/dL. Current vitals include a blood pressure of 119/70, heart rate of 88 bpm, temperature of 37.10\u00b0C, oxygen saturation of 99.30%, BMI of 31.91, and a pain level of 1.",
+    "suggested_questions": [
+      "Are you experiencing any gastrointestinal side effects from the Ferrous Sulfate?",
+      "Have you noticed any new symptoms such as shortness of breath or dizziness?",
+      "Are you consistently taking the iron supplement every day as prescribed?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "PWof1uK1"
+}

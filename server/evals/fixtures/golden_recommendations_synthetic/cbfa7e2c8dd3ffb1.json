@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "The patient is tolerating the medication well without muscle symptoms, which is essential for managing the elevated LDL cholesterol of 172 mg/dL.",
+      "recommendation": "Continue rosuvastatin therapy as prescribed"
+    },
+    {
+      "follow_up": {
+        "offset_days": 42,
+        "reason": "Evaluate lipid profile response to current statin therapy."
+      },
+      "priority": "high",
+      "reason": "The initial LDL cholesterol of 172 mg/dL is significantly above the goal of <100 mg/dL, requiring monitoring of treatment efficacy.",
+      "recommendation": "Schedule a follow-up lipid panel to assess response to rosuvastatin"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Lifestyle modifications are foundational components of hyperlipidemia management alongside pharmacotherapy.",
+      "recommendation": "Maintain a heart-healthy diet and regular physical activity"
+    }
+  ]
+}

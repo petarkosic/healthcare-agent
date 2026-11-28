@@ -1,0 +1,37 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "20mg",
+        "frequency": "daily",
+        "name": "Lisinopril"
+      },
+      {
+        "dosage": "40mg",
+        "frequency": "daily",
+        "name": "Furosemide"
+      },
+      {
+        "dosage": "15 units",
+        "frequency": "daily",
+        "name": "Insulin Glargine"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "change",
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Lisinopril",
+        "reason": "Reduce dose due to hyperkalemia (potassium 5.4 mEq/L) in the setting of CKD stage 3."
+      },
+      {
+        "action": "add",
+        "dosage": "500mg",
+        "frequency": "as needed",
+        "name": "Acetaminophen",
+        "reason": "Provide pain relief for joint aches while avoiding NSAIDs due to documented allergy."
+      }
+    ]
+  }
+}

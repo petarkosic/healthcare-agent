@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "atherosclerotic heart disease",
+        "status": "mentioned",
+        "where": "Atherosclerotic heart disease"
+      },
+      {
+        "finding": "essential hypertension",
+        "status": "mentioned",
+        "where": "Essential (primary) hypertension"
+      }
+    ]
+  }
+}

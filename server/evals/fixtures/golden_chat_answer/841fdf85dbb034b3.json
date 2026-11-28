@@ -1,0 +1,12 @@
+{
+  "answer": "The patient is making good progress with the cardiac rehabilitation program. As of the most recent note on February 15, 2025, the patient reported attending sessions regularly and denied experiencing chest pain or dyspnea with exertion. The assessment noted good progress, and the plan was to continue the program.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "cardiac rehabilitation"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

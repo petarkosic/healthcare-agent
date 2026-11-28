@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "BNP is elevated at 620 pg/mL.",
+        "evidence": "BNP 620 pg/mL (reference range <100 pg/mL), critically elevated at the acute presentation",
+        "label": "supported"
+      },
+      {
+        "claim": "Weight gain was reported.",
+        "evidence": "with weight gain and exertional dyspnea reported since.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has heart failure.",
+        "evidence": "Heart failure and COPD.",
+        "label": "supported"
+      },
+      {
+        "claim": "There was an acute presentation with BNP of 620 pg/mL.",
+        "evidence": "BNP 620 pg/mL (reference range <100 pg/mL), critically elevated at the acute presentation",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has COPD symptoms.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Exertional dyspnea was reported.",
+        "evidence": "with weight gain and exertional dyspnea reported since.",
+        "label": "supported"
+      }
+    ]
+  }
+}

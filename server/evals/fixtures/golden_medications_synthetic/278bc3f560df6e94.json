@@ -1,0 +1,25 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "200mg",
+        "frequency": "twice daily",
+        "name": "Hydroxychloroquine"
+      },
+      {
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Prednisone"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "add",
+        "dosage": "100mg",
+        "frequency": "twice daily",
+        "name": "Nitrofurantoin",
+        "reason": "Treatment for dysuria and urinary frequency; selected as a non-penicillin alternative for suspected urinary tract infection."
+      }
+    ]
+  }
+}

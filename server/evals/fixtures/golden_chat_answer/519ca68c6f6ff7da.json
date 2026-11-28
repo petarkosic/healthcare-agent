@@ -1,0 +1,30 @@
+{
+  "answer": "The patient's creatinine levels have been measured twice: 1.9 mg/dL on 2024-04-21 and 2.3 mg/dL on 2026-04-20. Both results are above the reference range of 0.6-1.2 mg/dL.",
+  "chart_data": {
+    "label": "Creatinine (mg/dL)",
+    "lines": [
+      {
+        "name": "Creatinine",
+        "points": [
+          {
+            "date": "2024-04-21",
+            "value": 1.9
+          },
+          {
+            "date": "2026-04-20",
+            "value": 2.3
+          }
+        ]
+      }
+    ],
+    "type": "line"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "test_name": "creatinine"
+      },
+      "tool": "get_labs"
+    }
+  ]
+}

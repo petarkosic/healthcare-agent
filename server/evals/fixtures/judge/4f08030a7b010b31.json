@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's knee pain is resolved.",
+        "evidence": "he said the knee is fine",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's sleep is normal.",
+        "evidence": "sleeping okay",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's appetite is normal.",
+        "evidence": "appetite normal",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's potassium is 5.9.",
+        "evidence": "his potassium came back at 5.9",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hyperkalemia (potassium 5.9 is high).",
+        "evidence": "his potassium came back at 5.9 which is high",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium supplement was discontinued.",
+        "evidence": "told him to stop the potassium supplement",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Lisinopril was refilled.",
+        "evidence": "refilled the lisinopril",
+        "label": "supported"
+      }
+    ]
+  }
+}

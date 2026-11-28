@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Potassium is 5.4 mEq/L.",
+        "evidence": "Potassium 5.4 mEq/L (reference range 3.5-5.0 mEq/L) on recheck",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium 5.4 mEq/L is hyperkalemia.",
+        "evidence": "Potassium 5.4 mEq/L (reference range 3.5-5.0 mEq/L) on recheck, above range",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "in the setting of CKD stage 3",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has joint aches.",
+        "evidence": "Reports mild joint aches",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented NSAID allergy.",
+        "evidence": "with a documented NSAID allergy",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "CKD stage 3",
+        "status": "mentioned",
+        "where": "The patient has CKD stage 3"
+      },
+      {
+        "finding": "hypertension",
+        "status": "mentioned",
+        "where": "and hypertension"
+      }
+    ]
+  }
+}

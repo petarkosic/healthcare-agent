@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "CKD stage 3",
+        "status": "mentioned",
+        "where": "\u201cReduced kidney function (CKD3) is noted.\u201d"
+      }
+    ]
+  }
+}

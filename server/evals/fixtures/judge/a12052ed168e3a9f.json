@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The visit is for hypertension follow-up.",
+        "evidence": "HTN f/u.",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure is 132/84 mmHg.",
+        "evidence": "BP 132/84.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports no complaints.",
+        "evidence": "no c/o.",
+        "label": "supported"
+      },
+      {
+        "claim": "Continue current medications.",
+        "evidence": "cont meds.",
+        "label": "supported"
+      }
+    ]
+  }
+}

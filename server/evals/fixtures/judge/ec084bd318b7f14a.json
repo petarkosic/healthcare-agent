@@ -1,0 +1,97 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 52 years old.",
+        "evidence": "DEMOGRAPHICS: 52yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 52yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of sleep apnea.",
+        "evidence": "CHRONIC CONDITIONS: ['Sleep apnea']",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit occurred on October 21, 2026.",
+        "evidence": "'date': '2026-10-21T11:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "Sleep study results were reviewed at the visit.",
+        "evidence": "'chief_complaint': 'Sleep study results and CPAP review'; \u201cSubjective: discussed sleep study results confirming sleep apnea, starting CPAP therapy.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The sleep study confirmed obstructive sleep apnea.",
+        "evidence": "\u201cAssessment: obstructive sleep apnea, confirmed on sleep study.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The sleep study AHI was 28 events/hr.",
+        "evidence": "'test_name': 'Sleep Study AHI', 'result': '28', 'unit': 'events/hr'",
+        "label": "supported"
+      },
+      {
+        "claim": "The AHI of 28 events/hr is above the reference range of <5 events/hr.",
+        "evidence": "'result': '28', 'unit': 'events/hr', 'reference_range': '<5', 'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan involves initiating CPAP therapy.",
+        "evidence": "\u201cPlan: start CPAP therapy\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan involves weight management counseling.",
+        "evidence": "\u201cPlan: start CPAP therapy, weight management counseling, follow up to assess compliance.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known drug allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure is 126/68.",
+        "evidence": "'blood_pressure': '126/68'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart rate is 66 bpm.",
+        "evidence": "'heart_rate': 66",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's temperature is 36.20\u00b0C.",
+        "evidence": "'temperature': Decimal('36.20')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's oxygen saturation is 92.30%.",
+        "evidence": "'oxygen_saturation': Decimal('92.30')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's BMI is 24.91.",
+        "evidence": "'bmi': Decimal('24.91')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's pain level is 1.",
+        "evidence": "'pain_level': 1",
+        "label": "supported"
+      }
+    ]
+  }
+}

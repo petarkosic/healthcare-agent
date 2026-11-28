@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient reported numbness and tingling in both feet at night.",
+        "evidence": "patient reports numbness and tingling in both feet at night",
+        "label": "supported"
+      }
+    ]
+  }
+}

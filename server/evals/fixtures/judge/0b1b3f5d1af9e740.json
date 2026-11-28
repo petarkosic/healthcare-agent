@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has weakness in the muscles.",
+        "evidence": "Reports muscle weakness.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes lisinopril 10mg daily.",
+        "evidence": "on lisinopril 10mg daily",
+        "label": "supported"
+      }
+    ]
+  }
+}

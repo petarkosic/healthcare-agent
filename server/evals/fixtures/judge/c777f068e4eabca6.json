@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has knee osteoarthritis.",
+        "evidence": "Knee osteoarthritis with intermittent pain flares",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has intermittent pain flares.",
+        "evidence": "Knee osteoarthritis with intermittent pain flares",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no reported stomach complaints.",
+        "evidence": "No kidney or stomach complaints.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no reported kidney complaints.",
+        "evidence": "No kidney or stomach complaints.",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "aspirin allergy",
+        "status": "mentioned",
+        "where": "\u201ca documented allergy to Aspirin\u201d"
+      },
+      {
+        "finding": "seasonal allergies",
+        "status": "mentioned",
+        "where": "\u201ca history of seasonal allergies\u201d"
+      },
+      {
+        "finding": "allergy panel positive for pollen and dust mite",
+        "status": "mentioned",
+        "where": "\u201cAn allergy panel from 2026-04-29 confirmed sensitivities to pollen and dust mites.\u201d"
+      },
+      {
+        "finding": "on cetirizine 10mg once daily",
+        "status": "mentioned",
+        "where": "\u201cwhile taking Cetirizine 10mg daily\u201d"
+      }
+    ]
+  }
+}

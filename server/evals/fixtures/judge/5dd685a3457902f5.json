@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "penicillin allergy",
+        "status": "mentioned",
+        "where": "\u201ca documented allergy to Penicillin\u201d"
+      },
+      {
+        "finding": "lupus",
+        "status": "mentioned",
+        "where": "\u201ca history of Lupus\u201d and \u201csystemic lupus erythematosus\u201d"
+      },
+      {
+        "finding": "ANA titer 1:320, above reference <1:40",
+        "status": "mentioned",
+        "where": "\u201cA previous ANA Titer of 1:320 is abnormal compared to the reference range of <1:40.\u201d"
+      },
+      {
+        "finding": "on hydroxychloroquine 200mg twice daily",
+        "status": "mentioned",
+        "where": "\u201cHydroxychloroquine 200mg twice daily\u201d"
+      },
+      {
+        "finding": "on prednisone 10mg once daily",
+        "status": "mentioned",
+        "where": "\u201cPrednisone 10mg daily\u201d"
+      }
+    ]
+  }
+}

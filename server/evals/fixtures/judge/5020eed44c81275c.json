@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is being admitted for observation.",
+        "evidence": "Admit for obs.",
+        "label": "supported"
+      }
+    ]
+  }
+}

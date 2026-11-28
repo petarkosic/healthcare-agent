@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "lisinopril increased from 10mg to 20mg daily",
+        "status": "mentioned",
+        "where": "\u201cLisinopril dose increased from 10mg to 20mg daily\u201d"
+      },
+      {
+        "finding": "blood pressure still above goal on 10mg",
+        "status": "mentioned",
+        "where": "\u201cdue to uncontrolled blood pressure\u201d"
+      },
+      {
+        "finding": "tolerated 10mg without cough",
+        "status": "mentioned",
+        "where": "\u201cPatient tolerated 10mg without cough.\u201d"
+      },
+      {
+        "finding": "recheck blood pressure in 2 weeks",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

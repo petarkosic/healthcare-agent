@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "right knee pain flare over the past week, worse with stairs and prolonged standing",
+        "status": "mentioned",
+        "where": "\u201cRight knee pain flare (1 week duration), exacerbated by stairs and prolonged standing.\u201d"
+      },
+      {
+        "finding": "mild joint line tenderness and trace effusion on exam",
+        "status": "mentioned",
+        "where": "\u201cMild joint line tenderness, trace effusion\u201d"
+      },
+      {
+        "finding": "continue NSAID as needed",
+        "status": "mentioned",
+        "where": "\u201ccontinued use of NSAIDs as needed.\u201d"
+      },
+      {
+        "finding": "reassess if symptoms do not settle",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

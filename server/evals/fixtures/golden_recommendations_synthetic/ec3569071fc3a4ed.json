@@ -1,0 +1,19 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 365,
+        "reason": "Schedule next annual wellness visit."
+      },
+      "priority": "routine",
+      "reason": "Patient is in good health with all vitals and laboratory values within normal limits.",
+      "recommendation": "Maintain current healthy lifestyle habits including balanced diet and regular physical activity"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Patient currently reports no complaints and has no chronic conditions.",
+      "recommendation": "Continue monitoring for any new symptoms or changes in health status"
+    }
+  ]
+}

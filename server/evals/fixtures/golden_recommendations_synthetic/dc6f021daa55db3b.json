@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 2,
+        "reason": "Review culture results and initiate appropriate antibiotic therapy if infection is confirmed, ensuring avoidance of penicillin-class drugs."
+      },
+      "priority": "urgent",
+      "reason": "Patient reports dysuria and urinary frequency, which are concerning for a urinary tract infection in the context of immunosuppressive therapy.",
+      "recommendation": "Provide a urine sample for urinalysis and culture"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Hydroxychloroquine is the standard maintenance therapy for systemic lupus erythematosus to prevent flares.",
+      "recommendation": "Continue hydroxychloroquine as prescribed"
+    },
+    {
+      "follow_up": {
+        "offset_days": 14,
+        "reason": "Assess clinical response to the taper and monitor for signs of disease activity or steroid withdrawal."
+      },
+      "priority": "high",
+      "reason": "The patient is currently tapering prednisone following a recent lupus flare; abrupt cessation can lead to adrenal insufficiency or rebound disease activity.",
+      "recommendation": "Complete the prescribed prednisone taper"
+    }
+  ]
+}

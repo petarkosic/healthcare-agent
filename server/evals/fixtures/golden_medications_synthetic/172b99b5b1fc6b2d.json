@@ -1,0 +1,27 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "70mg",
+        "frequency": "weekly",
+        "name": "Alendronate"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "70mg",
+        "frequency": "weekly",
+        "name": "Alendronate",
+        "reason": "Patient is tolerating current therapy despite worsening DEXA T-score from -2.2 to -2.7."
+      },
+      {
+        "action": "add",
+        "dosage": "1200mg/800IU",
+        "frequency": "daily",
+        "name": "Calcium and Vitamin D3",
+        "reason": "Adjunctive therapy for osteoporosis management given the decline in T-score to -2.7."
+      }
+    ]
+  }
+}

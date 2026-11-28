@@ -1,0 +1,12 @@
+{
+  "answer": "Yes, heat intolerance has been noted in several recent visits. It was initially reported as a symptom of hyperthyroidism on 2026-06-01, and subsequent notes from 2026-10-17 indicate improvement while on methimazole. Earlier notes from 2024 and 2025 also document heat intolerance in the context of hyperthyroidism management.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "heat intolerance"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

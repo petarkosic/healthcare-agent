@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "attending cardiac rehab sessions regularly",
+        "status": "mentioned",
+        "where": "\u201creported attending sessions regularly\u201d"
+      },
+      {
+        "finding": "denies chest pain or dyspnea with exertion",
+        "status": "mentioned",
+        "where": "\u201cdenied experiencing chest pain or dyspnea with exertion\u201d"
+      }
+    ]
+  }
+}

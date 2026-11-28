@@ -1,0 +1,34 @@
+{
+  "recommendations": [
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Patient is currently tolerating the medication, which is indicated for the treatment of osteoporosis (T-score -2.7).",
+      "recommendation": "Continue alendronate therapy as prescribed"
+    },
+    {
+      "follow_up": {
+        "offset_days": 365,
+        "reason": "Monitor bone density progression due to worsening T-score."
+      },
+      "priority": "high",
+      "reason": "The T-score has worsened from -2.2 to -2.7, indicating a need for closer monitoring of bone density progression.",
+      "recommendation": "Schedule a follow-up DEXA scan in 12 months"
+    },
+    {
+      "follow_up": null,
+      "priority": "high",
+      "reason": "Patient has a documented allergy to NSAIDs.",
+      "recommendation": "Avoid all NSAIDs for back discomfort"
+    },
+    {
+      "follow_up": {
+        "offset_days": 30,
+        "reason": "Evaluate back pain management and treatment efficacy."
+      },
+      "priority": "routine",
+      "reason": "Patient reports occasional back pain but cannot use NSAIDs due to allergy.",
+      "recommendation": "Consult with a primary care provider regarding alternative pain management for back discomfort"
+    }
+  ]
+}

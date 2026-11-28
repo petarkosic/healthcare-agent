@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's potassium is 5.8 mEq/L.",
+        "evidence": "Potassium 6.8 mEq/L",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient's potassium of 5.8 mEq/L is elevated.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "in a patient with CKD stage 3",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes lisinopril 10 mg daily.",
+        "evidence": "on lisinopril 10mg daily",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "early diabetic peripheral neuropathy",
+        "status": "mentioned",
+        "where": "\u201cearly diabetic peripheral neuropathy\u201d"
+      },
+      {
+        "finding": "numbness and tingling in both feet",
+        "status": "mentioned",
+        "where": "\u201cnumbness and tingling in both feet at night\u201d"
+      },
+      {
+        "finding": "reduced sensation on monofilament testing",
+        "status": "mentioned",
+        "where": "\u201creduced sensation on the plantar surface during monofilament testing\u201d"
+      }
+    ]
+  }
+}

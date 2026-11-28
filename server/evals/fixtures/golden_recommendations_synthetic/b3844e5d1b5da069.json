@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Assess current medication efficacy and address missed appointments."
+      },
+      "priority": "high",
+      "reason": "Patient has uncontrolled hypertension with a reading of 152/94 and has missed two previous follow-up visits.",
+      "recommendation": "Schedule an urgent follow-up appointment to evaluate blood pressure control"
+    },
+    {
+      "follow_up": null,
+      "priority": "high",
+      "reason": "Patient is currently prescribed amlodipine but has missed multiple follow-up visits, raising concerns about treatment compliance.",
+      "recommendation": "Perform a medication adherence review"
+    },
+    {
+      "follow_up": {
+        "offset_days": 14,
+        "reason": "Review home blood pressure logs to determine if medication adjustment is required."
+      },
+      "priority": "routine",
+      "reason": "Current clinical reading of 152/94 indicates inadequate control on existing amlodipine regimen.",
+      "recommendation": "Monitor blood pressure at home twice daily"
+    }
+  ]
+}

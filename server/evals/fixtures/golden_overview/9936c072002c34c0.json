@@ -1,0 +1,17 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "Documented allergy to Penicillin",
+      "Abnormal ANA Titer of 1:320"
+    ],
+    "overview": "The patient is a 48-year-old female with a history of Lupus and a documented allergy to Penicillin. At the most recent follow-up on 2026-09-23, the patient's systemic lupus erythematosus was assessed as improving on the current regimen of Prednisone 10mg daily and Hydroxychloroquine 200mg twice daily. Clinical notes indicate a plan to continue Hydroxychloroquine and taper the steroid dosage as tolerated. Recent vitals are within normal limits, including blood pressure 126/78, heart rate 80 bpm, temperature 36.20\u00b0C, oxygen saturation 99.70%, and BMI 24.01. A previous ANA Titer of 1:320 is abnormal compared to the reference range of <1:40.",
+    "suggested_questions": [
+      "Have you experienced any new or worsening joint pain or fatigue since your last visit?",
+      "Are you noticing any new skin rashes or increased sensitivity to sunlight?",
+      "How have you been tolerating the current steroid taper schedule?",
+      "Have you experienced any side effects from your Hydroxychloroquine?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "PuIimJVZ"
+}

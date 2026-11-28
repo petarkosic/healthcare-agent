@@ -1,0 +1,20 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "25mg",
+        "frequency": "daily",
+        "name": "Hydrochlorothiazide"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "decrease",
+        "dosage": "12.5mg",
+        "frequency": "daily",
+        "name": "Hydrochlorothiazide",
+        "reason": "To address mild hyponatremia with a sodium level of 134 mEq/L."
+      }
+    ]
+  }
+}

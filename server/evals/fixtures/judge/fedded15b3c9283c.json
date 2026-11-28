@@ -1,0 +1,47 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient reports exertional dyspnea that is stable.",
+        "evidence": "reports exertional dyspnea stable",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies orthopnea.",
+        "evidence": "denies orthopnea",
+        "label": "supported"
+      },
+      {
+        "claim": "The daily weight log was reviewed.",
+        "evidence": "reviews daily weight log",
+        "label": "supported"
+      },
+      {
+        "claim": "The lung exam was performed.",
+        "evidence": "lung and cardiac exam performed",
+        "label": "supported"
+      },
+      {
+        "claim": "The cardiac exam was performed.",
+        "evidence": "lung and cardiac exam performed",
+        "label": "supported"
+      },
+      {
+        "claim": "There is no peripheral edema.",
+        "evidence": "no peripheral edema today",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has heart failure.",
+        "evidence": "heart failure",
+        "label": "supported"
+      },
+      {
+        "claim": "Volume status is stable on the current diuretic dose.",
+        "evidence": "volume status stable on current diuretic dose",
+        "label": "supported"
+      }
+    ]
+  }
+}

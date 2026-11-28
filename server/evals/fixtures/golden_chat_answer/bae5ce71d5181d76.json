@@ -1,0 +1,16 @@
+{
+  "answer": "The patient's clinical notes indicate that daily weight monitoring has been a key part of managing their heart failure. On July 30, 2024, the patient's volume status was assessed as stable, with no peripheral edema noted on exam. More recently, on October 3, 2026, the patient reported improved breathing and reduced swelling, and the exam showed clearer lungs with only mild residual lower extremity edema, indicating improvement on their current diuretic regimen.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "fluid status weight exam"
+      },
+      "tool": "search_notes"
+    },
+    {
+      "args": {},
+      "tool": "get_vitals"
+    }
+  ]
+}

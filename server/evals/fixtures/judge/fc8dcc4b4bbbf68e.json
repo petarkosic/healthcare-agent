@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck INR in one week",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "adjust the warfarin dose per the INR result",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

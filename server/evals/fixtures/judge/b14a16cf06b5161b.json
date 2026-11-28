@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Strengthening the muscles around the knee is a first-line non-pharmacological treatment for knee osteoarthritis.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has mild knee osteoarthritis.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has intermittent pain flares.",
+        "evidence": "Knee osteoarthritis with intermittent pain flares",
+        "label": "supported"
+      },
+      {
+        "claim": "Taking NSAIDs with food helps mitigate potential gastric irritation.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Naproxen is an NSAID.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient currently has no complaints.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has documented gluten intolerance.",
+        "evidence": "Gluten intolerance is recorded as an allergy",
+        "label": "supported"
+      }
+    ]
+  }
+}

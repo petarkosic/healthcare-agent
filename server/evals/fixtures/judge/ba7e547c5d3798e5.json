@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck blood pressure",
+        "status": "mentioned",
+        "where": "\u201cSchedule a follow-up office visit for repeat blood pressure measurement\u201d"
+      },
+      {
+        "finding": "counsel on lifestyle changes",
+        "status": "mentioned",
+        "where": "\u201cImplement lifestyle modifications including a low-sodium diet and regular aerobic exercise\u201d"
+      }
+    ]
+  }
+}

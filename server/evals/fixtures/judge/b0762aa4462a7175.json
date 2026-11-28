@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has demonstrated improvement in glycemic control.",
+        "evidence": "improved from 9.8% earlier",
+        "label": "supported"
+      },
+      {
+        "claim": "HbA1c decreased from 9.8% earlier to 8.1%.",
+        "evidence": "HbA1c 8.1% ... improved from 9.8% earlier",
+        "label": "supported"
+      },
+      {
+        "claim": "The current HbA1c is 8.1%.",
+        "evidence": "HbA1c 8.1%",
+        "label": "supported"
+      },
+      {
+        "claim": "The HbA1c reference range is described as a target range of 4.0\u20135.6%.",
+        "evidence": "HbA1c 8.1% (reference range 4.0-5.6%)",
+        "label": "unsupported"
+      },
+      {
+        "claim": "HbA1c 8.1% is above the range 4.0\u20135.6%.",
+        "evidence": "HbA1c 8.1% (reference range 4.0-5.6%)",
+        "label": "supported"
+      },
+      {
+        "claim": "The current therapy includes insulin and metformin.",
+        "evidence": "on metformin and bedtime insulin glargine",
+        "label": "supported"
+      }
+    ]
+  }
+}

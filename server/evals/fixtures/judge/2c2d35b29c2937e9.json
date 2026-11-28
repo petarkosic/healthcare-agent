@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Earlier HbA1c was 9.8%.",
+        "evidence": "improved from 9.8% earlier",
+        "label": "supported"
+      },
+      {
+        "claim": "HbA1c is 8.1%.",
+        "evidence": "HbA1c 8.1%",
+        "label": "supported"
+      },
+      {
+        "claim": "HbA1c improved from 9.8% to 8.1%.",
+        "evidence": "HbA1c 8.1% ... improved from 9.8% earlier",
+        "label": "supported"
+      },
+      {
+        "claim": "HbA1c at 8.1% remains above the reference range.",
+        "evidence": "HbA1c 8.1% (reference range 4.0-5.6%), improved from 9.8% earlier",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "NSAID allergy",
+        "status": "mentioned",
+        "where": "Allergic to non-steroidal anti-inflammatory drugs."
+      }
+    ]
+  }
+}

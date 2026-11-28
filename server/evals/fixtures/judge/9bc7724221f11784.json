@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "evidence": "Assessment: type 2 diabetes",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is tolerating metformin.",
+        "evidence": "Assessment: type 2 diabetes, newly started on metformin, tolerating current dose.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had initial mild GI upset when starting metformin.",
+        "evidence": "Subjective: reports mild GI upset when starting metformin, now resolved",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies hypoglycemia.",
+        "evidence": "Subjective: reports mild GI upset when starting metformin, now resolved, denies hypoglycemic episodes.",
+        "label": "supported"
+      },
+      {
+        "claim": "Point-of-care glucose is elevated.",
+        "evidence": "Objective: point-of-care glucose elevated, consistent with recent A1c result.",
+        "label": "supported"
+      },
+      {
+        "claim": "The elevated point-of-care glucose is consistent with the recent A1c.",
+        "evidence": "Objective: point-of-care glucose elevated, consistent with recent A1c result.",
+        "label": "supported"
+      }
+    ]
+  }
+}

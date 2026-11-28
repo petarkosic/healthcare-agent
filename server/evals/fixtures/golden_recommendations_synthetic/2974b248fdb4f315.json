@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Monitor recovery progress and assess cardiac function post-acute event."
+      },
+      "priority": "high",
+      "reason": "Patient has a history of coronary artery disease and a recent acute chest pain presentation with elevated troponin I (0.28 ng/mL).",
+      "recommendation": "Attend the scheduled cardiac rehabilitation progress check."
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Patient has documented allergies to these substances.",
+      "recommendation": "Maintain strict avoidance of sulfa drugs and peanuts."
+    },
+    {
+      "follow_up": {
+        "offset_days": 30,
+        "reason": "Review blood pressure trends and adjust antihypertensive therapy if necessary."
+      },
+      "priority": "routine",
+      "reason": "Patient has a diagnosis of hypertension which requires ongoing management to reduce cardiovascular risk.",
+      "recommendation": "Monitor blood pressure daily and maintain a log for review."
+    }
+  ]
+}

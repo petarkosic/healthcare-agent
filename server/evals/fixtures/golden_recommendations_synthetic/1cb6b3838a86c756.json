@@ -1,0 +1,34 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 42,
+        "reason": "Assess progress with physical therapy and evaluate pain management efficacy."
+      },
+      "priority": "routine",
+      "reason": "Strengthening the muscles around the knee joint is the first-line non-pharmacological treatment for mild knee osteoarthritis.",
+      "recommendation": "Initiate a structured physical therapy program focused on quadriceps strengthening and low-impact aerobic exercise."
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Patient reports intermittent pain flares; taking NSAIDs with food helps mitigate potential gastric irritation.",
+      "recommendation": "Maintain current naproxen and acetaminophen regimen as needed for pain flares, ensuring administration with food."
+    },
+    {
+      "follow_up": {
+        "offset_days": 90,
+        "reason": "Routine review of medication necessity and safety profile."
+      },
+      "priority": "routine",
+      "reason": "Long-term use of NSAIDs like naproxen requires monitoring for potential side effects despite current lack of complaints.",
+      "recommendation": "Monitor for any new symptoms of gastrointestinal distress or changes in renal function."
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Patient has a documented gluten intolerance.",
+      "recommendation": "Maintain a strictly gluten-free diet."
+    }
+  ]
+}

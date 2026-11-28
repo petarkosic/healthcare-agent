@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Blood pressure is 138/86.",
+        "evidence": "CURRENT VITALS: {'blood_pressure': '138/86'...}",
+        "label": "supported"
+      },
+      {
+        "claim": "Heart rate is 72.",
+        "evidence": "CURRENT VITALS: {...'heart_rate': 72...}",
+        "label": "supported"
+      },
+      {
+        "claim": "Pain level is 2.",
+        "evidence": "CURRENT VITALS: {...'pain_level': 2}",
+        "label": "supported"
+      },
+      {
+        "claim": "Pain is rated on a 10-point scale.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "She has an allergy to non-steroidal anti-inflammatory drugs (NSAIDs).",
+        "evidence": "ALLERGIES: ['NSAIDs']",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium result is 5.4 mEq/L.",
+        "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium 5.4 mEq/L is elevated.",
+        "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}",
+        "label": "supported"
+      }
+    ]
+  }
+}

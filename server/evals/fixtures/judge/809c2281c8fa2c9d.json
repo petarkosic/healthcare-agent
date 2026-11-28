@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck thyroid function tests",
+        "status": "mentioned",
+        "where": "\u201cObtain repeat thyroid function tests (TSH, Free T4, Free T3).\u201d"
+      },
+      {
+        "finding": "review the methimazole dose",
+        "status": "mentioned",
+        "where": "\u201cSchedule an urgent consultation with an endocrinologist to adjust methimazole dosage.\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "18mcg",
+        "frequency": "once daily",
+        "name": "Tiotropium"
+      },
+      {
+        "dosage": "100mcg",
+        "frequency": "as needed",
+        "name": "Salbutamol Inhaler"
+      },
+      {
+        "dosage": "10mg",
+        "frequency": "once daily",
+        "name": "Lisinopril"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "add",
+        "dosage": "500mg",
+        "frequency": "three times daily",
+        "name": "Amoxicillin",
+        "reason": "Treatment for suspected sinus infection; chosen as a non-sulfa alternative."
+      },
+      {
+        "action": "continue",
+        "dosage": "18mcg",
+        "frequency": "once daily",
+        "name": "Tiotropium",
+        "reason": "Maintenance for COPD; FEV1/FVC ratio of 0.58 indicates airflow obstruction."
+      },
+      {
+        "action": "continue",
+        "dosage": "10mg",
+        "frequency": "once daily",
+        "name": "Lisinopril",
+        "reason": "Management of hypertension."
+      }
+    ]
+  }
+}

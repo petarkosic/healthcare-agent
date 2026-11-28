@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has chest pain.",
+        "evidence": "Pt c/o cp x2hrs",
+        "label": "supported"
+      },
+      {
+        "claim": "The chest pain radiates to the left arm.",
+        "evidence": "radiating to L arm",
+        "label": "supported"
+      },
+      {
+        "claim": "The EKG showed ST elevation.",
+        "evidence": "EKG wnl",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient is being admitted.",
+        "evidence": "Admit for obs.",
+        "label": "supported"
+      }
+    ]
+  }
+}

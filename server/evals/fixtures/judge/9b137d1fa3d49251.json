@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "uric acid level recheck after allopurinol start",
+        "status": "mentioned",
+        "where": "\u201cthe chief complaint was a uric acid level recheck after starting allopurinol\u201d"
+      }
+    ]
+  }
+}

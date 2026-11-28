@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "has hypertension",
+        "label": "supported"
+      },
+      {
+        "claim": "The hypertension is uncontrolled.",
+        "evidence": "has hypertension with blood pressure 152/94",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure reading is 152/94.",
+        "evidence": "blood pressure 152/94",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient missed two previous follow-up visits.",
+        "evidence": "has missed two follow-up visits",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently prescribed amlodipine.",
+        "evidence": "on amlodipine",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient missed multiple follow-up visits.",
+        "evidence": "has missed two follow-up visits",
+        "label": "supported"
+      },
+      {
+        "claim": "There are concerns about the patient's treatment compliance.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The current clinical reading is 152/94.",
+        "evidence": "blood pressure 152/94",
+        "label": "supported"
+      },
+      {
+        "claim": "The reading indicates inadequate control on the existing amlodipine regimen.",
+        "evidence": "has hypertension with blood pressure 152/94 on amlodipine",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "continue iron supplementation",
+        "status": "mentioned",
+        "where": "\u201cContinue iron supplementation as prescribed by your physician\u201d"
+      },
+      {
+        "finding": "repeat hemoglobin check",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

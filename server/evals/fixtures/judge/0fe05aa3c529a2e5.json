@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "states that the information is not available in the chart",
+        "status": "mentioned",
+        "where": "\u201cI could not find a specific report for an echocardiogram in the patient's recent clinical notes\u201d and \u201cthe notes ... do not contain the results of a recent echocardiogram.\u201d"
+      }
+    ]
+  }
+}

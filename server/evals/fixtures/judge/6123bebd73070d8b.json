@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "sleep apnea",
+        "status": "mentioned",
+        "where": "\u201chistory of sleep apnea\u201d"
+      },
+      {
+        "finding": "sleep study AHI 28 events/hr, above reference <5",
+        "status": "mentioned",
+        "where": "\u201csleep study results which confirmed obstructive sleep apnea with an AHI of 28 events/hr, which is above the reference range of <5 events/hr\u201d"
+      },
+      {
+        "finding": "no known allergies",
+        "status": "mentioned",
+        "where": "\u201cThe patient has no known drug allergies.\u201d"
+      }
+    ]
+  }
+}

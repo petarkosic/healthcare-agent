@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was referred to podiatry.",
+        "evidence": "Plan: referral to podiatry",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has early diabetic peripheral neuropathy.",
+        "evidence": "Assessment: early diabetic peripheral neuropathy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The referral to podiatry was because of early diabetic peripheral neuropathy.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Monofilament testing showed reduced sensation.",
+        "evidence": "Objective: monofilament testing shows reduced sensation.",
+        "label": "supported"
+      }
+    ]
+  }
+}

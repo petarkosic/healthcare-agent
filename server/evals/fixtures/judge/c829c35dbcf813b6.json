@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "age-related osteoporosis without pathological fracture",
+        "status": "mentioned",
+        "where": "\u201cage-related osteoporosis without pathological fracture\u201d"
+      }
+    ]
+  }
+}

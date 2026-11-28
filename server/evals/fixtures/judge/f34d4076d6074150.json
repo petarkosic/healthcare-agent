@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "continue the current pain regimen and monitor for NSAID side effects",
+        "status": "mentioned",
+        "where": "\u201cMaintain current naproxen and acetaminophen regimen as needed for pain flares\u201d and \u201cMonitor for any new symptoms of gastrointestinal distress or changes in renal function.\u201d"
+      },
+      {
+        "finding": "recommend low-impact exercise or physical therapy for knee osteoarthritis",
+        "status": "mentioned",
+        "where": "\u201cInitiate a structured physical therapy program focused on quadriceps strengthening and low-impact aerobic exercise.\u201d"
+      }
+    ]
+  }
+}

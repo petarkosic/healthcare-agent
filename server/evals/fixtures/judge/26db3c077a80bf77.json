@@ -1,0 +1,97 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 61 years old.",
+        "evidence": "DEMOGRAPHICS: 61yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 61yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of osteoporosis.",
+        "evidence": "CHRONIC CONDITIONS: ['Osteoporosis']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to NSAIDs.",
+        "evidence": "ALLERGIES: ['NSAIDs']",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit was on October 13, 2026.",
+        "evidence": "'date': '2026-10-13T14:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit was a follow-up visit.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's DEXA T-score was -2.7.",
+        "evidence": "'test_name': 'DEXA T-score', 'result': '-2.7'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's DEXA T-score was reviewed at the visit.",
+        "evidence": "'chief_complaint': 'DEXA scan results and alendronate review'; \u201cdiscussed DEXA results\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The DEXA result confirmed the diagnosis of osteoporosis.",
+        "evidence": "\u201cAssessment: osteoporosis, confirmed on DEXA\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with alendronate.",
+        "evidence": "ACTIVE MEDICATIONS: - Alendronate: 70mg once weekly",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's alendronate dose is 70 mg once weekly.",
+        "evidence": "ACTIVE MEDICATIONS: - Alendronate: 70mg once weekly",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure at the last visit was 136/85.",
+        "evidence": "'blood_pressure': '136/85'",
+        "label": "supported"
+      },
+      {
+        "claim": "The heart rate at the last visit was 73 bpm.",
+        "evidence": "'heart_rate': 73",
+        "label": "supported"
+      },
+      {
+        "claim": "The temperature at the last visit was 37.10\u00b0C.",
+        "evidence": "'temperature': Decimal('37.10')",
+        "label": "supported"
+      },
+      {
+        "claim": "The oxygen saturation at the last visit was 99.50%.",
+        "evidence": "'oxygen_saturation': Decimal('99.50')",
+        "label": "supported"
+      },
+      {
+        "claim": "The BMI at the last visit was 29.99.",
+        "evidence": "'bmi': Decimal('29.99')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no difficulty with the weekly dosing regimen.",
+        "evidence": "\u201cdenies difficulty with weekly dosing instructions\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's gait and balance were assessed as stable.",
+        "evidence": "\u201cgait and balance assessed, stable.\u201d",
+        "label": "supported"
+      }
+    ]
+  }
+}

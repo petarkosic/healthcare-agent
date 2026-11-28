@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "symptoms better controlled since starting sertraline",
+        "status": "mentioned",
+        "where": "\u201cimproved symptom control on sertraline\u201d"
+      },
+      {
+        "finding": "no new side effects",
+        "status": "mentioned",
+        "where": "\u201cno new side effects\u201d"
+      },
+      {
+        "finding": "mood stable on exam",
+        "status": "mentioned",
+        "where": "\u201cMood is stable on examination.\u201d"
+      },
+      {
+        "finding": "continue current dose",
+        "status": "mentioned",
+        "where": "\u201cCurrent dose to be continued.\u201d"
+      },
+      {
+        "finding": "reassess in 3 months",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

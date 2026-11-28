@@ -1,0 +1,12 @@
+{
+  "answer": "Yes, fall risk assessments have been documented in the patient's notes. For example, the note from April 6, 2026, specifically assessed the patient as being at low fall risk, and other notes from February 2025, May 2025, and May 2026 also document the review of fall-risk factors and precautions.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "fall risk assessment"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

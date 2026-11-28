@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is on metformin 500mg twice daily.",
+        "evidence": "Metformin: 500mg, twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known drug allergies.",
+        "evidence": "Patient has a documented penicillin allergy.",
+        "label": "contradicted"
+      }
+    ]
+  }
+}

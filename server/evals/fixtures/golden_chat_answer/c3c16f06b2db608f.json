@@ -1,0 +1,12 @@
+{
+  "answer": "The patient's current active medications are:\n- Aspirin: 81mg, once daily\n- Atorvastatin: 80mg, once nightly\n- Metoprolol: 50mg, twice daily\n- Lisinopril: 10mg, once daily",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "status": "active"
+      },
+      "tool": "get_medications"
+    }
+  ]
+}

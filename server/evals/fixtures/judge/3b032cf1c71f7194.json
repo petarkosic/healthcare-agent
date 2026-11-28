@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has a persistent dry cough.",
+        "evidence": "Reports a persistent dry cough since starting treatment.",
+        "label": "supported"
+      },
+      {
+        "claim": "The cough is associated with ACE inhibitor therapy.",
+        "evidence": "Reports a persistent dry cough since starting treatment.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's blood pressure is 148/92.",
+        "evidence": "Hypertension with blood pressure 148/92 on lisinopril 20mg daily.",
+        "label": "supported"
+      },
+      {
+        "claim": "The cough is induced by an ACE inhibitor.",
+        "evidence": "Reports a persistent dry cough since starting treatment.",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

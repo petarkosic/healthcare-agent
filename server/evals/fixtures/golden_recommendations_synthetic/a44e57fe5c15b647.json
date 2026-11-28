@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 3,
+        "reason": "Recheck INR to ensure therapeutic range is achieved following dosage adjustment."
+      },
+      "priority": "urgent",
+      "reason": "The patient's current INR is 1.4, which is subtherapeutic for atrial fibrillation (target range 2.0-3.0), increasing stroke risk.",
+      "recommendation": "Contact the anticoagulation clinic or primary provider to adjust warfarin dosage"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "The patient has a history of atrial fibrillation on warfarin; NSAIDs should be avoided due to increased bleeding risk. Codeine is contraindicated due to documented allergy.",
+      "recommendation": "Use acetaminophen for pain management instead of NSAIDs"
+    },
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Assess resolution of pain and ensure no new symptoms have developed from the fall."
+      },
+      "priority": "high",
+      "reason": "The patient reports pain following a fall; a physical assessment is necessary to rule out fractures or significant injury.",
+      "recommendation": "Schedule an evaluation for the minor fall"
+    }
+  ]
+}

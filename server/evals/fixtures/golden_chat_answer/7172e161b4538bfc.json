@@ -1,0 +1,10 @@
+{
+  "answer": "The patient has been diagnosed with the following active, chronic conditions: Atherosclerotic heart disease and Essential (primary) hypertension.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {},
+      "tool": "get_diagnoses"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "hyperthyroidism",
+        "status": "mentioned",
+        "where": "\u201cThe patient is a 35-year-old female with hyperthyroidism\u201d"
+      },
+      {
+        "finding": "TSH 0.02 mIU/L, below reference range 0.4-4.0",
+        "status": "mentioned",
+        "where": "\u201cThe most recent TSH level of 0.02 mIU/L from June 2026 remains below the reference range of 0.4-4.0 mIU/L.\u201d"
+      },
+      {
+        "finding": "on methimazole 10mg once daily",
+        "status": "mentioned",
+        "where": "\u201ccurrently managed with Methimazole 10mg daily\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Potassium is 5.4 mEq/L.",
+        "evidence": "'result': '5.4', 'unit': 'mEq/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is on lisinopril therapy.",
+        "evidence": "- Lisinopril: 20mg once daily",
+        "label": "supported"
+      }
+    ]
+  }
+}

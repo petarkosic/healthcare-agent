@@ -1,0 +1,27 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "20mg",
+        "frequency": "daily",
+        "name": "Lisinopril"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "discontinue",
+        "dosage": "20mg",
+        "frequency": "daily",
+        "name": "Lisinopril",
+        "reason": "Persistent dry cough associated with ACE inhibitor therapy."
+      },
+      {
+        "action": "add",
+        "dosage": "50mg",
+        "frequency": "daily",
+        "name": "Losartan",
+        "reason": "Alternative antihypertensive for patient with blood pressure 148/92 to avoid ACE inhibitor-induced cough."
+      }
+    ]
+  }
+}

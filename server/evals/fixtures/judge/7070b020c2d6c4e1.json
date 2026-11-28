@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "warfarin 5mg once daily",
+        "status": "mentioned",
+        "where": "\u201cOn warfarin 5mg once daily\u201d"
+      },
+      {
+        "finding": "INR 1.4",
+        "status": "mentioned",
+        "where": "\u201cwith INR 1.4\u201d"
+      }
+    ]
+  }
+}

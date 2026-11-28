@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Patient has a documented aspirin allergy, making acetaminophen a safe alternative for pain management.",
+      "recommendation": "Use acetaminophen for headache relief"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "The patient's seasonal allergic rhinitis symptoms are currently well-controlled on this medication.",
+      "recommendation": "Continue current cetirizine regimen for allergic rhinitis"
+    },
+    {
+      "follow_up": {
+        "offset_days": 90,
+        "reason": "Assess efficacy of environmental controls and symptom management."
+      },
+      "priority": "routine",
+      "reason": "Allergy panel confirmed sensitivity to dust mites, which may contribute to ongoing nasal congestion.",
+      "recommendation": "Implement environmental control measures for dust mites"
+    }
+  ]
+}

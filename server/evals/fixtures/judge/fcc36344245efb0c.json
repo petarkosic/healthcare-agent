@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has dysuria.",
+        "evidence": "Reports dysuria and urinary frequency.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has urinary frequency.",
+        "evidence": "Reports dysuria and urinary frequency.",
+        "label": "supported"
+      },
+      {
+        "claim": "A urinary tract infection is suspected.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A treatment was selected as a non-penicillin alternative.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "continue aspirin and statin therapy",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "continue cardiac rehabilitation follow-up",
+        "status": "mentioned",
+        "where": "\u201cAttend the scheduled cardiac rehabilitation progress check.\u201d"
+      }
+    ]
+  }
+}

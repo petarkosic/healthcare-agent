@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The sodium level is 134 mEq/L.",
+        "evidence": "Sodium 134 mEq/L",
+        "label": "supported"
+      },
+      {
+        "claim": "A sodium level of 134 mEq/L is mild hyponatremia.",
+        "evidence": "Sodium 134 mEq/L (reference range 135-145 mEq/L), 1 below the lower limit",
+        "label": "supported"
+      }
+    ]
+  }
+}

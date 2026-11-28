@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no active medications",
+        "status": "mentioned",
+        "where": "\u201cThe patient does not have any active medications listed in their chart.\u201d"
+      }
+    ]
+  }
+}

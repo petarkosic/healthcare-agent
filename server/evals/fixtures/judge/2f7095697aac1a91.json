@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "penicillin allergy",
+        "status": "mentioned",
+        "where": "\u201cdocumented allergy to Penicillin\u201d"
+      },
+      {
+        "finding": "heart failure",
+        "status": "mentioned",
+        "where": "\u201cchronic heart failure\u201d"
+      },
+      {
+        "finding": "COPD",
+        "status": "mentioned",
+        "where": "\u201cCOPD\u201d"
+      },
+      {
+        "finding": "BNP 620 pg/mL, critical, above reference range <100",
+        "status": "mentioned",
+        "where": "\u201cBNP level of 620 pg/mL is critical and significantly above the reference range of <100 pg/mL.\u201d"
+      },
+      {
+        "finding": "on furosemide 80mg twice daily",
+        "status": "mentioned",
+        "where": "\u201ccontinue the current diuretic regimen of Furosemide 80mg twice daily.\u201d"
+      }
+    ]
+  }
+}

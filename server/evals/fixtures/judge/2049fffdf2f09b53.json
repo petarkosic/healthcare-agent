@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "HbA1c is 8.1 mmol/mol.",
+        "evidence": "HbA1c 8.1% (reference range 4.0-5.6%)",
+        "label": "contradicted"
+      },
+      {
+        "claim": "HbA1c is above the reference range.",
+        "evidence": "HbA1c 8.1% (reference range 4.0-5.6%)",
+        "label": "supported"
+      },
+      {
+        "claim": "The reference range is 4.0-5.6.",
+        "evidence": "HbA1c 8.1% (reference range 4.0-5.6%)",
+        "label": "supported"
+      }
+    ]
+  }
+}

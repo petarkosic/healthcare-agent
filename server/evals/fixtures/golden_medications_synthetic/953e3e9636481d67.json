@@ -1,0 +1,27 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "50mcg/spray",
+        "frequency": "2 sprays daily",
+        "name": "Fluticasone Nasal Spray"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "50mcg/spray",
+        "frequency": "2 sprays daily",
+        "name": "Fluticasone Nasal Spray",
+        "reason": "Maintenance of current nasal steroid therapy for sinus congestion."
+      },
+      {
+        "action": "add",
+        "dosage": "500mg",
+        "frequency": "daily",
+        "name": "Azithromycin",
+        "reason": "Alternative antibiotic for sinus congestion due to documented penicillin allergy."
+      }
+    ]
+  }
+}

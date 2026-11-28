@@ -1,0 +1,27 @@
+{
+  "answer": "The patient was started on Metformin on 2026-04-14 and Sitagliptin was added as a second medication on 2026-11-27. There are no documented side effects in the chart following the addition of Sitagliptin.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "status": "active"
+      },
+      "tool": "get_medications"
+    },
+    {
+      "args": {
+        "statuses": [
+          "active",
+          "chronic"
+        ]
+      },
+      "tool": "get_diagnoses"
+    },
+    {
+      "args": {
+        "query": "diabetes medication side effects"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "5mg",
+        "frequency": "daily",
+        "name": "Warfarin"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "5mg",
+        "frequency": "daily",
+        "name": "Warfarin",
+        "reason": "INR is 2.4, which is within the target range of 2.0-3.0"
+      },
+      {
+        "action": "add",
+        "dosage": "500mg",
+        "frequency": "as needed",
+        "name": "Acetaminophen",
+        "reason": "Management of 5/10 knee pain; preferred over NSAIDs to avoid increased bleeding risk while on warfarin"
+      }
+    ]
+  }
+}

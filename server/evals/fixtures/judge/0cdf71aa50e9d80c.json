@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "58-year-old male with shortness of breath for 3 days, worse with exertion",
+        "status": "absent",
+        "where": "\u201cShortness of breath (3 days, exertional)\u201d (age and sex are not stated)."
+      },
+      {
+        "finding": "orthopnea, sleeping on two pillows",
+        "status": "mentioned",
+        "where": "\u201corthopnea (2 pillows)\u201d"
+      },
+      {
+        "finding": "bilateral leg edema 2+",
+        "status": "mentioned",
+        "where": "\u201cBilateral lower extremity edema (2+)\u201d"
+      },
+      {
+        "finding": "weight up 4 lb since last week",
+        "status": "absent",
+        "where": "\u201cweight gain (4 lbs)\u201d (the comparison to last week is not stated)."
+      },
+      {
+        "finding": "furosemide increased from daily to twice daily",
+        "status": "absent",
+        "where": "\u201cIncrease furosemide to 40 mg BID\u201d (the prior daily dosing is not stated)."
+      },
+      {
+        "finding": "follow up in 1 week, go to the ED if worse",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

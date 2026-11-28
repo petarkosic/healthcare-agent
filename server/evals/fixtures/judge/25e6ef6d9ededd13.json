@@ -1,0 +1,117 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 32 years old.",
+        "evidence": "DEMOGRAPHICS: 32yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 32yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Aspirin.",
+        "evidence": "ALLERGIES: ['Aspirin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of seasonal allergies.",
+        "evidence": "CHRONIC CONDITIONS: ['Seasonal allergies']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had a follow-up visit on 2026-09-25.",
+        "evidence": "'date': '2026-09-25T10:00:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported significant improvement in nasal symptoms.",
+        "evidence": "Subjective: reports significant improvement in nasal symptoms since starting antihistamine.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported improvement while taking Cetirizine 10 mg daily.",
+        "evidence": "Subjective: reports significant improvement in nasal symptoms since starting antihistamine. / - Cetirizine: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's nasal mucosa was less boggy than at the initial visit.",
+        "evidence": "Objective: nasal mucosa less boggy than initial visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's condition was allergic rhinitis.",
+        "evidence": "Assessment: allergic rhinitis, responding well to therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's allergic rhinitis was responding well to therapy.",
+        "evidence": "Assessment: allergic rhinitis, responding well to therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 139/87 mmHg.",
+        "evidence": "'blood_pressure': '139/87'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure of 139/87 mmHg is elevated.",
+        "evidence": "'blood_pressure': '139/87'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart rate was 68 bpm.",
+        "evidence": "'heart_rate': 68",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart rate of 68 bpm is within normal ranges.",
+        "evidence": "'heart_rate': 68",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's temperature was 37.10\u00b0C.",
+        "evidence": "'temperature': Decimal('37.10')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's temperature of 37.10\u00b0C is within normal ranges.",
+        "evidence": "'temperature': Decimal('37.10')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's oxygen saturation was 96.50%.",
+        "evidence": "'oxygen_saturation': Decimal('96.50')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's oxygen saturation of 96.50% is within normal ranges.",
+        "evidence": "'oxygen_saturation': Decimal('96.50')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's BMI was 25.60.",
+        "evidence": "'bmi': Decimal('25.60')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's BMI of 25.60 is within normal ranges.",
+        "evidence": "'bmi': Decimal('25.60')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "An allergy panel was performed on 2026-04-29.",
+        "evidence": "'date': '2026-04-29T09:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The allergy panel confirmed sensitivities to pollen and dust mites.",
+        "evidence": "'result': 'Positive - pollen, dust mite'",
+        "label": "supported"
+      }
+    ]
+  }
+}

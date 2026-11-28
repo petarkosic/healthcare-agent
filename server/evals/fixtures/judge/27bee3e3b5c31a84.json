@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "urgent same-day evaluation for hypertensive emergency",
+        "status": "mentioned",
+        "where": "\u201cSeek immediate emergency medical evaluation at the nearest emergency department\u201d and \u201cThe patient is presenting with a hypertensive emergency\u201d"
+      },
+      {
+        "finding": "restart antihypertensive therapy",
+        "status": "mentioned",
+        "where": "\u201cResume prescribed antihypertensive medication immediately as directed by the emergency physician\u201d"
+      }
+    ]
+  }
+}

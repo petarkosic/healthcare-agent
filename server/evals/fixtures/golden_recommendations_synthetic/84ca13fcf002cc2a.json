@@ -1,0 +1,31 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Evaluate medication adjustment and symptom resolution."
+      },
+      "priority": "high",
+      "reason": "The patient's TSH is suppressed at 0.02 mIU/L, indicating current medication is not adequately controlling hyperthyroidism.",
+      "recommendation": "Schedule an urgent consultation with an endocrinologist to adjust methimazole dosage."
+    },
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Review symptom logs and cardiac status."
+      },
+      "priority": "high",
+      "reason": "Palpitations are a symptomatic manifestation of uncontrolled hyperthyroidism and require monitoring for potential cardiac complications.",
+      "recommendation": "Monitor heart rate and blood pressure daily while experiencing palpitations."
+    },
+    {
+      "follow_up": {
+        "offset_days": 14,
+        "reason": "Assess response to potential medication titration."
+      },
+      "priority": "high",
+      "reason": "Current TSH of 0.02 mIU/L confirms biochemical hyperthyroidism; updated labs are needed to assess the severity of the current state.",
+      "recommendation": "Obtain repeat thyroid function tests (TSH, Free T4, Free T3)."
+    }
+  ]
+}

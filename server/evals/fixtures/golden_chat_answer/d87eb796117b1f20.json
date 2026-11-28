@@ -1,0 +1,10 @@
+{
+  "answer": "The patient's most recent completed visit was on October 9, 2026, for a diabetes A1c and creatinine recheck.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {},
+      "tool": "get_visits"
+    }
+  ]
+}

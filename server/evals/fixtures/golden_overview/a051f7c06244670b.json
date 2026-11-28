@@ -1,0 +1,13 @@
+{
+  "ai_overview": {
+    "critical_alerts": [],
+    "overview": "The 26-year-old patient received a routine tetanus booster vaccination on 2026-10-11. The patient tolerated the procedure well with no immediate systemic symptoms or injection site reactions. Current vitals include blood pressure 134/69, heart rate 70 bpm, temperature 36.40\u00b0C, oxygen saturation 96.20%, and a BMI of 25.11. The patient reports a pain level of 1. There are no known allergies and no active medications. A previous CBC-WBC result of 6.2 x10^9/L is within the normal reference range.",
+    "suggested_questions": [
+      "Have you experienced any soreness, redness, or swelling at the injection site since your visit?",
+      "Have you developed any fever, chills, or body aches since receiving the vaccination?",
+      "Are you experiencing any new symptoms or concerns that you would like to discuss?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "PAvsPM2Y"
+}

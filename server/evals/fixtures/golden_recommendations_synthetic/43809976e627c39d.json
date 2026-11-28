@@ -1,0 +1,37 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 7,
+        "reason": "Assess response to therapy and monitor for resolution of fluid overload symptoms."
+      },
+      "priority": "urgent",
+      "reason": "BNP is critically elevated at 620 pg/mL, indicating acute decompensated heart failure, supported by recent weight gain and exertional dyspnea.",
+      "recommendation": "Initiate or adjust heart failure therapy and fluid management"
+    },
+    {
+      "follow_up": null,
+      "priority": "high",
+      "reason": "Patient has a documented penicillin allergy that must be avoided to prevent adverse reactions.",
+      "recommendation": "Document penicillin allergy in the electronic health record and ensure all future antibiotic prescriptions are non-penicillin based"
+    },
+    {
+      "follow_up": {
+        "offset_days": 14,
+        "reason": "Review weight trends and adjust diuretic therapy as needed."
+      },
+      "priority": "high",
+      "reason": "Weight gain is a clinical indicator of fluid retention in the context of heart failure and COPD.",
+      "recommendation": "Monitor daily weights and report increases of >2-3 lbs in 24 hours or >5 lbs in a week"
+    },
+    {
+      "follow_up": {
+        "offset_days": 28,
+        "reason": "Assess pulmonary function and medication efficacy."
+      },
+      "priority": "high",
+      "reason": "Co-existing COPD complicates the management of exertional dyspnea and requires stabilization alongside heart failure treatment.",
+      "recommendation": "Evaluate COPD management and optimize respiratory status"
+    }
+  ]
+}

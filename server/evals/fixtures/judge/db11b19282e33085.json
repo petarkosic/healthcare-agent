@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "All vitals are within normal limits.",
+        "evidence": "Vitals and laboratory values are within normal limits.",
+        "label": "supported"
+      },
+      {
+        "claim": "All laboratory values are within normal limits.",
+        "evidence": "Vitals and laboratory values are within normal limits.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no complaints.",
+        "evidence": "No complaints",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no chronic conditions.",
+        "evidence": "no chronic conditions",
+        "label": "supported"
+      }
+    ]
+  }
+}

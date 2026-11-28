@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 28,
+        "reason": "Monitor uric acid levels to assess response to allopurinol therapy and ensure levels trend toward the target of <6.0 mg/dL."
+      },
+      "priority": "routine",
+      "reason": "The patient has a history of gout flares and elevated uric acid levels, currently at 8.9 mg/dL, and is tolerating the medication.",
+      "recommendation": "Continue allopurinol as prescribed for long-term uric acid management"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "These lifestyle modifications support the pharmacological management of gout and help prevent future flares.",
+      "recommendation": "Maintain adequate hydration and limit intake of high-purine foods and alcohol"
+    },
+    {
+      "follow_up": {
+        "offset_days": 30,
+        "reason": "Evaluate the efficacy of the current allopurinol dosage in lowering serum uric acid."
+      },
+      "priority": "high",
+      "reason": "While uric acid has decreased from 10.2 mg/dL to 8.9 mg/dL, it remains above the reference range of 3.4-7.0 mg/dL.",
+      "recommendation": "Schedule a follow-up blood test to recheck serum uric acid levels"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 90,
+        "reason": "Recheck lipid panel to assess response to therapy."
+      },
+      "priority": "routine",
+      "reason": "LDL cholesterol is elevated at 152 mg/dL, exceeding the reference range of <100 mg/dL.",
+      "recommendation": "Initiate lipid-lowering therapy or lifestyle modification"
+    },
+    {
+      "follow_up": null,
+      "priority": "high",
+      "reason": "Patient has a documented penicillin allergy.",
+      "recommendation": "Select a non-penicillin antibiotic for sore throat treatment"
+    },
+    {
+      "follow_up": {
+        "offset_days": 14,
+        "reason": "Evaluate blood pressure response to the amlodipine dose adjustment."
+      },
+      "priority": "routine",
+      "reason": "Recent dose increase of amlodipine requires assessment of therapeutic efficacy and blood pressure control.",
+      "recommendation": "Monitor blood pressure readings at home"
+    }
+  ]
+}

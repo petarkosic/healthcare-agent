@@ -1,0 +1,22 @@
+{
+  "answer": "At the last completed appointment on October 13, 2026, the discussion focused on the patient's DEXA scan results and a review of their alendronate therapy. The patient confirmed they were not having difficulty with the weekly dosing instructions. The assessment confirmed osteoporosis, and the plan was to continue alendronate while ensuring adequate calcium and vitamin D intake. The patient's gait and balance were also assessed and found to be stable.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {},
+      "tool": "get_visits"
+    },
+    {
+      "args": {
+        "query": "2026-10-13"
+      },
+      "tool": "search_notes"
+    },
+    {
+      "args": {
+        "query": "DEXA scan results and alendronate review"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

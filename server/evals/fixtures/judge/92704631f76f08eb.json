@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Lisinopril dose was increased from 10 mg to 20 mg daily.",
+        "evidence": "Lisinopril was 10mg daily at the last visit; BP still above goal, so increased to 20mg daily today.",
+        "label": "supported"
+      },
+      {
+        "claim": "The dose increase was due to uncontrolled blood pressure.",
+        "evidence": "BP still above goal, so increased to 20mg daily today.",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient tolerated 10 mg without cough.",
+        "evidence": "Patient tolerated 10mg without cough.",
+        "label": "supported"
+      }
+    ]
+  }
+}

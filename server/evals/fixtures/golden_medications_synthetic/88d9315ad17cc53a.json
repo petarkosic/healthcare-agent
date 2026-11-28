@@ -1,0 +1,32 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Lisinopril"
+      },
+      {
+        "dosage": "5mg",
+        "frequency": "daily",
+        "name": "Amlodipine"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "add",
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Atorvastatin",
+        "reason": "Initiate therapy for elevated LDL cholesterol of 152 mg/dL."
+      },
+      {
+        "action": "add",
+        "dosage": "500mg",
+        "frequency": "daily",
+        "name": "Azithromycin",
+        "reason": "Treat sore throat; patient has a documented penicillin allergy."
+      }
+    ]
+  }
+}

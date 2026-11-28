@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was referred to podiatry.",
+        "evidence": "Plan: referral to podiatry",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was referred to a neurologist.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Nerve conduction studies were planned or ordered.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Gabapentin was started.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

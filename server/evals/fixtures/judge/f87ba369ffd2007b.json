@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "gout",
+        "status": "mentioned",
+        "where": "\u201chistory of gout\u201d"
+      },
+      {
+        "finding": "uric acid 8.9 mg/dL, above reference range 3.4-7.0",
+        "status": "mentioned",
+        "where": "\u201cA previous uric acid level of 8.9 mg/dL (reference range 3.4-7.0 mg/dL) was abnormal.\u201d"
+      },
+      {
+        "finding": "on allopurinol 300mg once daily",
+        "status": "mentioned",
+        "where": "\u201ccurrently managed with Allopurinol 300mg daily\u201d"
+      }
+    ]
+  }
+}

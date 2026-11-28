@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "newly diagnosed type 2 diabetes with A1c 7.4",
+        "status": "mentioned",
+        "where": "\u201cNewly diagnosed Type 2 Diabetes Mellitus (A1c 7.4).\u201d"
+      },
+      {
+        "finding": "started metformin 500mg twice daily",
+        "status": "mentioned",
+        "where": "\u201cMetformin 500mg BID initiated.\u201d"
+      },
+      {
+        "finding": "counseled on diet",
+        "status": "mentioned",
+        "where": "\u201cDietary counseling provided.\u201d"
+      },
+      {
+        "finding": "advised not to take with alcohol",
+        "status": "mentioned",
+        "where": "\u201cAdvised to avoid alcohol.\u201d"
+      },
+      {
+        "finding": "recheck A1c in 3 months",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

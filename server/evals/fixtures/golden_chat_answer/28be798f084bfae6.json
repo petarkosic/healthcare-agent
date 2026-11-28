@@ -1,0 +1,36 @@
+{
+  "answer": "Yes, the patient's bone density has changed. The DEXA T-score decreased from -2.2 on February 15, 2025, to -2.7 on May 26, 2026, indicating a decline in bone density.",
+  "chart_data": {
+    "label": "DEXA T-score Trend",
+    "lines": [
+      {
+        "name": "T-score",
+        "points": [
+          {
+            "date": "2025-02-15",
+            "value": -2.2
+          },
+          {
+            "date": "2026-05-26",
+            "value": -2.7
+          }
+        ]
+      }
+    ],
+    "type": "line"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "query": "bone density scan DEXA"
+      },
+      "tool": "search_notes"
+    },
+    {
+      "args": {
+        "test_name": "DEXA"
+      },
+      "tool": "get_labs"
+    }
+  ]
+}

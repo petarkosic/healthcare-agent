@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The note is dated February 15, 2025.",
+        "evidence": "[2025-02-15] Diabetes home glucose log review",
+        "label": "supported"
+      },
+      {
+        "claim": "Home glucose readings were trending toward the target range.",
+        "evidence": "reviewed home glucose log, readings trending toward target",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied hypoglycemic episodes.",
+        "evidence": "denies hypoglycemic episodes",
+        "label": "supported"
+      }
+    ]
+  }
+}

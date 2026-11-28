@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "An annual foot exam is planned.",
+        "evidence": "Plan: referral to podiatry, annual foot exam.",
+        "label": "supported"
+      },
+      {
+        "claim": "A podiatry referral is planned.",
+        "evidence": "Plan: referral to podiatry, annual foot exam.",
+        "label": "supported"
+      }
+    ]
+  }
+}

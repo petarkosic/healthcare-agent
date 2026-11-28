@@ -1,0 +1,32 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "500mg",
+        "frequency": "twice daily",
+        "name": "Metformin"
+      },
+      {
+        "dosage": "10 units",
+        "frequency": "daily",
+        "name": "Insulin Glargine"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "500mg",
+        "frequency": "twice daily",
+        "name": "Metformin",
+        "reason": "HbA1c has improved from 9.8% to 8.1%."
+      },
+      {
+        "action": "continue",
+        "dosage": "10 units",
+        "frequency": "daily",
+        "name": "Insulin Glargine",
+        "reason": "HbA1c remains above the reference range at 8.1%."
+      }
+    ]
+  }
+}

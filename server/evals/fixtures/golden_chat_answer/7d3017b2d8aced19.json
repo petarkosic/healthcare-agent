@@ -1,0 +1,18 @@
+{
+  "answer": "Following the most recent warfarin dose adjustment noted on December 12, 2026, the planned follow-up was an INR recheck.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "status": "active"
+      },
+      "tool": "get_medications"
+    },
+    {
+      "args": {
+        "query": "blood thinner dose change"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

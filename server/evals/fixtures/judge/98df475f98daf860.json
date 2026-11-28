@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is tolerating current therapy.",
+        "evidence": "rosuvastatin was started and is tolerated without muscle symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no muscle symptoms.",
+        "evidence": "is tolerated without muscle symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL cholesterol is 172 mg/dL.",
+        "evidence": "LDL cholesterol 172 mg/dL",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL cholesterol of 172 mg/dL is elevated.",
+        "evidence": "LDL cholesterol 172 mg/dL (reference range <100 mg/dL), above goal",
+        "label": "supported"
+      },
+      {
+        "claim": "The current therapy is addressing the elevated LDL cholesterol.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient reports improved symptom control.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Symptoms are better controlled since starting sertraline.",
+        "evidence": "Symptoms better controlled since starting sertraline",
+        "label": "supported"
+      },
+      {
+        "claim": "No new side effects were reported.",
+        "evidence": "no new side effects reported",
+        "label": "supported"
+      },
+      {
+        "claim": "Mood is stable on examination.",
+        "evidence": "Mood stable on exam",
+        "label": "supported"
+      }
+    ]
+  }
+}

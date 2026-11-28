@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 90,
+        "reason": "Assess response to current medication regimen and evaluate HbA1c trends."
+      },
+      "priority": "high",
+      "reason": "Current HbA1c is 7.8%, which is above the target range of 4.0-5.6% while on metformin and sitagliptin.",
+      "recommendation": "Schedule a follow-up appointment to review glycemic control"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Consistent medication use is required to evaluate the efficacy of the current treatment plan for Type 2 diabetes.",
+      "recommendation": "Maintain current metformin and sitagliptin medication adherence"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Regular monitoring is necessary to track glycemic response given the elevated HbA1c of 7.8%.",
+      "recommendation": "Monitor blood glucose levels as previously instructed"
+    }
+  ]
+}

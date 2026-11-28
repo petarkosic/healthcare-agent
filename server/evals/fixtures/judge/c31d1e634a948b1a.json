@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck lipid panel",
+        "status": "mentioned",
+        "where": "\u201cSchedule a follow-up lipid panel to assess response to rosuvastatin\u201d"
+      },
+      {
+        "finding": "continue rosuvastatin and consider a dose increase",
+        "status": "absent",
+        "where": "\u201cContinue rosuvastatin therapy as prescribed\u201d (considering a dose increase is not mentioned)"
+      }
+    ]
+  }
+}

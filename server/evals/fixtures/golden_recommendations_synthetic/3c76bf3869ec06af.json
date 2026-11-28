@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "The patient has an HbA1c of 5.7%, indicating prediabetes, and a family history of diabetes.",
+      "recommendation": "Adopt a balanced diet focusing on low-glycemic index foods and increased physical activity"
+    },
+    {
+      "follow_up": {
+        "offset_days": 90,
+        "reason": "Monitor glycemic control and assess for progression to diabetes."
+      },
+      "priority": "high",
+      "reason": "The current HbA1c of 5.7% is in the prediabetic range and requires confirmation and monitoring.",
+      "recommendation": "Schedule a repeat HbA1c test and fasting plasma glucose assessment"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "The patient is currently asymptomatic, but early detection of symptoms is critical given the prediabetic HbA1c level.",
+      "recommendation": "Monitor for symptoms of hyperglycemia such as increased thirst, frequent urination, or unexplained weight loss"
+    }
+  ]
+}

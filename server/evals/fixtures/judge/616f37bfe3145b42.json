@@ -1,0 +1,82 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 62 years old.",
+        "evidence": "62yo",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "'CKD stage 3' in CHRONIC CONDITIONS",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "'Hypertension' in CHRONIC CONDITIONS",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented NSAID allergy.",
+        "evidence": "ALLERGIES: ['NSAIDs']",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium result was 4.2.",
+        "evidence": "'result': '5.4'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The potassium result is reported in mEq/L.",
+        "evidence": "'unit': 'mEq/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium result was within the reference range.",
+        "evidence": "'result': '5.4', 'reference_range': '3.5-5.0', 'status': 'abnormal'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The potassium reference range was 3.5-5.0.",
+        "evidence": "'reference_range': '3.5-5.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes lisinopril.",
+        "evidence": "Lisinopril: 20mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The lisinopril dose is 20 mg.",
+        "evidence": "Lisinopril: 20mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Lisinopril is taken once daily.",
+        "evidence": "Lisinopril: 20mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes furosemide.",
+        "evidence": "Furosemide: 40mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The furosemide dose is 40 mg.",
+        "evidence": "Furosemide: 40mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Furosemide is taken once daily.",
+        "evidence": "Furosemide: 40mg once daily",
+        "label": "supported"
+      }
+    ]
+  }
+}

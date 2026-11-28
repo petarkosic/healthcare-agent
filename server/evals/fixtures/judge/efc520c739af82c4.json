@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Potassium is 6.8 mEq/L.",
+        "evidence": "Potassium 6.8 mEq/L",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium is critically elevated.",
+        "evidence": "critically elevated",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports palpitations.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has an abnormal ECG.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

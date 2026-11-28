@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "mild GI upset when starting metformin, now resolved",
+        "status": "mentioned",
+        "where": "\u201ctolerating metformin after initial mild GI upset\u201d"
+      },
+      {
+        "finding": "no hypoglycemic episodes",
+        "status": "mentioned",
+        "where": "\u201cdenies hypoglycemia\u201d"
+      },
+      {
+        "finding": "point-of-care glucose elevated",
+        "status": "mentioned",
+        "where": "\u201cElevated point-of-care glucose\u201d"
+      },
+      {
+        "finding": "type 2 diabetes newly started on metformin and tolerating the current dose",
+        "status": "absent",
+        "where": "\u201cType 2 diabetes\u201d and \u201ctolerating metformin\u201d; newly started and tolerating the current dose are not specified."
+      },
+      {
+        "finding": "continue metformin and reinforce diet and exercise",
+        "status": "mentioned",
+        "where": "\u201cContinue metformin; reinforce diet and exercise\u201d"
+      },
+      {
+        "finding": "recheck A1c in 3 months",
+        "status": "absent",
+        "where": "\u201crecheck A1c\u201d; no timeframe is given."
+      }
+    ]
+  }
+}

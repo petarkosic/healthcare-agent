@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "continue the current COPD inhaler regimen",
+        "status": "mentioned",
+        "where": "\u201cContinue current COPD maintenance therapy with tiotropium and rescue inhaler\u201d"
+      },
+      {
+        "finding": "evaluate the sinus infection symptoms",
+        "status": "mentioned",
+        "where": "\u201cSchedule an appointment for evaluation of suspected sinusitis (Patient reports facial pain and nasal drainage, which are clinical indicators of a sinus infection.)\u201d"
+      }
+    ]
+  }
+}

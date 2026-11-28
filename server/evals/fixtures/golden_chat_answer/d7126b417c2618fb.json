@@ -1,0 +1,12 @@
+{
+  "answer": "The patient is currently taking the following medications: Furosemide (40mg, once daily), Lisinopril (20mg, once daily), and Insulin Glargine (15 units, once daily).",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "status": "active"
+      },
+      "tool": "get_medications"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "The patient's most recent BNP result was 620 pg/mL on 2026-05-11. The reference range for BNP is <100 pg/mL.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "test_name": "BNP"
+      },
+      "tool": "get_labs"
+    }
+  ]
+}

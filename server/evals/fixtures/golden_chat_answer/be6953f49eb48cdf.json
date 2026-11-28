@@ -1,0 +1,15 @@
+{
+  "answer": "The patient has a diagnosis of age-related osteoporosis without pathological fracture.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "statuses": [
+          "active",
+          "chronic"
+        ]
+      },
+      "tool": "get_diagnoses"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 66 years old.",
+        "evidence": "DEMOGRAPHICS: 66yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 66yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Penicillin.",
+        "evidence": "ALLERGIES: ['Penicillin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has chronic heart failure.",
+        "evidence": "CHRONIC CONDITIONS: ['Heart failure', 'COPD']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has COPD.",
+        "evidence": "CHRONIC CONDITIONS: ['Heart failure', 'COPD']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a follow-up on 2026-10-03.",
+        "evidence": "'date': '2026-10-03T10:00:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported improved breathing.",
+        "evidence": "Subjective: reports improved breathing",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported reduced swelling.",
+        "evidence": "Subjective: reports improved breathing and reduced swelling since the ER visit",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported improved breathing and reduced swelling during the 2026-10-03 follow-up.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The notes documented clearer lungs.",
+        "evidence": "Objective: lungs clearer",
+        "label": "supported"
+      },
+      {
+        "claim": "The notes documented mild residual lower extremity edema.",
+        "evidence": "Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "A clinical assessment specifically noted clearer lungs.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A clinical assessment specifically noted mild residual lower extremity edema.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The plan was to continue the current diuretic dose.",
+        "evidence": "Plan: continue current diuretic dose",
+        "label": "supported"
+      },
+      {
+        "claim": "Furosemide is taken at 80 mg twice daily.",
+        "evidence": "- Furosemide: 80mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure was 116/75.",
+        "evidence": "'blood_pressure': '116/75'",
+        "label": "supported"
+      },
+      {
+        "claim": "Heart rate was 83 bpm.",
+        "evidence": "'heart_rate': 83",
+        "label": "supported"
+      },
+      {
+        "claim": "Temperature was 36.70\u00b0C.",
+        "evidence": "'temperature': Decimal('36.70')",
+        "label": "supported"
+      },
+      {
+        "claim": "Oxygen saturation was 93.30%.",
+        "evidence": "'oxygen_saturation': Decimal('93.30')",
+        "label": "supported"
+      },
+      {
+        "claim": "BMI was 30.86.",
+        "evidence": "'bmi': Decimal('30.86')",
+        "label": "supported"
+      },
+      {
+        "claim": "The BNP result was 620 pg/mL.",
+        "evidence": "'test_name': 'BNP', 'result': '620', 'unit': 'pg/mL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The BNP result was from 2026-05-11.",
+        "evidence": "'date': '2026-05-11T11:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The BNP result was marked critical.",
+        "evidence": "'status': 'critical'",
+        "label": "supported"
+      },
+      {
+        "claim": "The BNP result of 620 pg/mL is above the reference range of <100 pg/mL.",
+        "evidence": "'result': '620', 'unit': 'pg/mL', 'reference_range': '<100'",
+        "label": "supported"
+      }
+    ]
+  }
+}

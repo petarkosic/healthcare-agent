@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "short-course NSAID for the flare",
+        "status": "mentioned",
+        "where": "\u201ctreated with a short course of NSAIDs\u201d"
+      },
+      {
+        "finding": "start allopurinol once the flare settles",
+        "status": "mentioned",
+        "where": "\u201cinitiate allopurinol once the acute flare resolved\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "aspirin 81mg once daily",
+        "status": "mentioned",
+        "where": "Aspirin: 81mg, once daily"
+      },
+      {
+        "finding": "atorvastatin 80mg once nightly",
+        "status": "mentioned",
+        "where": "Atorvastatin: 80mg, once nightly"
+      },
+      {
+        "finding": "metoprolol 50mg twice daily",
+        "status": "mentioned",
+        "where": "Metoprolol: 50mg, twice daily"
+      },
+      {
+        "finding": "lisinopril 10mg once daily",
+        "status": "mentioned",
+        "where": "Lisinopril: 10mg, once daily"
+      }
+    ]
+  }
+}

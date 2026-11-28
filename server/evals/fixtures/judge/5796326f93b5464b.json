@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has a lupus flare.",
+        "evidence": "consistent with a lupus flare",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a malar rash.",
+        "evidence": "Exam notes malar rash",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has mild synovitis in the small joints of the hands.",
+        "evidence": "mild synovitis in the small joints of the hands",
+        "label": "supported"
+      },
+      {
+        "claim": "Hydroxychloroquine was initiated.",
+        "evidence": "Started hydroxychloroquine",
+        "label": "supported"
+      },
+      {
+        "claim": "A prednisone taper was initiated.",
+        "evidence": "a short prednisone taper",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was counseled on sun protection.",
+        "evidence": "discussed sun protection",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was counseled on the importance of regular eye exams while taking hydroxychloroquine.",
+        "evidence": "the importance of regular eye exams while on hydroxychloroquine",
+        "label": "supported"
+      }
+    ]
+  }
+}

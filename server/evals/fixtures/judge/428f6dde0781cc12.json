@@ -1,0 +1,97 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 78 years old.",
+        "evidence": "DEMOGRAPHICS: 78yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "evidence": "CHRONIC CONDITIONS: ['Type 2 diabetes', 'CKD stage 3']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has stage 3 chronic kidney disease.",
+        "evidence": "CHRONIC CONDITIONS: ['Type 2 diabetes', 'CKD stage 3']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was seen for a follow-up on October 9, 2026.",
+        "evidence": "'date': '2026-10-09T09:30:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports no new symptoms.",
+        "evidence": "Subjective: reviewed recent A1c and kidney function labs with patient, denies new symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's foot exam was unremarkable.",
+        "evidence": "Objective: foot exam unremarkable.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current medications include Insulin Glargine 20 units daily.",
+        "evidence": "- Insulin Glargine: 20 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current medications include Lisinopril 10 mg daily.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure was 147/91.",
+        "evidence": "'blood_pressure': '147/91'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure of 147/91 is elevated.",
+        "evidence": "'blood_pressure': '147/91'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure reading is in mmHg.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The creatinine result was 2.0 mg/dL.",
+        "evidence": "'test_name': 'Creatinine', 'result': '2.0', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The creatinine result was abnormal.",
+        "evidence": "'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The creatinine result of 2.0 mg/dL is above the reference range.",
+        "evidence": "'result': '2.0', 'unit': 'mg/dL', 'reference_range': '0.6-1.2'",
+        "label": "supported"
+      },
+      {
+        "claim": "The creatinine reference range is 0.6-1.2 mg/dL.",
+        "evidence": "'reference_range': '0.6-1.2', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan is to continue the existing medication regimen for both conditions.",
+        "evidence": "Plan: continue current regimen for both conditions",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is to have repeat labs in three months.",
+        "evidence": "Plan: ... recheck combined labs in 3 months.",
+        "label": "supported"
+      }
+    ]
+  }
+}

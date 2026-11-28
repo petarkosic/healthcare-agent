@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "rescue inhaler used 2-3 times this week, more than usual",
+        "status": "mentioned",
+        "where": "\u201cIncreased rescue inhaler use (2\u20133 times/week)\u201d"
+      },
+      {
+        "finding": "no nocturnal symptoms",
+        "status": "mentioned",
+        "where": "\u201cno nocturnal symptoms\u201d"
+      },
+      {
+        "finding": "mild expiratory wheeze on exam",
+        "status": "mentioned",
+        "where": "\u201cMild expiratory wheeze\u201d"
+      },
+      {
+        "finding": "asthma control borderline",
+        "status": "mentioned",
+        "where": "\u201cAsthma with borderline control\u201d"
+      },
+      {
+        "finding": "reinforce controller inhaler adherence and review technique",
+        "status": "mentioned",
+        "where": "\u201cReinforce controller inhaler adherence and review inhaler technique.\u201d"
+      }
+    ]
+  }
+}

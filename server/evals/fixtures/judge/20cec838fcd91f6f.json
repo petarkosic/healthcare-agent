@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient presents for follow-up.",
+        "evidence": "Follow-up for seasonal allergies",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up is for seasonal allergies.",
+        "evidence": "Follow-up for seasonal allergies",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's symptoms are mild.",
+        "evidence": "symptoms mild",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently using cetirizine daily.",
+        "evidence": "using cetirizine daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no new complaints.",
+        "evidence": "No new complaints",
+        "label": "supported"
+      }
+    ]
+  }
+}

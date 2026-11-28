@@ -1,0 +1,16 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "DEXA T-score of -2.7 is abnormal and indicates osteoporosis.",
+      "Documented allergy to NSAIDs."
+    ],
+    "overview": "The patient is a 61-year-old female with a history of osteoporosis and a documented allergy to NSAIDs. During the October 13, 2026, follow-up visit, the patient's DEXA T-score of -2.7 was reviewed, confirming the diagnosis of osteoporosis. The patient is currently managed with Alendronate 70mg weekly. Vitals recorded at the last visit included blood pressure 136/85, heart rate 73 bpm, temperature 37.10\u00b0C, oxygen saturation 99.50%, and a BMI of 29.99. The patient reports no difficulty with the weekly dosing regimen, and gait and balance were assessed as stable.",
+    "suggested_questions": [
+      "Are you experiencing any new bone or joint pain since starting the Alendronate?",
+      "Are you consistently taking your calcium and vitamin D supplements as recommended?",
+      "Have you experienced any falls or balance issues since your last assessment?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "POjZpJMt"
+}

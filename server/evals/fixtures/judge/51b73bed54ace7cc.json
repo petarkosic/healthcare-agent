@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Hemoglobin improved from 8.2 g/dL to 9.6 g/dL.",
+        "evidence": "hemoglobin 9.6 g/dL ... up from 8.2 g/dL earlier",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has iron deficiency anemia.",
+        "evidence": "Iron deficiency anemia",
+        "label": "supported"
+      },
+      {
+        "claim": "The hemoglobin improvement indicates a positive response to treatment.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has a documented latex allergy.",
+        "evidence": "Documented latex allergy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports fatigue.",
+        "evidence": "Reports fatigue.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's fatigue is continuing.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

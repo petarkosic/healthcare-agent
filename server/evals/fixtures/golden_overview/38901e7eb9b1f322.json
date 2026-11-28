@@ -1,0 +1,16 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "Current pain level is 8/10, which is high and requires clinical attention."
+    ],
+    "overview": "The patient is a 25-year-old female with a history of migraines and a documented allergy to dust. During the most recent checkup on 2026-11-27, the patient reported a pain level of 8/10. The patient currently uses Sumatriptan 50mg as needed, which provides a good abortive response when taken early. Previous clinical assessment indicates the migraine frequency remains bothersome, and the patient may be a candidate for prophylactic therapy. Recent CT head imaging from 2026-03-21 showed no acute intracranial abnormalities.",
+    "suggested_questions": [
+      "How many days per month are you experiencing migraine episodes?",
+      "Are there any specific triggers you have identified for your migraines?",
+      "Would you like to discuss starting a daily prophylactic medication to reduce the frequency of your migraines?",
+      "Are you experiencing any side effects from your current Sumatriptan usage?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "PhfSQFhg"
+}

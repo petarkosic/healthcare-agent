@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "migraine",
+        "status": "mentioned",
+        "where": "\u201ca history of migraines\u201d"
+      },
+      {
+        "finding": "dust allergy",
+        "status": "mentioned",
+        "where": "\u201ca documented allergy to dust\u201d"
+      },
+      {
+        "finding": "severe pain, pain level 8",
+        "status": "mentioned",
+        "where": "\u201creported a pain level of 8/10\u201d and \u201cCurrent pain level is 8/10, which is high\u201d"
+      },
+      {
+        "finding": "on sumatriptan 50mg as needed",
+        "status": "mentioned",
+        "where": "\u201ccurrently uses Sumatriptan 50mg as needed\u201d"
+      }
+    ]
+  }
+}

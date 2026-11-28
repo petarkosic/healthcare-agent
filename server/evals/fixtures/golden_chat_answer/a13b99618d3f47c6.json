@@ -1,0 +1,15 @@
+{
+  "answer": "Yes, the patient has an active diagnosis of \"Thyrotoxicosis, unspecified\" (ICD-10: E05.90), which was diagnosed on June 1, 2026.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "statuses": [
+          "active",
+          "chronic"
+        ]
+      },
+      "tool": "get_diagnoses"
+    }
+  ]
+}

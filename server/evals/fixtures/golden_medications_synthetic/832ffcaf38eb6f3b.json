@@ -1,0 +1,56 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "81mg",
+        "frequency": "daily",
+        "name": "Aspirin"
+      },
+      {
+        "dosage": "80mg",
+        "frequency": "nightly",
+        "name": "Atorvastatin"
+      },
+      {
+        "dosage": "50mg",
+        "frequency": "twice daily",
+        "name": "Metoprolol"
+      },
+      {
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Lisinopril"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "81mg",
+        "frequency": "daily",
+        "name": "Aspirin",
+        "reason": "Secondary prevention for coronary artery disease following elevated troponin I of 0.28 ng/mL."
+      },
+      {
+        "action": "continue",
+        "dosage": "80mg",
+        "frequency": "nightly",
+        "name": "Atorvastatin",
+        "reason": "High-intensity statin therapy for coronary artery disease management."
+      },
+      {
+        "action": "continue",
+        "dosage": "50mg",
+        "frequency": "twice daily",
+        "name": "Metoprolol",
+        "reason": "Rate and blood pressure control for hypertension and coronary artery disease."
+      },
+      {
+        "action": "continue",
+        "dosage": "10mg",
+        "frequency": "daily",
+        "name": "Lisinopril",
+        "reason": "Blood pressure management for hypertension."
+      }
+    ]
+  }
+}

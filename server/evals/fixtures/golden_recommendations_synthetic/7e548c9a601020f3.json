@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "The patient has demonstrated improvement in glycemic control, with HbA1c decreasing from 9.8% to 8.1%.",
+      "recommendation": "Continue current metformin and bedtime insulin glargine regimen"
+    },
+    {
+      "follow_up": {
+        "offset_days": 90,
+        "reason": "Re-check HbA1c to assess progress toward glycemic targets."
+      },
+      "priority": "high",
+      "reason": "Current HbA1c of 8.1% remains above the target range of 4.0-5.6%, requiring ongoing monitoring to assess the efficacy of the current treatment plan.",
+      "recommendation": "Schedule a follow-up appointment in 90 days to re-evaluate HbA1c levels"
+    },
+    {
+      "follow_up": null,
+      "priority": "routine",
+      "reason": "Consistent self-monitoring is necessary to evaluate the effectiveness of the current insulin and metformin therapy in reaching glycemic goals.",
+      "recommendation": "Maintain a daily log of blood glucose readings"
+    }
+  ]
+}

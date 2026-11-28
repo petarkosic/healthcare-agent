@@ -1,0 +1,27 @@
+{
+  "answer": "The patient's chart does not contain information regarding their smoking status.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "smoking status smoker"
+      },
+      "tool": "search_notes"
+    },
+    {
+      "args": {
+        "statuses": [
+          "active",
+          "chronic"
+        ]
+      },
+      "tool": "get_diagnoses"
+    },
+    {
+      "args": {
+        "query": "social history smoking smoker tobacco"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

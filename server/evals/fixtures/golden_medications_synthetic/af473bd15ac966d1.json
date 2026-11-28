@@ -1,0 +1,44 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "12.5mg",
+        "frequency": "twice daily",
+        "name": "Carvedilol"
+      },
+      {
+        "dosage": "80mg",
+        "frequency": "twice daily",
+        "name": "Furosemide"
+      },
+      {
+        "dosage": "18mcg",
+        "frequency": "once daily",
+        "name": "Tiotropium"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "80mg",
+        "frequency": "twice daily",
+        "name": "Furosemide",
+        "reason": "Required for volume management given the elevated BNP of 620 pg/mL and reported weight gain."
+      },
+      {
+        "action": "continue",
+        "dosage": "12.5mg",
+        "frequency": "twice daily",
+        "name": "Carvedilol",
+        "reason": "Maintenance of heart failure therapy following acute presentation with BNP of 620 pg/mL."
+      },
+      {
+        "action": "continue",
+        "dosage": "18mcg",
+        "frequency": "once daily",
+        "name": "Tiotropium",
+        "reason": "Management of COPD symptoms and exertional dyspnea."
+      }
+    ]
+  }
+}

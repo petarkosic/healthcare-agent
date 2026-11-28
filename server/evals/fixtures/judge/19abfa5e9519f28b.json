@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "NSAID allergy",
+        "status": "mentioned",
+        "where": "\u201cShe has a documented allergy to NSAIDs.\u201d"
+      },
+      {
+        "finding": "CKD stage 3",
+        "status": "mentioned",
+        "where": "\u201cchronic kidney disease stage 3\u201d"
+      },
+      {
+        "finding": "hypertension",
+        "status": "mentioned",
+        "where": "\u201chypertension\u201d"
+      },
+      {
+        "finding": "type 2 diabetes",
+        "status": "mentioned",
+        "where": "\u201ctype 2 diabetes\u201d"
+      },
+      {
+        "finding": "potassium 5.4 mEq/L, above the reference range 3.5-5.0",
+        "status": "mentioned",
+        "where": "\u201can abnormal potassium level of 5.4 mEq/L, which is above the reference range of 3.5-5.0 mEq/L.\u201d"
+      },
+      {
+        "finding": "on lisinopril 20mg once daily",
+        "status": "absent",
+        "where": "None; Lisinopril is listed, but no dose or frequency is given."
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "troponin I 0.28 ng/mL critical",
+        "status": "mentioned",
+        "where": "\u201cCritical troponin I of 0.28 ng/mL was reported.\u201d"
+      }
+    ]
+  }
+}

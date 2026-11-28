@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Blood pressure is 118/76.",
+        "evidence": "Blood pressure 118/76",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure is well controlled.",
+        "evidence": "well controlled",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "denies chest pain, shortness of breath, palpitations, and syncope",
+        "status": "mentioned",
+        "where": "\u201cPatient denies chest pain, shortness of breath, palpitations, and syncope.\u201d"
+      },
+      {
+        "finding": "no history of diabetes",
+        "status": "mentioned",
+        "where": "\u201cNo history of diabetes\u201d"
+      },
+      {
+        "finding": "not taking anticoagulants",
+        "status": "mentioned",
+        "where": "\u201cnot on anticoagulants\u201d"
+      },
+      {
+        "finding": "EKG shows normal sinus rhythm",
+        "status": "mentioned",
+        "where": "\u201cEKG shows normal sinus rhythm.\u201d"
+      },
+      {
+        "finding": "no further cardiac workup needed",
+        "status": "mentioned",
+        "where": "\u201cNo further cardiac workup indicated.\u201d"
+      }
+    ]
+  }
+}

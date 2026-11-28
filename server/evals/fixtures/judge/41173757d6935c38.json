@@ -1,0 +1,62 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The pain had a sudden onset.",
+        "evidence": "reports sudden onset severe pain",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain was severe.",
+        "evidence": "severe pain",
+        "label": "supported"
+      },
+      {
+        "claim": "There was swelling.",
+        "evidence": "pain and swelling",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain and swelling were in the right first MTP joint.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The right first MTP joint had erythema.",
+        "evidence": "right first MTP joint erythematous",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint was warm.",
+        "evidence": "right first MTP joint erythematous, warm",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint was exquisitely tender to light touch.",
+        "evidence": "exquisitely tender to light touch",
+        "label": "supported"
+      },
+      {
+        "claim": "The assessment was an acute gout flare.",
+        "evidence": "Assessment: acute gout flare, classic presentation.",
+        "label": "supported"
+      },
+      {
+        "claim": "A short-course NSAID was to be started for the flare.",
+        "evidence": "start short-course NSAID for the flare",
+        "label": "supported"
+      },
+      {
+        "claim": "A uric acid level was to be obtained.",
+        "evidence": "uric acid level ordered",
+        "label": "supported"
+      },
+      {
+        "claim": "Allopurinol was to be started following resolution of the flare.",
+        "evidence": "start allopurinol once flare settles",
+        "label": "supported"
+      }
+    ]
+  }
+}

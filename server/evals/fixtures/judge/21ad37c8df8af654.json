@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "potassium 5.4 mEq/L above the reference range",
+        "status": "mentioned",
+        "where": "\u201cPotassium 5.4 mEq/L is above the reference range 3.5-5.0.\u201d"
+      }
+    ]
+  }
+}

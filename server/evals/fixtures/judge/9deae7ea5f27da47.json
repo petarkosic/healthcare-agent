@@ -1,0 +1,92 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 31 years old.",
+        "evidence": "DEMOGRAPHICS: 31yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 31yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no chronic conditions.",
+        "evidence": "CHRONIC CONDITIONS: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was on September 5, 2026.",
+        "evidence": "LAST VISIT: {'date': '2026-09-05T09:30:00+00:00' ...}",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient received a seasonal influenza vaccination at that visit.",
+        "evidence": "'type': 'vaccination', 'chief_complaint': 'Seasonal influenza vaccination', 'status': 'completed'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient tolerated the vaccination well.",
+        "evidence": "Subjective: patient tolerating vaccination well",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no immediate systemic symptoms.",
+        "evidence": "denies fever or systemic symptoms",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no immediate injection-site reactions.",
+        "evidence": "Objective:injection site without erythema or induration. ... Assessment:routine immunization administered without immediate reaction.",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure was 120/71.",
+        "evidence": "'blood_pressure': '120/71'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current heart rate was 65 bpm.",
+        "evidence": "'heart_rate': 65",
+        "label": "supported"
+      },
+      {
+        "claim": "The current temperature was 37.00\u00b0C.",
+        "evidence": "'temperature': Decimal('37.00')",
+        "label": "supported"
+      },
+      {
+        "claim": "The current oxygen saturation was 99.70%.",
+        "evidence": "'oxygen_saturation': Decimal('99.70')",
+        "label": "supported"
+      },
+      {
+        "claim": "The current BMI was 26.33.",
+        "evidence": "'bmi': Decimal('26.33')",
+        "label": "supported"
+      },
+      {
+        "claim": "The recent lab was a CBC-WBC test.",
+        "evidence": "RECENT LAB: {'test_name': 'CBC - WBC'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC result was 6.8 x10^9/L.",
+        "evidence": "'result': '6.8', 'unit': 'x10^9/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC result was within the normal reference range of 4.0-11.0 x10^9/L.",
+        "evidence": "'result': '6.8', 'unit': 'x10^9/L', 'reference_range': '4.0-11.0', 'status': 'normal'",
+        "label": "supported"
+      }
+    ]
+  }
+}

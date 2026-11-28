@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "blood pressure 182/104",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "Blood pressure 182/104 is severely elevated (hypertensive urgency range).",
+      "Spirometry FEV1/FVC ratio 0.58 is below the reference range of >0.70."
+    ],
+    "overview": "The patient is a 56-year-old male with COPD and hypertension, currently managed with Lisinopril, Tiotropium, and a Salbutamol inhaler. The patient has a documented allergy to Sulfa. During the most recent visit, the patient reported no headache, chest pain, or visual changes. However, the current blood pressure of 182/104 is significantly elevated. Previous spirometry testing showed an FEV1/FVC ratio of 0.58, which is below the reference range of >0.70, indicating obstructive lung disease.",
+    "suggested_questions": [
+      "Are you experiencing any dizziness, shortness of breath, or palpitations today?",
+      "Have you been strictly adhering to your prescribed Lisinopril dosage?",
+      "How frequently are you currently using your Salbutamol rescue inhaler?",
+      "Can you describe your typical daily sodium intake?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "P1J1eLWN"
+}

@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "denies bleeding, bruising, or palpitations since the warfarin dose change",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "no signs of bleeding on exam",
+        "status": "mentioned",
+        "where": "Physical exam negative for bleeding."
+      },
+      {
+        "finding": "INR not yet at target after dose adjustment",
+        "status": "mentioned",
+        "where": "INR subtherapeutic following dose adjustment."
+      },
+      {
+        "finding": "adjust warfarin dose per INR result",
+        "status": "mentioned",
+        "where": "Adjust warfarin dose based on INR."
+      },
+      {
+        "finding": "recheck INR in one week",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

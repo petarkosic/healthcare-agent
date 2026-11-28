@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recommend an over-the-counter antihistamine or other allergy symptom management",
+        "status": "mentioned",
+        "where": "\u201cInitiate an over-the-counter antihistamine for symptom relief\u201d"
+      }
+    ]
+  }
+}

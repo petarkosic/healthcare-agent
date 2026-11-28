@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The acute gout flare affected the right great toe.",
+        "evidence": "[2026-05-29] Subjective: reports sudden onset severe pain and swelling of the right great toe overnight; Assessment: acute gout flare, classic presentation.",
+        "label": "supported"
+      },
+      {
+        "claim": "The acute gout flare was treated with a short course of NSAIDs.",
+        "evidence": "Plan: start short-course NSAID for the flare",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to initiate allopurinol after the acute flare resolved.",
+        "evidence": "Plan: ... start allopurinol once flare settles.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan included subsequent monitoring of uric acid levels.",
+        "evidence": "Plan: ... uric acid level ordered ...; [2026-10-15] Plan: ... recheck uric acid level to confirm target range",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan included reinforcement of dietary modifications.",
+        "evidence": "[2026-10-15] Plan: ... reinforce dietary triggers to avoid.",
+        "label": "supported"
+      }
+    ]
+  }
+}

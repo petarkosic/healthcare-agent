@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "HbA1c 8.1%",
+        "status": "mentioned",
+        "where": "HbA1c 8.1% is above the reference range."
+      }
+    ]
+  }
+}

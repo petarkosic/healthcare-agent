@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "HbA1c is elevated.",
+        "evidence": "Type 2 diabetes with HbA1c 9.4% (reference range 4.0-5.6%), a critical value.",
+        "label": "supported"
+      },
+      {
+        "claim": "HbA1c is 9.4%.",
+        "evidence": "Type 2 diabetes with HbA1c 9.4% (reference range 4.0-5.6%), a critical value.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "CKD stage 3 with creatinine 2.0 mg/dL",
+        "label": "supported"
+      },
+      {
+        "claim": "Creatinine has risen to 2.0 mg/dL.",
+        "evidence": "creatinine 2.0 mg/dL (reference range 0.6-1.2 mg/dL), rising from 1.6 mg/dL on earlier testing.",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "LDL cholesterol is 152 mg/dL.",
+        "evidence": "LDL cholesterol 152 mg/dL",
+        "label": "supported"
+      },
+      {
+        "claim": "LDL cholesterol of 152 mg/dL is elevated.",
+        "evidence": "LDL cholesterol 152 mg/dL (reference range <100 mg/dL)",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a sore throat.",
+        "evidence": "presents with a sore throat",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented penicillin allergy.",
+        "evidence": "Documented penicillin allergy",
+        "label": "supported"
+      }
+    ]
+  }
+}

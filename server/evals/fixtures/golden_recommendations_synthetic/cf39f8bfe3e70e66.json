@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 1,
+        "reason": "Immediate stabilization and assessment of end-organ damage are required."
+      },
+      "priority": "urgent",
+      "reason": "The patient is presenting with a hypertensive emergency (BP 192/118 mmHg) accompanied by end-organ damage symptoms including severe headache and blurred vision.",
+      "recommendation": "Seek immediate emergency medical evaluation at the nearest emergency department"
+    },
+    {
+      "follow_up": null,
+      "priority": "urgent",
+      "reason": "The patient has missed medication doses for the past week, contributing to the current hypertensive crisis.",
+      "recommendation": "Resume prescribed antihypertensive medication immediately as directed by the emergency physician"
+    },
+    {
+      "follow_up": null,
+      "priority": "urgent",
+      "reason": "High blood pressure levels increase the risk of acute cardiovascular or neurological events.",
+      "recommendation": "Avoid strenuous physical activity until cleared by a healthcare provider"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is currently tolerating the medication.",
+        "evidence": "Tolerating alendronate.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has osteoporosis.",
+        "evidence": "Osteoporosis with DEXA T-score -2.7",
+        "label": "supported"
+      },
+      {
+        "claim": "The DEXA T-score is -2.7.",
+        "evidence": "DEXA T-score -2.7",
+        "label": "supported"
+      },
+      {
+        "claim": "The T-score worsened from -2.2 to -2.7.",
+        "evidence": "worsened from -2.2 on earlier testing",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented NSAID allergy.",
+        "evidence": "Documented NSAID allergy",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports occasional back pain.",
+        "evidence": "reports occasional back discomfort",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient cannot use NSAIDs because of the allergy.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

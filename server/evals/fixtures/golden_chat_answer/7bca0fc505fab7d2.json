@@ -1,0 +1,12 @@
+{
+  "answer": "The patient does not have any active medications listed in their chart.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "status": "active"
+      },
+      "tool": "get_medications"
+    }
+  ]
+}

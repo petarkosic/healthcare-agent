@@ -1,0 +1,30 @@
+{
+  "answer": "The patient's creatinine levels have increased from 1.6 mg/dL on November 7, 2024, to 2.0 mg/dL on October 9, 2026. Both values are above the reference range of 0.6-1.2 mg/dL.",
+  "chart_data": {
+    "label": "Creatinine Trend",
+    "lines": [
+      {
+        "name": "Creatinine (mg/dL)",
+        "points": [
+          {
+            "date": "2024-11-07",
+            "value": 1.6
+          },
+          {
+            "date": "2026-10-09",
+            "value": 2.0
+          }
+        ]
+      }
+    ],
+    "type": "line"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "test_name": "creatinine"
+      },
+      "tool": "get_labs"
+    }
+  ]
+}

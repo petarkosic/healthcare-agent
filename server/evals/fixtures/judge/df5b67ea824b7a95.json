@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "states that the information is not available in the chart",
+        "status": "mentioned",
+        "where": "\u201cI could not find a specific LDL cholesterol result in the patient's chart.\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Daily weight monitoring was part of managing the patient's heart failure.",
+        "evidence": "[2024-07-30] Plan: continue current regimen, daily weight monitoring reinforced. [2026-10-03] Plan: continue current diuretic dose, continue daily weight monitoring.",
+        "label": "supported"
+      },
+      {
+        "claim": "Daily weight monitoring was a key part of managing the patient's heart failure.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "On July 30, 2024, the patient's volume status was assessed as stable.",
+        "evidence": "[2024-07-30] Assessment: heart failure, volume status stable on current diuretic dose.",
+        "label": "supported"
+      },
+      {
+        "claim": "On July 30, 2024, no peripheral edema was noted on exam.",
+        "evidence": "[2024-07-30] Objective: lung and cardiac exam performed, no peripheral edema today.",
+        "label": "supported"
+      },
+      {
+        "claim": "On October 3, 2026, the patient reported improved breathing.",
+        "evidence": "[2026-10-03] Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "On October 3, 2026, the patient reported reduced swelling.",
+        "evidence": "[2026-10-03] Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "On October 3, 2026, the exam showed clearer lungs.",
+        "evidence": "[2026-10-03] Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "On October 3, 2026, the exam showed mild residual lower extremity edema.",
+        "evidence": "[2026-10-03] Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart failure was improving on the current diuretic regimen.",
+        "evidence": "[2026-10-03] Assessment: heart failure, improving on current diuretic regimen.",
+        "label": "supported"
+      }
+    ]
+  }
+}

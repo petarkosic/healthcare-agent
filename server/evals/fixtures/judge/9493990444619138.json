@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The March 16, 2026 note is the most recent note.",
+        "evidence": "[2026-09-21]",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient was cleared for light recreational activity on March 16, 2026.",
+        "evidence": "[2026-03-16] ... Assessment: cleared for light recreational activity.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was a gradual return to tennis.",
+        "evidence": "Plan: gradual return to tennis",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was to play doubles only for the first month.",
+        "evidence": "doubles only for the first month",
+        "label": "supported"
+      },
+      {
+        "claim": "The return to activity was conditional on the patient remaining asymptomatic.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient had a catheterization on September 21, 2026.",
+        "evidence": "[2026-09-21] Subjective: recovering well from recent catheterization",
+        "label": "supported"
+      },
+      {
+        "claim": "The chart contains no explicit documentation confirming clearance for competitive sports after the catheterization.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

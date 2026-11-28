@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    {
+      "follow_up": {
+        "offset_days": 365,
+        "reason": "Annual wellness examination and routine health maintenance."
+      },
+      "priority": "routine",
+      "reason": "Patient presented for vaccination-only visit with no active complaints and normal vital signs.",
+      "recommendation": "Maintain current health status and lifestyle habits"
+    }
+  ]
+}

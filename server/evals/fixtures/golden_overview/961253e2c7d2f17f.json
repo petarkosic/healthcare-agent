@@ -1,0 +1,16 @@
+{
+  "ai_overview": {
+    "critical_alerts": [
+      "LDL cholesterol 152 mg/dL is above the reference range of <100 mg/dL",
+      "Documented allergy to Penicillin"
+    ],
+    "overview": "The patient is a 47-year-old male with a documented allergy to Penicillin and a history of hypertension. During the visit on 2026-11-27, the patient reported no lightheadedness or swelling following an Amlodipine dose increase. Current blood pressure of 138/85 is improved compared to previous visits, and the patient is currently managed with Lisinopril 10mg and Amlodipine 5mg daily. A previous lipid panel from 2026-03-12 showed an LDL of 152 mg/dL, which is above the reference range of <100 mg/dL.",
+    "suggested_questions": [
+      "Are you experiencing any side effects from your current blood pressure medications?",
+      "Have you made any recent changes to your diet or exercise routine to address your elevated LDL cholesterol?",
+      "Are you consistently taking your Lisinopril and Amlodipine as prescribed?"
+    ]
+  },
+  "chroma_sources": 1,
+  "patient_serial": "PqEYgK27"
+}

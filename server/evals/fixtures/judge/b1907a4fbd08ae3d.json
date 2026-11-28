@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "latex allergy",
+        "status": "mentioned",
+        "where": "\u201cdocumented allergy to latex\u201d"
+      },
+      {
+        "finding": "iron deficiency anemia",
+        "status": "mentioned",
+        "where": "\u201ca chronic condition of iron deficiency anemia\u201d"
+      },
+      {
+        "finding": "hemoglobin 9.6 g/dL, below reference range 12.0-15.5",
+        "status": "mentioned",
+        "where": "\u201cThe most recent hemoglobin result from 2026-05-08 was 9.6 g/dL, which is below the reference range of 12.0-15.5 g/dL.\u201d"
+      },
+      {
+        "finding": "on ferrous sulfate 325mg once daily",
+        "status": "mentioned",
+        "where": "\u201cwhile taking Ferrous Sulfate 325mg daily\u201d"
+      }
+    ]
+  }
+}

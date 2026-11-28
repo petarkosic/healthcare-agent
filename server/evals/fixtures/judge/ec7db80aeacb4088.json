@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "evaluate the urinary symptoms with urinalysis and culture",
+        "status": "mentioned",
+        "where": "\u201cProvide a urine sample for urinalysis and culture\u201d"
+      },
+      {
+        "finding": "continue hydroxychloroquine and the prednisone taper as directed",
+        "status": "mentioned",
+        "where": "\u201cContinue hydroxychloroquine as prescribed\u201d and \u201cComplete the prescribed prednisone taper\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "answer": "I do not have access to the patient's home address or phone number in the provided chart.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "query": "demographics address phone number"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

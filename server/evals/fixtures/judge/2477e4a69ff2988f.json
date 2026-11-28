@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck HbA1c",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "continue metformin and sitagliptin",
+        "status": "mentioned",
+        "where": "\u201cMaintain current metformin and sitagliptin medication adherence\u201d"
+      }
+    ]
+  }
+}

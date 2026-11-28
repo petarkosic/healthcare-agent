@@ -1,0 +1,10 @@
+{
+  "answer": "The patient's last completed visit was on October 17, 2026, for a hyperthyroidism panel review after starting methimazole.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {},
+      "tool": "get_visits"
+    }
+  ]
+}

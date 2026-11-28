@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient denied bleeding on 2024-11-07.",
+        "evidence": "[2024-11-07] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied bruising on 2024-11-07.",
+        "evidence": "[2024-11-07] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied bleeding on 2026-09-17.",
+        "evidence": "[2026-09-17] Subjective: denies palpitations, dizziness, or bleeding symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied bruising on 2026-09-17.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient denied bleeding on 2026-11-27.",
+        "evidence": "[2026-11-27] Cardiology follow-up for atrial fibrillation. Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied bruising on 2026-11-27.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient was on warfarin at these follow-up visits.",
+        "evidence": "[2024-11-07] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change. ... [2026-09-17] Plan:continue warfarin with dose adjustment as needed, recheck INR, continue rate control agent. ... [2026-11-27] Continuing current anticoagulation and rate-control medications, with dose adjustment as needed based on INR trend.",
+        "label": "supported"
+      }
+    ]
+  }
+}

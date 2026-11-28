@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The potassium value is 6.8 mEq/L.",
+        "evidence": "Potassium 6.8 mEq/L",
+        "label": "supported"
+      }
+    ]
+  }
+}

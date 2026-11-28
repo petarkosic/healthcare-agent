@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has no chronic conditions.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's cholesterol is within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's blood pressure is within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

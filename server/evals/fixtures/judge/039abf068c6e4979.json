@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "potassium 5.9, high",
+        "status": "mentioned",
+        "where": "\u201cHyperkalemia (potassium 5.9).\u201d"
+      },
+      {
+        "finding": "told to stop the potassium supplement",
+        "status": "mentioned",
+        "where": "\u201cDiscontinued potassium supplement\u201d"
+      },
+      {
+        "finding": "repeat labs on Friday",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "lisinopril refilled",
+        "status": "mentioned",
+        "where": "\u201crefilled lisinopril\u201d"
+      },
+      {
+        "finding": "knee fine, sleeping okay, appetite normal",
+        "status": "mentioned",
+        "where": "\u201cknee pain is resolved, sleep and appetite are normal.\u201d"
+      }
+    ]
+  }
+}

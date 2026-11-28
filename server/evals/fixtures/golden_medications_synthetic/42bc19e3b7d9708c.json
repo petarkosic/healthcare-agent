@@ -1,0 +1,20 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "75mcg",
+        "frequency": "daily",
+        "name": "Levothyroxine"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "increase",
+        "dosage": "88mcg",
+        "frequency": "daily",
+        "name": "Levothyroxine",
+        "reason": "TSH is 4.1 mIU/L, which is above the reference range of 0.4-4.0 mIU/L, and patient reports mild fatigue."
+      }
+    ]
+  }
+}

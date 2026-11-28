@@ -1,0 +1,107 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 71 years old.",
+        "evidence": "DEMOGRAPHICS: 71yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 71yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has chronic kidney disease stage 3.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to NSAIDs.",
+        "evidence": "ALLERGIES: ['NSAIDs']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's last visit was on September 19, 2026.",
+        "evidence": "'date': '2026-09-19T09:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's last visit was a follow-up visit.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied changes in urine output.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient denied edema or swelling.",
+        "evidence": "Subjective: denies decreased urine output or swelling since the initial CKD workup.",
+        "label": "supported"
+      },
+      {
+        "claim": "Physical examination showed no peripheral edema.",
+        "evidence": "Objective: no peripheral edema on exam.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current medication regimen includes Furosemide.",
+        "evidence": "- Furosemide: 40mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current medication regimen includes Lisinopril.",
+        "evidence": "- Lisinopril: 20mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current medication regimen includes Insulin Glargine.",
+        "evidence": "- Insulin Glargine: 15 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 145/89 mmHg.",
+        "evidence": "'blood_pressure': '145/89'",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure 145/89 mmHg is elevated.",
+        "evidence": "'blood_pressure': '145/89'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's potassium level was 5.4 mEq/L.",
+        "evidence": "'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium result of 5.4 mEq/L was abnormal.",
+        "evidence": "'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium level of 5.4 mEq/L was above the reference range.",
+        "evidence": "'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium reference range was 3.5-5.0 mEq/L.",
+        "evidence": "'reference_range': '3.5-5.0'",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has a history of coronary artery disease.",
+        "evidence": "\u201cCoronary artery disease\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had an acute chest pain presentation.",
+        "evidence": "\u201ca previous emergency presentation for acute chest pain\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The acute chest pain presentation was recent.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Troponin I was 0.28 ng/mL.",
+        "evidence": "\u201ctroponin I was 0.28 ng/mL\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "Troponin I was elevated.",
+        "evidence": "\u201ctroponin I was 0.28 ng/mL (reference range 0.00-0.04 ng/mL)\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has documented allergies.",
+        "evidence": "\u201cDocumented allergies to sulfa drugs and peanuts.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "\u201cHypertension is also present.\u201d",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "latex allergy",
+        "status": "mentioned",
+        "where": "Latex allergy is documented."
+      }
+    ]
+  }
+}

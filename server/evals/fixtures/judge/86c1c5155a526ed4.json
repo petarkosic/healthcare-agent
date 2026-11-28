@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "blood pressure 182/104",
+        "status": "mentioned",
+        "where": "\u201cBP of 182 over 104 was recorded.\u201d"
+      }
+    ]
+  }
+}

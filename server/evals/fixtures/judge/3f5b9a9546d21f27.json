@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The potassium level is elevated at 5.4 mEq/L.",
+        "evidence": "Potassium 5.4 mEq/L (reference range 3.5-5.0 mEq/L) on recheck, above range",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "in the setting of CKD stage 3",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently using an ACE inhibitor.",
+        "evidence": "ACE-inhibitor therapy",
+        "label": "supported"
+      },
+      {
+        "claim": "CKD stage 3 and ACE-inhibitor use increase the risk of hyperkalemia.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has a documented NSAID allergy.",
+        "evidence": "a documented NSAID allergy",
+        "label": "supported"
+      },
+      {
+        "claim": "NSAIDs are contraindicated in patients with CKD stage 3.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "NSAIDs pose a risk of further renal impairment in patients with CKD stage 3.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The potassium level is currently above the reference range.",
+        "evidence": "Potassium 5.4 mEq/L (reference range 3.5-5.0 mEq/L) on recheck, above range",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hyperkalemia.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has CKD in the context of the proposed dietary modification.",
+        "evidence": "in the setting of CKD stage 3",
+        "label": "supported"
+      }
+    ]
+  }
+}

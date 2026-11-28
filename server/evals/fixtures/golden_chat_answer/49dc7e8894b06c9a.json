@@ -1,0 +1,18 @@
+{
+  "answer": "The patient has consistently denied any bleeding or bruising symptoms during their follow-up visits while on warfarin, including reports on 2024-11-07, 2026-09-17, and 2026-11-27.",
+  "chart_data": null,
+  "tool_calls": [
+    {
+      "args": {
+        "status": "active"
+      },
+      "tool": "get_medications"
+    },
+    {
+      "args": {
+        "query": "bleeding"
+      },
+      "tool": "search_notes"
+    }
+  ]
+}

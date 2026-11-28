@@ -1,0 +1,32 @@
+{
+  "medications": {
+    "current_medications": [
+      {
+        "dosage": "500mg",
+        "frequency": "twice daily",
+        "name": "Naproxen"
+      },
+      {
+        "dosage": "500mg",
+        "frequency": "as needed",
+        "name": "Acetaminophen"
+      }
+    ],
+    "prescribed_changes": [
+      {
+        "action": "continue",
+        "dosage": "500mg",
+        "frequency": "twice daily",
+        "name": "Naproxen",
+        "reason": "Management of knee osteoarthritis pain flares with no reported stomach or kidney complaints."
+      },
+      {
+        "action": "continue",
+        "dosage": "500mg",
+        "frequency": "as needed",
+        "name": "Acetaminophen",
+        "reason": "Adjunctive therapy for intermittent pain flares."
+      }
+    ]
+  }
+}

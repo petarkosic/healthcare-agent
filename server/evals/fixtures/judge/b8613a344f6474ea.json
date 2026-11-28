@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient presented for a vaccination-only visit.",
+        "evidence": "Seen for a vaccination-only visit",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no active complaints.",
+        "evidence": "with no complaints",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's vital signs were normal.",
+        "evidence": "Blood pressure and weight are normal.",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

@@ -498,13 +498,18 @@ class AgentService:
 
         {note_text}
 
-        Keep it brief and professional, focusing on key findings and recommendations.
+        Keep it brief and professional. Cover, when the note states them:
+        - the presenting complaint, including its duration and the patient's age
+          and sex if given
+        - key findings, results, and what the patient denies
+        - the diagnosis or assessment
+        - every treatment started, stopped, or changed, with doses
+        - the follow-up plan: planned rechecks, labs, return visits, and their timing
 
-        Only include information explicitly stated in the note provided. Do not add
-        patient demographics (age, gender, etc.), follow-up plans, timing, or any
-        other detail not present in the note text, even if it would be a
-        reasonable clinical assumption. If the note doesn't mention something,
-        leave it out rather than inferring it.
+        Only include information explicitly stated in the note provided. Never add
+        a detail that is not in the note text, even if it would be a reasonable
+        clinical assumption. If the note doesn't mention something, leave it out
+        rather than inferring it.
         """
 
         resp = openai_client.chat.completions.create(

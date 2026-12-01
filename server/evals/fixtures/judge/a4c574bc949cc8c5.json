@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "This is a two-week follow-up on Lisinopril.",
+        "evidence": "Quick check two weeks into Lisinopril.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports mild lightheadedness upon standing.",
+        "evidence": "Reports mild lightheadedness on standing",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure is trending downward from baseline.",
+        "evidence": "BP is already trending down from baseline",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no orthostatic hypotension.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has had no fainting spells.",
+        "evidence": "no fainting spells",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is tolerating the medication well.",
+        "evidence": "Tolerating the new medication well overall.",
+        "label": "supported"
+      },
+      {
+        "claim": "Lisinopril therapy is ongoing.",
+        "evidence": "Continuing current dose",
+        "label": "supported"
+      },
+      {
+        "claim": "Continue the current Lisinopril dose.",
+        "evidence": "Continuing current dose",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was advised to rise slowly from sitting.",
+        "evidence": "advised to rise slowly from sitting",
+        "label": "supported"
+      },
+      {
+        "claim": "The home blood pressure log will be reviewed at the next visit.",
+        "evidence": "will recheck the home BP log at the next visit.",
+        "label": "supported"
+      }
+    ]
+  }
+}

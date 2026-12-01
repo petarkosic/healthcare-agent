@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "joint pain and a new facial rash over two weeks consistent with a lupus flare",
+        "status": "mentioned",
+        "where": "\u201cJoint pain and new facial rash of two weeks' duration\u201d and \u201cAssessment: Lupus flare.\u201d"
+      },
+      {
+        "finding": "malar rash and mild synovitis of the small joints of the hands",
+        "status": "mentioned",
+        "where": "\u201cMalar rash and mild synovitis in the small joints of the hands.\u201d"
+      },
+      {
+        "finding": "started hydroxychloroquine and a short prednisone taper",
+        "status": "mentioned",
+        "where": "\u201cInitiated hydroxychloroquine and a short prednisone taper.\u201d"
+      },
+      {
+        "finding": "counseled on sun protection and regular eye exams",
+        "status": "mentioned",
+        "where": "\u201cPatient counseled on sun protection and the necessity of regular eye exams while on hydroxychloroquine.\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has Type 2 Diabetes Mellitus.",
+        "evidence": "newly dx T2DM",
+        "label": "supported"
+      },
+      {
+        "claim": "The Type 2 Diabetes Mellitus is newly diagnosed.",
+        "evidence": "newly dx T2DM",
+        "label": "supported"
+      },
+      {
+        "claim": "A1c is 7.4%.",
+        "evidence": "A1c 7.4",
+        "label": "supported"
+      },
+      {
+        "claim": "Metformin was started.",
+        "evidence": "Pt started on metformn",
+        "label": "supported"
+      },
+      {
+        "claim": "The metformin dose is 500 mg.",
+        "evidence": "metformn 500mg",
+        "label": "supported"
+      },
+      {
+        "claim": "Metformin is taken twice daily (BID).",
+        "evidence": "500mg bid",
+        "label": "supported"
+      },
+      {
+        "claim": "Dietary counseling was provided.",
+        "evidence": "Counseled on diet.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was instructed to avoid alcohol.",
+        "evidence": "Dont take w/ alcohol.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A1c should be rechecked in 3 months.",
+        "evidence": "recheck A1c 3mo.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no allergies.",
+        "evidence": "no allergies.",
+        "label": "supported"
+      }
+    ]
+  }
+}

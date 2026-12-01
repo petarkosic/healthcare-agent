@@ -1,0 +1,62 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Rescue inhaler use increased.",
+        "evidence": "reports using rescue inhaler 2-3 times this week, more than usual",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient used the rescue inhaler 2\u20133 times this week.",
+        "evidence": "reports using rescue inhaler 2-3 times this week",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies nocturnal symptoms.",
+        "evidence": "denies nocturnal symptoms",
+        "label": "supported"
+      },
+      {
+        "claim": "There is a mild expiratory wheeze on exam.",
+        "evidence": "mild expiratory wheeze on exam",
+        "label": "supported"
+      },
+      {
+        "claim": "The lungs are otherwise clear.",
+        "evidence": "otherwise clear",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has asthma.",
+        "evidence": "Assessment: asthma",
+        "label": "supported"
+      },
+      {
+        "claim": "Asthma control is borderline.",
+        "evidence": "control borderline",
+        "label": "supported"
+      },
+      {
+        "claim": "There is a mild increase in rescue inhaler use.",
+        "evidence": "mild increase in rescue use",
+        "label": "supported"
+      },
+      {
+        "claim": "Controller inhaler adherence should be reinforced.",
+        "evidence": "reinforce controller inhaler adherence",
+        "label": "supported"
+      },
+      {
+        "claim": "Inhaler technique should be reviewed.",
+        "evidence": "review inhaler technique",
+        "label": "supported"
+      },
+      {
+        "claim": "Follow up if rescue inhaler use remains elevated.",
+        "evidence": "follow up if use remains elevated",
+        "label": "supported"
+      }
+    ]
+  }
+}

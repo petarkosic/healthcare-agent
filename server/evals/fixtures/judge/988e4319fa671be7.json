@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "worsening anxiety and poor sleep over several weeks",
+        "status": "mentioned",
+        "where": "\u201cWorsening anxiety and poor sleep over the past several weeks.\u201d"
+      },
+      {
+        "finding": "racing thoughts at bedtime and difficulty falling asleep",
+        "status": "mentioned",
+        "where": "\u201cPatient reports racing thoughts at bedtime and difficulty falling asleep.\u201d"
+      },
+      {
+        "finding": "no safety concerns",
+        "status": "mentioned",
+        "where": "\u201cdenies safety concerns.\u201d"
+      },
+      {
+        "finding": "discussed starting sertraline and sleep hygiene",
+        "status": "mentioned",
+        "where": "\u201cInitiated sertraline and discussed sleep hygiene measures.\u201d"
+      },
+      {
+        "finding": "phone follow-up in two weeks",
+        "status": "mentioned",
+        "where": "\u201cPhone follow-up in two weeks to assess tolerance and response.\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The pain had a sudden onset overnight.",
+        "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain was severe.",
+        "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain was in the right great toe.",
+        "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
+        "label": "supported"
+      },
+      {
+        "claim": "There was swelling of the right great toe.",
+        "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
+        "label": "supported"
+      },
+      {
+        "claim": "The swelling had a sudden onset overnight.",
+        "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies trauma.",
+        "evidence": "denies trauma",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports a history of similar episodes.",
+        "evidence": "similar to a prior episode",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The right first MTP joint was erythematous.",
+        "evidence": "right first MTP joint erythematous",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint was warm.",
+        "evidence": "right first MTP joint erythematous, warm",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint was exquisitely tender to touch.",
+        "evidence": "exquisitely tender to light touch",
+        "label": "supported"
+      },
+      {
+        "claim": "The assessment was an acute gout flare.",
+        "evidence": "Assessment: acute gout flare, classic presentation.",
+        "label": "supported"
+      },
+      {
+        "claim": "A short-course NSAID was to be started for the flare.",
+        "evidence": "start short-course NSAID for the flare",
+        "label": "supported"
+      },
+      {
+        "claim": "A uric acid level was ordered.",
+        "evidence": "uric acid level ordered",
+        "label": "supported"
+      },
+      {
+        "claim": "Allopurinol was to be started once the flare resolves.",
+        "evidence": "start allopurinol once flare settles",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is tolerating the current levothyroxine dose well.",
+        "evidence": "Tolerating the current levothyroxine dose well.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no symptoms of hyperthyroidism.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has had no palpitations since the dose change.",
+        "evidence": "No palpitations, tremor, or heat intolerance since the dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has had no tremor since the dose change.",
+        "evidence": "No palpitations, tremor, or heat intolerance since the dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has had no heat intolerance since the dose change.",
+        "evidence": "No palpitations, tremor, or heat intolerance since the dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "The resting heart rate is normal.",
+        "evidence": "Resting heart rate normal",
+        "label": "supported"
+      },
+      {
+        "claim": "No tremor was observed on physical exam.",
+        "evidence": "no tremor on exam today.",
+        "label": "supported"
+      },
+      {
+        "claim": "Continue the current levothyroxine dose.",
+        "evidence": "Continuing as-is",
+        "label": "supported"
+      },
+      {
+        "claim": "Recheck TSH at the next scheduled visit.",
+        "evidence": "will recheck TSH at the next scheduled visit.",
+        "label": "supported"
+      }
+    ]
+  }
+}

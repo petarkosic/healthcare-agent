@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "fasting glucose above target most mornings",
+        "status": "mentioned",
+        "where": "\u201cPersistent morning fasting hyperglycemia.\u201d"
+      },
+      {
+        "finding": "no overnight hypoglycemia",
+        "status": "mentioned",
+        "where": "\u201cpatient denies overnight hypoglycemia.\u201d"
+      },
+      {
+        "finding": "insulin dose increased per sliding scale",
+        "status": "mentioned",
+        "where": "\u201cIncrease insulin dose per sliding scale\u201d"
+      },
+      {
+        "finding": "continue home glucose monitoring",
+        "status": "mentioned",
+        "where": "\u201ccontinue home glucose monitoring.\u201d"
+      },
+      {
+        "finding": "follow up in 4 weeks",
+        "status": "mentioned",
+        "where": "\u201cReturn visit in 4 weeks.\u201d"
+      }
+    ]
+  }
+}

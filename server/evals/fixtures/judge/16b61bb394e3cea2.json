@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no dizziness or excessive urination since the diuretic dose change",
+        "status": "mentioned",
+        "where": "\u201cReports resolution of dizziness and excessive urination following a diuretic dose adjustment.\u201d"
+      },
+      {
+        "finding": "no orthostatic drop on exam",
+        "status": "mentioned",
+        "where": "\u201cNo orthostatic hypotension on exam\u201d"
+      },
+      {
+        "finding": "electrolytes reviewed and fine",
+        "status": "mentioned",
+        "where": "\u201celectrolytes are within normal limits\u201d"
+      },
+      {
+        "finding": "continue as-is",
+        "status": "mentioned",
+        "where": "\u201cContinue current diuretic dose.\u201d"
+      },
+      {
+        "finding": "recheck electrolytes at the next visit",
+        "status": "mentioned",
+        "where": "\u201cRecheck electrolytes at the next visit.\u201d"
+      }
+    ]
+  }
+}

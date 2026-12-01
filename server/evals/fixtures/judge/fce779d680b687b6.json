@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has worsening anxiety over the past several weeks.",
+        "evidence": "worsening anxiety ... over the past several weeks",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has had poor sleep over the past several weeks.",
+        "evidence": "poor sleep over the past several weeks",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports racing thoughts at bedtime.",
+        "evidence": "Patient reports racing thoughts at bedtime",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports difficulty falling asleep.",
+        "evidence": "difficulty falling asleep",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies safety concerns.",
+        "evidence": "denies any safety concerns",
+        "label": "supported"
+      },
+      {
+        "claim": "Sertraline was initiated.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Sleep hygiene measures were discussed.",
+        "evidence": "Discussed ... basic sleep hygiene measures",
+        "label": "supported"
+      },
+      {
+        "claim": "A follow-up by phone is planned in two weeks.",
+        "evidence": "will follow up by phone in two weeks",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up will assess tolerance.",
+        "evidence": "to assess tolerance",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up will assess response.",
+        "evidence": "to assess ... early response",
+        "label": "supported"
+      }
+    ]
+  }
+}

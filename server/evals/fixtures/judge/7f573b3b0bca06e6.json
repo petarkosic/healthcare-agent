@@ -1,0 +1,62 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The visit was a routine follow-up.",
+        "evidence": "Saw him today for the usual stuff",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient said his knee was fine.",
+        "evidence": "he said the knee is fine",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient said he was sleeping okay.",
+        "evidence": "sleeping okay",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient said his appetite was normal.",
+        "evidence": "appetite normal",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium result was 5.9.",
+        "evidence": "his potassium came back at 5.9",
+        "label": "supported"
+      },
+      {
+        "claim": "Potassium 5.9 was high (hyperkalemia).",
+        "evidence": "his potassium came back at 5.9 which is high",
+        "label": "supported"
+      },
+      {
+        "claim": "The assessment was hyperkalemia.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The potassium supplement was discontinued.",
+        "evidence": "told him to stop the potassium supplement",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Lisinopril was refilled.",
+        "evidence": "also refilled the lisinopril",
+        "label": "supported"
+      },
+      {
+        "claim": "The lisinopril dose was not specified.",
+        "evidence": "also refilled the lisinopril",
+        "label": "supported"
+      },
+      {
+        "claim": "Laboratory testing was planned for Friday.",
+        "evidence": "we will repeat the labs on Friday",
+        "label": "supported"
+      }
+    ]
+  }
+}

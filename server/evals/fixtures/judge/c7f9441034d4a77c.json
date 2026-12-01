@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "joint pain and fatigue stable, no new rash or photosensitivity",
+        "status": "mentioned",
+        "where": "\u201cPatient reports stable joint pain and fatigue; denies new rash or photosensitivity.\u201d"
+      },
+      {
+        "finding": "no active synovitis on joint exam",
+        "status": "mentioned",
+        "where": "\u201cJoint exam shows no active synovitis\u201d"
+      },
+      {
+        "finding": "lupus disease activity appears stable",
+        "status": "mentioned",
+        "where": "\u201cSystemic lupus erythematosus, stable disease activity.\u201d"
+      },
+      {
+        "finding": "continue current regimen",
+        "status": "mentioned",
+        "where": "\u201cContinue current regimen.\u201d"
+      },
+      {
+        "finding": "monitor renal and hematologic labs",
+        "status": "mentioned",
+        "where": "\u201cMonitor renal and hematologic labs.\u201d"
+      }
+    ]
+  }
+}

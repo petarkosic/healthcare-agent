@@ -1,0 +1,72 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient reports intermittent palpitations.",
+        "evidence": "Patient reports intermittent palpitations over the past month",
+        "label": "supported"
+      },
+      {
+        "claim": "The palpitations have occurred over the past month.",
+        "evidence": "Patient reports intermittent palpitations over the past month",
+        "label": "supported"
+      },
+      {
+        "claim": "The recent ECG identified atrial fibrillation.",
+        "evidence": "new-onset atrial fibrillation identified on recent ECG",
+        "label": "supported"
+      },
+      {
+        "claim": "The rhythm strip confirms atrial fibrillation.",
+        "evidence": "Rhythm strip reviewed in clinic confirms atrial fibrillation with controlled ventricular rate",
+        "label": "supported"
+      },
+      {
+        "claim": "The atrial fibrillation has a controlled ventricular rate.",
+        "evidence": "Rhythm strip reviewed in clinic confirms atrial fibrillation with controlled ventricular rate",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies syncope.",
+        "evidence": "denies syncope",
+        "label": "supported"
+      },
+      {
+        "claim": "The diagnosis is new-onset atrial fibrillation.",
+        "evidence": "Cardiology evaluation for new-onset atrial fibrillation identified on recent ECG",
+        "label": "supported"
+      },
+      {
+        "claim": "Warfarin was initiated.",
+        "evidence": "Started on warfarin for anticoagulation",
+        "label": "supported"
+      },
+      {
+        "claim": "Warfarin was started for anticoagulation.",
+        "evidence": "Started on warfarin for anticoagulation",
+        "label": "supported"
+      },
+      {
+        "claim": "Metoprolol was initiated.",
+        "evidence": "Started on warfarin for anticoagulation and metoprolol for rate control",
+        "label": "supported"
+      },
+      {
+        "claim": "Metoprolol was started for rate control.",
+        "evidence": "Started on warfarin for anticoagulation and metoprolol for rate control",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was counseled on INR monitoring requirements.",
+        "evidence": "counseled on INR monitoring requirements and bleeding precautions",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was counseled on bleeding precautions.",
+        "evidence": "counseled on INR monitoring requirements and bleeding precautions",
+        "label": "supported"
+      }
+    ]
+  }
+}

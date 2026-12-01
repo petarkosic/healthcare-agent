@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Hypertension is uncontrolled.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Lisinopril was increased from 10mg daily to 20mg daily.",
+        "evidence": "Lisinopril was 10mg daily at the last visit; BP still above goal, so increased to 20mg daily today.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies cough on the 10mg dose.",
+        "evidence": "Patient tolerated 10mg without cough.",
+        "label": "supported"
+      },
+      {
+        "claim": "Blood pressure should be rechecked in 2 weeks.",
+        "evidence": "Recheck BP in 2 weeks.",
+        "label": "supported"
+      }
+    ]
+  }
+}

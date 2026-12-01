@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Patient denies decreased urine output.",
+        "evidence": "denies decreased urine output",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient denies swelling.",
+        "evidence": "denies ... swelling",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient denies shortness of breath.",
+        "evidence": "denies ... shortness of breath",
+        "label": "supported"
+      },
+      {
+        "claim": "No peripheral edema on exam.",
+        "evidence": "no peripheral edema on exam",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient has chronic kidney disease.",
+        "evidence": "chronic kidney disease",
+        "label": "supported"
+      }
+    ]
+  }
+}

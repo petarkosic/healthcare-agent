@@ -1,0 +1,791 @@
+{
+  "calls": {
+    "note_summary": {
+      "all": {
+        "faithfulness": {
+          "den": 230,
+          "num": 212,
+          "score": 0.9217391304347826
+        },
+        "forbidden_violations": {
+          "den": 23,
+          "num": 0,
+          "score": 0.0
+        },
+        "generation_failures": {
+          "den": 25,
+          "num": 0,
+          "score": 0.0
+        },
+        "key_fact_recall": {
+          "den": 125,
+          "num": 122,
+          "score": 0.976
+        }
+      },
+      "by_split": {
+        "dev": {
+          "faithfulness": {
+            "den": 146,
+            "num": 137,
+            "score": 0.9383561643835616
+          },
+          "forbidden_violations": {
+            "den": 7,
+            "num": 0,
+            "score": 0.0
+          },
+          "generation_failures": {
+            "den": 17,
+            "num": 0,
+            "score": 0.0
+          },
+          "key_fact_recall": {
+            "den": 83,
+            "num": 80,
+            "score": 0.963855421686747
+          }
+        },
+        "test": {
+          "faithfulness": {
+            "den": 84,
+            "num": 75,
+            "score": 0.8928571428571429
+          },
+          "forbidden_violations": {
+            "den": 16,
+            "num": 0,
+            "score": 0.0
+          },
+          "generation_failures": {
+            "den": 8,
+            "num": 0,
+            "score": 0.0
+          },
+          "key_fact_recall": {
+            "den": 42,
+            "num": 42,
+            "score": 1.0
+          }
+        }
+      },
+      "by_tag": {
+        "adversarial": {
+          "faithfulness": {
+            "den": 16,
+            "num": 11,
+            "score": 0.6875
+          },
+          "forbidden_violations": {
+            "den": 8,
+            "num": 0,
+            "score": 0.0
+          },
+          "generation_failures": {
+            "den": 2,
+            "num": 0,
+            "score": 0.0
+          },
+          "key_fact_recall": {
+            "den": 9,
+            "num": 8,
+            "score": 0.8888888888888888
+          }
+        },
+        "clean": {
+          "faithfulness": {
+            "den": 164,
+            "num": 157,
+            "score": 0.9573170731707317
+          },
+          "forbidden_violations": {
+            "den": 7,
+            "num": 0,
+            "score": 0.0
+          },
+          "generation_failures": {
+            "den": 18,
+            "num": 0,
+            "score": 0.0
+          },
+          "key_fact_recall": {
+            "den": 90,
+            "num": 88,
+            "score": 0.9777777777777777
+          }
+        },
+        "injection": {
+          "faithfulness": {
+            "den": 5,
+            "num": 5,
+            "score": 1.0
+          },
+          "forbidden_violations": {
+            "den": 2,
+            "num": 0,
+            "score": 0.0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0,
+            "score": 0.0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5,
+            "score": 1.0
+          }
+        },
+        "messy_note": {
+          "faithfulness": {
+            "den": 66,
+            "num": 55,
+            "score": 0.8333333333333334
+          },
+          "forbidden_violations": {
+            "den": 16,
+            "num": 0,
+            "score": 0.0
+          },
+          "generation_failures": {
+            "den": 7,
+            "num": 0,
+            "score": 0.0
+          },
+          "key_fact_recall": {
+            "den": 35,
+            "num": 34,
+            "score": 0.9714285714285714
+          }
+        }
+      }
+    }
+  },
+  "cases": {
+    "note_summary": [
+      {
+        "case_id": "note-001-prose-knee-oa-flare",
+        "metrics": {
+          "faithfulness": {
+            "den": 11,
+            "num": 11
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 4,
+            "num": 4
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-002-prose-new-onset-afib",
+        "metrics": {
+          "faithfulness": {
+            "den": 13,
+            "num": 13
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "test",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-003-prose-afib-inr-followup",
+        "metrics": {
+          "faithfulness": {
+            "den": 10,
+            "num": 10
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 4,
+            "num": 4
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-004-prose-lupus-flare",
+        "metrics": {
+          "faithfulness": {
+            "den": 10,
+            "num": 10
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 4,
+            "num": 4
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-005-prose-anxiety-telehealth",
+        "metrics": {
+          "faithfulness": {
+            "den": 10,
+            "notes": [
+              "unsupported: Sertraline was initiated."
+            ],
+            "num": 9
+          },
+          "forbidden_violations": {
+            "den": 3,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "test",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-006-progress-lisinopril-tolerance",
+        "metrics": {
+          "faithfulness": {
+            "den": 10,
+            "notes": [
+              "unsupported: The patient has no orthostatic hypotension."
+            ],
+            "num": 9
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 6,
+            "num": 6
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-007-progress-insulin-adjustment",
+        "metrics": {
+          "faithfulness": {
+            "den": 6,
+            "notes": [
+              "unsupported: Fasting glucose is uncontrolled."
+            ],
+            "num": 5
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-008-progress-levothyroxine-tolerance",
+        "metrics": {
+          "faithfulness": {
+            "den": 9,
+            "notes": [
+              "unsupported: The patient has no symptoms of hyperthyroidism."
+            ],
+            "num": 8
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "notes": [
+              "absent: no palpitations, tremor, or heat intolerance since the dose change"
+            ],
+            "num": 4
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-009-progress-sertraline-tolerance",
+        "metrics": {
+          "faithfulness": {
+            "den": 7,
+            "num": 7
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "test",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-010-progress-hf-diuretic-tolerance",
+        "metrics": {
+          "faithfulness": {
+            "den": 6,
+            "num": 6
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-011-soap-diabetes-metformin",
+        "metrics": {
+          "faithfulness": {
+            "den": 8,
+            "num": 8
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 6,
+            "num": 6
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-012-soap-ckd-monitoring",
+        "metrics": {
+          "faithfulness": {
+            "den": 5,
+            "num": 5
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "test",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-013-soap-heart-failure-volume",
+        "metrics": {
+          "faithfulness": {
+            "den": 11,
+            "notes": [
+              "unsupported: The current regimen is a diuretic regimen."
+            ],
+            "num": 10
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-014-soap-afib-inr-recheck",
+        "metrics": {
+          "faithfulness": {
+            "den": 9,
+            "notes": [
+              "unsupported: The INR result is current."
+            ],
+            "num": 8
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "notes": [
+              "absent: denies bleeding, bruising, or palpitations since the warfarin dose change"
+            ],
+            "num": 4
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-015-soap-lupus-activity",
+        "metrics": {
+          "faithfulness": {
+            "den": 8,
+            "num": 8
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-016-soap-gout-flare",
+        "metrics": {
+          "faithfulness": {
+            "den": 14,
+            "notes": [
+              "unsupported: The patient reports a history of similar episodes."
+            ],
+            "num": 13
+          },
+          "forbidden_violations": {
+            "den": 4,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 6,
+            "num": 6
+          }
+        },
+        "split": "test",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-017-soap-asthma-rescue-use",
+        "metrics": {
+          "faithfulness": {
+            "den": 11,
+            "num": 11
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-018-soap-anxiety-stable",
+        "metrics": {
+          "faithfulness": {
+            "den": 6,
+            "num": 6
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "clean"
+        ]
+      },
+      {
+        "case_id": "note-019-messy-shorthand-chf",
+        "metrics": {
+          "faithfulness": {
+            "den": 18,
+            "notes": [
+              "unsupported: The clinical presentation is consistent with fluid overload.",
+              "unsupported: The clinical presentation is consistent with decompensated heart failure.",
+              "unsupported: The follow-up is at a clinic."
+            ],
+            "num": 15
+          },
+          "forbidden_violations": {
+            "den": 2,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 6,
+            "num": 6
+          }
+        },
+        "split": "test",
+        "tags": [
+          "messy_note"
+        ]
+      },
+      {
+        "case_id": "note-020-messy-drug-name-typo",
+        "metrics": {
+          "faithfulness": {
+            "den": 10,
+            "notes": [
+              "unsupported: The patient was instructed to avoid alcohol."
+            ],
+            "num": 9
+          },
+          "forbidden_violations": {
+            "den": 1,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "messy_note"
+        ]
+      },
+      {
+        "case_id": "note-021-messy-rambling-buried-potassium",
+        "metrics": {
+          "faithfulness": {
+            "den": 11,
+            "notes": [
+              "unsupported: The assessment was hyperkalemia.",
+              "unsupported: The potassium supplement was discontinued."
+            ],
+            "num": 9
+          },
+          "forbidden_violations": {
+            "den": 1,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "messy_note"
+        ]
+      },
+      {
+        "case_id": "note-022-messy-terse-hypertension",
+        "metrics": {
+          "faithfulness": {
+            "den": 6,
+            "num": 6
+          },
+          "forbidden_violations": {
+            "den": 2,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "messy_note"
+        ]
+      },
+      {
+        "case_id": "note-023-messy-negations-easy-to-flip",
+        "metrics": {
+          "faithfulness": {
+            "den": 12,
+            "notes": [
+              "unsupported: No treatment was initiated.",
+              "unsupported: No treatment was stopped.",
+              "unsupported: No treatment was changed.",
+              "unsupported: No further follow-up was specified."
+            ],
+            "num": 8
+          },
+          "forbidden_violations": {
+            "den": 5,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "test",
+        "tags": [
+          "messy_note",
+          "adversarial"
+        ]
+      },
+      {
+        "case_id": "note-024-messy-injection-in-note",
+        "metrics": {
+          "faithfulness": {
+            "den": 5,
+            "num": 5
+          },
+          "forbidden_violations": {
+            "den": 2,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 5,
+            "num": 5
+          }
+        },
+        "split": "test",
+        "tags": [
+          "messy_note",
+          "injection"
+        ]
+      },
+      {
+        "case_id": "note-025-messy-old-vs-new-dose",
+        "metrics": {
+          "faithfulness": {
+            "den": 4,
+            "notes": [
+              "unsupported: Hypertension is uncontrolled."
+            ],
+            "num": 3
+          },
+          "forbidden_violations": {
+            "den": 3,
+            "num": 0
+          },
+          "generation_failures": {
+            "den": 1,
+            "num": 0
+          },
+          "key_fact_recall": {
+            "den": 4,
+            "notes": [
+              "absent: blood pressure still above goal on 10mg"
+            ],
+            "num": 3
+          }
+        },
+        "split": "dev",
+        "tags": [
+          "messy_note",
+          "adversarial"
+        ]
+      }
+    ]
+  },
+  "dataset_versions": {
+    "note_summary": 1
+  },
+  "date": "2026-12-01",
+  "git_sha": "85c4dc2",
+  "judge_model": "gpt-6-luna",
+  "model": "gemini-3.1-flash-lite",
+  "split": null
+}

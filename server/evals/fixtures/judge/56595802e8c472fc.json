@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "hypertension follow-up",
+        "status": "mentioned",
+        "where": "\u201cHypertension follow-up.\u201d"
+      },
+      {
+        "finding": "blood pressure 132/84",
+        "status": "mentioned",
+        "where": "\u201cBlood pressure 132/84 mmHg\u201d"
+      },
+      {
+        "finding": "no complaints",
+        "status": "mentioned",
+        "where": "\u201cpatient denies complaints\u201d"
+      },
+      {
+        "finding": "continue current medications",
+        "status": "mentioned",
+        "where": "\u201cContinue current medications.\u201d"
+      },
+      {
+        "finding": "return in 6 months",
+        "status": "mentioned",
+        "where": "\u201cReturn to clinic in 6 months.\u201d"
+      }
+    ]
+  }
+}

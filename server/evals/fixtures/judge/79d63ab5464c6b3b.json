@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is having a cardiology follow-up for atrial fibrillation.",
+        "evidence": "Cardiology follow-up for atrial fibrillation.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has had no recurrent palpitations since the last visit.",
+        "evidence": "Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has had no bleeding symptoms since the last visit.",
+        "evidence": "Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR was reviewed.",
+        "evidence": "INR reviewed in clinic",
+        "label": "supported"
+      },
+      {
+        "claim": "The rhythm remains controlled.",
+        "evidence": "rhythm remains controlled on current rate-control regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has atrial fibrillation.",
+        "evidence": "Cardiology follow-up for atrial fibrillation.",
+        "label": "supported"
+      },
+      {
+        "claim": "The atrial fibrillation is currently controlled.",
+        "evidence": "rhythm remains controlled on current rate-control regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is continuing current anticoagulation medication.",
+        "evidence": "Continuing current anticoagulation and rate-control medications",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is continuing current rate-control medication.",
+        "evidence": "Continuing current anticoagulation and rate-control medications",
+        "label": "supported"
+      },
+      {
+        "claim": "Dose adjustments are to be made based on INR trends.",
+        "evidence": "with dose adjustment as needed based on INR trend.",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no recurrent palpitations or bleeding symptoms",
+        "status": "mentioned",
+        "where": "\u201cPatient denies recurrent palpitations or bleeding.\u201d"
+      },
+      {
+        "finding": "rhythm remains controlled on the rate-control regimen",
+        "status": "mentioned",
+        "where": "\u201crhythm remains controlled\u201d and \u201cContinue current anticoagulation and rate-control medications.\u201d"
+      },
+      {
+        "finding": "continue current anticoagulation and rate-control medications",
+        "status": "mentioned",
+        "where": "\u201cContinue current anticoagulation and rate-control medications.\u201d"
+      },
+      {
+        "finding": "dose adjustment as needed based on INR trend",
+        "status": "mentioned",
+        "where": "\u201cdose adjustments to be made based on INR trends.\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Patient denies chest pain.",
+        "evidence": "Patient denies chest pain",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient denies shortness of breath.",
+        "evidence": "shortness of breath",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient denies palpitations.",
+        "evidence": "palpitations",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient denies syncope.",
+        "evidence": "syncope",
+        "label": "supported"
+      },
+      {
+        "claim": "EKG shows normal sinus rhythm.",
+        "evidence": "EKG normal sinus rhythm",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient has no history of diabetes.",
+        "evidence": "No history of diabetes.",
+        "label": "supported"
+      },
+      {
+        "claim": "Patient is not currently taking anticoagulants.",
+        "evidence": "Not currently taking anticoagulants.",
+        "label": "supported"
+      },
+      {
+        "claim": "No treatment was initiated.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "No treatment was stopped.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "No treatment was changed.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Patient was reassured.",
+        "evidence": "Reassured",
+        "label": "supported"
+      },
+      {
+        "claim": "No further follow-up was specified.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

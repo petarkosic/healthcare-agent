@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "exertional dyspnea stable, no orthopnea",
+        "status": "mentioned",
+        "where": "\u201cExertional dyspnea (stable)\u201d and \u201cPatient denies orthopnea.\u201d"
+      },
+      {
+        "finding": "daily weight log reviewed",
+        "status": "mentioned",
+        "where": "\u201cdaily weight log reviewed.\u201d"
+      },
+      {
+        "finding": "no peripheral edema",
+        "status": "mentioned",
+        "where": "\u201cno peripheral edema.\u201d"
+      },
+      {
+        "finding": "volume status stable on the current diuretic dose",
+        "status": "mentioned",
+        "where": "\u201cHeart failure; volume status stable\u201d and \u201cContinue current diuretic regimen.\u201d"
+      },
+      {
+        "finding": "continue current regimen and daily weight monitoring",
+        "status": "mentioned",
+        "where": "\u201cContinue current diuretic regimen\u201d and \u201cReinforce daily weight monitoring.\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "seasonal allergies with mild symptoms",
+        "status": "mentioned",
+        "where": "\u201cMild seasonal allergies\u201d"
+      },
+      {
+        "finding": "using cetirizine daily",
+        "status": "mentioned",
+        "where": "\u201cContinue daily cetirizine.\u201d"
+      },
+      {
+        "finding": "no new complaints",
+        "status": "mentioned",
+        "where": "\u201cno new complaints\u201d"
+      },
+      {
+        "finding": "continue cetirizine",
+        "status": "mentioned",
+        "where": "\u201cContinue daily cetirizine.\u201d"
+      },
+      {
+        "finding": "return in 6 months",
+        "status": "mentioned",
+        "where": "\u201cReturn in 6 months.\u201d"
+      }
+    ]
+  }
+}

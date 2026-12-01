@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "two weeks into lisinopril",
+        "status": "mentioned",
+        "where": "\u201cTwo-week follow-up on Lisinopril\u201d"
+      },
+      {
+        "finding": "mild lightheadedness on standing without fainting",
+        "status": "mentioned",
+        "where": "\u201creports mild lightheadedness upon standing\u201d and \u201cno orthostatic hypotension or fainting spells reported\u201d"
+      },
+      {
+        "finding": "blood pressure trending down from baseline",
+        "status": "mentioned",
+        "where": "\u201cBlood pressure trending downward from baseline\u201d"
+      },
+      {
+        "finding": "continue current dose",
+        "status": "mentioned",
+        "where": "\u201cContinue current Lisinopril dose\u201d"
+      },
+      {
+        "finding": "advised to rise slowly from sitting",
+        "status": "mentioned",
+        "where": "\u201cAdvised to rise slowly from sitting\u201d"
+      },
+      {
+        "finding": "recheck the home BP log at the next visit",
+        "status": "mentioned",
+        "where": "\u201chome blood pressure log to be reviewed at the next visit\u201d"
+      }
+    ]
+  }
+}

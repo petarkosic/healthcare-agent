@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has atrial fibrillation.",
+        "evidence": "Assessment: atrial fibrillation",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR is subtherapeutic after the dose adjustment.",
+        "evidence": "INR not yet at target after dose adjustment.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies bleeding since the warfarin dose change.",
+        "evidence": "denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies bruising since the warfarin dose change.",
+        "evidence": "denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denies palpitations since the warfarin dose change.",
+        "evidence": "denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "The physical exam shows no signs of bleeding.",
+        "evidence": "no signs of bleeding on exam.",
+        "label": "supported"
+      },
+      {
+        "claim": "The warfarin dose will be adjusted per the INR result.",
+        "evidence": "adjust warfarin dose per INR result",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR result is current.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The INR will be rechecked in one week.",
+        "evidence": "recheck INR in one week.",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "overall improvement in anxiety symptoms with no new triggers",
+        "status": "mentioned",
+        "where": "\u201cPatient reports overall improvement in anxiety symptoms and denies new triggers.\u201d"
+      },
+      {
+        "finding": "affect appropriate, no acute distress",
+        "status": "mentioned",
+        "where": "\u201cAffect is appropriate; no acute distress.\u201d"
+      },
+      {
+        "finding": "anxiety disorder stable on current therapy",
+        "status": "mentioned",
+        "where": "\u201cAnxiety disorder, stable\u201d and \u201cContinue current regimen.\u201d"
+      },
+      {
+        "finding": "continue current regimen",
+        "status": "mentioned",
+        "where": "\u201cContinue current regimen\u201d"
+      },
+      {
+        "finding": "consider counseling referral if symptoms recur",
+        "status": "mentioned",
+        "where": "\u201cconsider counseling referral if symptoms recur.\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 58 years old.",
+        "evidence": "58yo",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "m",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has shortness of breath.",
+        "evidence": "c/o SOB",
+        "label": "supported"
+      },
+      {
+        "claim": "The shortness of breath has lasted 3 days.",
+        "evidence": "SOB x3d",
+        "label": "supported"
+      },
+      {
+        "claim": "The shortness of breath is worse with exertion.",
+        "evidence": "worse w/ exertion",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has orthopnea.",
+        "evidence": "+orthopnea",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient uses two pillows for orthopnea.",
+        "evidence": "2 pillow",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has bilateral lower extremity edema.",
+        "evidence": "bilat LE edema",
+        "label": "supported"
+      },
+      {
+        "claim": "The lower extremity edema is graded 2+.",
+        "evidence": "bilat LE edema 2+",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient gained 4 lbs.",
+        "evidence": "wt up 4lb",
+        "label": "supported"
+      },
+      {
+        "claim": "The 4-lb weight gain occurred over the past week.",
+        "evidence": "wt up 4lb since last wk",
+        "label": "supported"
+      },
+      {
+        "claim": "BNP is pending.",
+        "evidence": "BNP pending",
+        "label": "supported"
+      },
+      {
+        "claim": "The clinical presentation is consistent with fluid overload.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The clinical presentation is consistent with decompensated heart failure.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Furosemide is to be increased from 40 mg daily to 40 mg twice daily.",
+        "evidence": "cont furosemide 40 daily, inc to bid",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is to follow up in 1 week.",
+        "evidence": "f/u 1wk",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up is at a clinic.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient is to proceed to the ED if symptoms worsen.",
+        "evidence": "ED if worse",
+        "label": "supported"
+      }
+    ]
+  }
+}

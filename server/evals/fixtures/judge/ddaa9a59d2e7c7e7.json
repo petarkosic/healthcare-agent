@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no palpitations, tremor, or heat intolerance since the dose change",
+        "status": "absent",
+        "where": "The briefing mentions no palpitations, tremor, or heat intolerance, but does not specify that this has been the case since the dose change."
+      },
+      {
+        "finding": "resting heart rate normal",
+        "status": "mentioned",
+        "where": "\u201cResting heart rate is normal\u201d"
+      },
+      {
+        "finding": "tolerating the current levothyroxine dose",
+        "status": "mentioned",
+        "where": "\u201cPatient is tolerating the current levothyroxine dose well\u201d"
+      },
+      {
+        "finding": "continue as-is",
+        "status": "mentioned",
+        "where": "\u201cContinue current levothyroxine dose\u201d"
+      },
+      {
+        "finding": "recheck TSH at the next scheduled visit",
+        "status": "mentioned",
+        "where": "\u201crecheck TSH at the next scheduled visit\u201d"
+      }
+    ]
+  }
+}

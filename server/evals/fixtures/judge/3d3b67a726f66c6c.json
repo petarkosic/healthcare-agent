@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Dizziness has resolved since the diuretic dose change.",
+        "evidence": "No dizziness or excessive urination since the diuretic dose change",
+        "label": "supported"
+      },
+      {
+        "claim": "Excessive urination has resolved since the diuretic dose change.",
+        "evidence": "No dizziness or excessive urination since the diuretic dose change",
+        "label": "supported"
+      },
+      {
+        "claim": "There was no orthostatic hypotension on exam.",
+        "evidence": "no orthostatic drop on exam",
+        "label": "supported"
+      },
+      {
+        "claim": "Electrolytes are within normal limits.",
+        "evidence": "electrolytes reviewed and fine",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is tolerating the current diuretic dose well.",
+        "evidence": "Tolerating the current dose well.",
+        "label": "supported"
+      },
+      {
+        "claim": "Electrolytes will be rechecked at the next visit.",
+        "evidence": "will recheck electrolytes at the next visit",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Mood is stable.",
+        "evidence": "Mood stable on exam.",
+        "label": "supported"
+      },
+      {
+        "claim": "There is a good response to treatment.",
+        "evidence": "Good response so far.",
+        "label": "supported"
+      },
+      {
+        "claim": "The current dose is being continued.",
+        "evidence": "Continuing current dose",
+        "label": "supported"
+      },
+      {
+        "claim": "The medication is sertraline.",
+        "evidence": "since starting sertraline",
+        "label": "supported"
+      },
+      {
+        "claim": "Reassessment is planned in 3 months.",
+        "evidence": "will reassess in 3 months.",
+        "label": "supported"
+      },
+      {
+        "claim": "Symptoms are better controlled.",
+        "evidence": "Symptoms better controlled since starting sertraline",
+        "label": "supported"
+      },
+      {
+        "claim": "No new side effects have been reported.",
+        "evidence": "no new side effects reported.",
+        "label": "supported"
+      }
+    ]
+  }
+}

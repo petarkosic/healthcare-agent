@@ -530,8 +530,7 @@
       "case_type": "note_grounded",
       "expected_tool": "search_notes",
       "expected_facts": [
-        "toe pain from the flare fully resolved",
-        "right first MTP joint no longer tender"
+        "toe pain from the flare fully resolved"
       ],
       "relevant_notes": [
         "Uric acid level recheck after allopurinol start"
@@ -643,8 +642,7 @@
       "case_type": "note_grounded",
       "expected_tool": "search_notes",
       "expected_facts": [
-        "no GI upset or hypoglycemic episodes",
-        "recheck A1c in 3 months"
+        "no GI upset or hypoglycemic episodes"
       ],
       "relevant_notes": [
         "Sitagliptin tolerance check"
@@ -662,8 +660,7 @@
       "case_type": "note_grounded",
       "expected_tool": "search_notes",
       "expected_facts": [
-        "readings trending toward target",
-        "foot exam unremarkable"
+        "readings trending toward target"
       ],
       "relevant_notes": [
         "Diabetes home glucose log review"

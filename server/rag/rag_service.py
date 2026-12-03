@@ -118,7 +118,7 @@ class RAGService:
         return [doc for doc, meta in paired if meta["note_id"] == latest_note_id]
 
     @observe(as_type="retriever")
-    def search_notes(self, patient_serial: str, query: str, k: int = 20, top_n: int = 4) -> List[dict]:
+    def search_notes(self, patient_serial: str, query: str, k: int = 20, top_n: int = 8) -> List[dict]:
         docs = self.vectorstore.similarity_search(
             query=query,
             filter={"$and": [{"patient_serial": patient_serial}, {"source_type": {"$in": ["note", "chief_complaint"]}}]},

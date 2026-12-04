@@ -1,0 +1,67 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "An acute gout flare occurred.",
+        "evidence": "[2026-06-04] Assessment: acute gout flare, classic presentation.",
+        "label": "supported"
+      },
+      {
+        "claim": "The flare involved the right great toe (right first MTP joint).",
+        "evidence": "[2026-06-04] Subjective: reports sudden onset severe pain and swelling of the right great toe overnight... Objective: right first MTP joint erythematous, warm, and exquisitely tender to light touch.",
+        "label": "supported"
+      },
+      {
+        "claim": "The flare occurred on June 4, 2026.",
+        "evidence": "[2026-06-04]",
+        "label": "supported"
+      },
+      {
+        "claim": "The flare was treated with a short-course NSAID.",
+        "evidence": "[2026-06-04] Plan: start short-course NSAID for the flare...",
+        "label": "supported"
+      },
+      {
+        "claim": "Allopurinol was planned as long-term management.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The plan was to start allopurinol once the acute flare settled.",
+        "evidence": "[2026-06-04] Plan: ... start allopurinol once flare settles.",
+        "label": "supported"
+      },
+      {
+        "claim": "The flare resolved.",
+        "evidence": "[2026-10-21] Assessment: gout, flare resolved, now established on urate-lowering therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "After the flare resolved, the patient was established on allopurinol.",
+        "evidence": "[2026-10-21] Subjective: toe pain from the flare has fully resolved, denies new joint symptoms since starting allopurinol. ... Assessment: gout, flare resolved, now established on urate-lowering therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to continue allopurinol.",
+        "evidence": "[2026-10-21] Plan: continue allopurinol...",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to recheck uric acid levels.",
+        "evidence": "[2026-10-21] Plan: ... recheck uric acid level...",
+        "label": "supported"
+      },
+      {
+        "claim": "The recheck was intended to confirm the target range.",
+        "evidence": "[2026-10-21] Plan: ... recheck uric acid level to confirm target range...",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to reinforce dietary counseling to avoid triggers.",
+        "evidence": "[2026-10-21] Plan: ... reinforce dietary triggers to avoid.",
+        "label": "supported"
+      }
+    ]
+  }
+}

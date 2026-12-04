@@ -1,5 +1,5 @@
 {
-  "answer": "The patient is currently taking the following medications: Furosemide (40mg, once daily), Lisinopril (20mg, once daily), and Insulin Glargine (15 units, once daily).",
+  "answer": "The patient is currently taking the following medications:\n\n*   **Furosemide 40mg**: Once daily (take in the morning) for fluid management.\n*   **Lisinopril 20mg**: Once daily (monitor potassium) for hypertension / CKD renoprotection.\n*   **Insulin Glargine 15 units**: Once daily (inject at bedtime) for type 2 diabetes.",
   "chart_data": null,
   "tool_calls": [
     {

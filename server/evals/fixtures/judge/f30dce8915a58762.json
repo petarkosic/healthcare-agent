@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "diabetes A1c and creatinine recheck",
+        "status": "mentioned",
+        "where": "\u201ca follow-up for a diabetes A1c and creatinine recheck\u201d"
+      }
+    ]
+  }
+}

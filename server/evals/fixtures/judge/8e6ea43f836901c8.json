@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's atrial fibrillation was first identified on April 23, 2026.",
+        "evidence": "\u201cCardiology evaluation for new-onset atrial fibrillation identified on recent ECG.\u201d The source dates the evaluation April 23, 2026, but does not say that the atrial fibrillation was first identified that day.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient was started on warfarin for anticoagulation.",
+        "evidence": "\u201cStarted on warfarin for anticoagulation\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was started on metoprolol for rate control.",
+        "evidence": "\u201cand metoprolol for rate control\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was counseled on INR monitoring requirements.",
+        "evidence": "\u201ccounseled on INR monitoring requirements\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was counseled on bleeding precautions.",
+        "evidence": "\u201cand bleeding precautions.\u201d",
+        "label": "supported"
+      }
+    ]
+  }
+}

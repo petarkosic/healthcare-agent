@@ -1,0 +1,112 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 29 years old.",
+        "evidence": "DEMOGRAPHICS: 29yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 29yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to latex.",
+        "evidence": "ALLERGIES: ['Latex']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has chronic iron deficiency anemia.",
+        "evidence": "CHRONIC CONDITIONS: ['Iron deficiency anemia']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent follow-up was on 2026-10-01.",
+        "evidence": "LAST VISIT: {'date': '2026-10-07T10:30:00+00:00', 'type': 'followup', 'chief_complaint': 'Hemoglobin recheck after iron supplementation', 'specialty': 'Internal Medicine', 'status': 'completed'}",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The most recent visit was a follow-up.",
+        "evidence": "LAST VISIT: {'date': '2026-10-07T10:30:00+00:00', 'type': 'followup', 'chief_complaint': 'Hemoglobin recheck after iron supplementation', 'specialty': 'Internal Medicine', 'status': 'completed'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported improved energy levels.",
+        "evidence": "Subjective: reports improved energy level since starting iron supplementation.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was taking Ferrous Sulfate.",
+        "evidence": "ACTIVE MEDICATIONS: - Ferrous Sulfate: 325mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The Ferrous Sulfate dose was 325 mg.",
+        "evidence": "ACTIVE MEDICATIONS: - Ferrous Sulfate: 325mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The Ferrous Sulfate was taken daily.",
+        "evidence": "ACTIVE MEDICATIONS: - Ferrous Sulfate: 325mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Clinical examination showed improved conjunctival pallor.",
+        "evidence": "Objective: conjunctival pallor improved from initial visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The hemoglobin result was from 2026-05-08.",
+        "evidence": "RECENT LAB: {'test_name': 'CBC - Hemoglobin', 'result': '9.6', 'unit': 'g/dL', 'reference_range': '12.0-15.5', 'status': 'abnormal', 'date': '2026-05-14T09:50:00+00:00'}",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The hemoglobin result was 9.6 g/dL.",
+        "evidence": "RECENT LAB: {'test_name': 'CBC - Hemoglobin', 'result': '9.6', 'unit': 'g/dL', 'reference_range': '12.0-15.5', 'status': 'abnormal', 'date': '2026-05-14T09:50:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The hemoglobin reference range was 12.0-15.5 g/dL.",
+        "evidence": "RECENT LAB: {'test_name': 'CBC - Hemoglobin', 'result': '9.6', 'unit': 'g/dL', 'reference_range': '12.0-15.5', 'status': 'abnormal', 'date': '2026-05-14T09:50:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "Hemoglobin 9.6 g/dL is below the reference range of 12.0-15.5 g/dL.",
+        "evidence": "RECENT LAB: {'test_name': 'CBC - Hemoglobin', 'result': '9.6', 'unit': 'g/dL', 'reference_range': '12.0-15.5', 'status': 'abnormal', 'date': '2026-05-14T09:50:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure was 119/70.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-10-07T10:40:00+00:00', 'blood_pressure': '141/74', 'heart_rate': 97, 'temperature': Decimal('36.20'), 'oxygen_saturation': Decimal('99.40'), 'bmi': Decimal('27.24'), 'pain_level': 1}",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current heart rate was 88 bpm.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-10-07T10:40:00+00:00', 'blood_pressure': '141/74', 'heart_rate': 97, 'temperature': Decimal('36.20'), 'oxygen_saturation': Decimal('99.40'), 'bmi': Decimal('27.24'), 'pain_level': 1}",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current temperature was 37.10\u00b0C.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-10-07T10:40:00+00:00', 'blood_pressure': '141/74', 'heart_rate': 97, 'temperature': Decimal('36.20'), 'oxygen_saturation': Decimal('99.40'), 'bmi': Decimal('27.24'), 'pain_level': 1}",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current oxygen saturation was 99.30%.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-10-07T10:40:00+00:00', 'blood_pressure': '141/74', 'heart_rate': 97, 'temperature': Decimal('36.20'), 'oxygen_saturation': Decimal('99.40'), 'bmi': Decimal('27.24'), 'pain_level': 1}",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current BMI was 31.91.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-10-07T10:40:00+00:00', 'blood_pressure': '141/74', 'heart_rate': 97, 'temperature': Decimal('36.20'), 'oxygen_saturation': Decimal('99.40'), 'bmi': Decimal('27.24'), 'pain_level': 1}",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current pain level was 1.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-10-07T10:40:00+00:00', 'blood_pressure': '141/74', 'heart_rate': 97, 'temperature': Decimal('36.20'), 'oxygen_saturation': Decimal('99.40'), 'bmi': Decimal('27.24'), 'pain_level': 1}",
+        "label": "supported"
+      }
+    ]
+  }
+}

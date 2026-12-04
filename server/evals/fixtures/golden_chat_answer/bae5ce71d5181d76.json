@@ -1,16 +1,12 @@
 {
-  "answer": "The patient's clinical notes indicate that daily weight monitoring has been a key part of managing their heart failure. On July 30, 2024, the patient's volume status was assessed as stable, with no peripheral edema noted on exam. More recently, on October 3, 2026, the patient reported improved breathing and reduced swelling, and the exam showed clearer lungs with only mild residual lower extremity edema, indicating improvement on their current diuretic regimen.",
+  "answer": "The patient's fluid status has fluctuated over time. On 08/05/2024, the patient was stable with no peripheral edema. On 06/01/2025, the patient presented with mild lower extremity edema, attributed to medication non-adherence. On 05/17/2026, the patient had an acute heart failure exacerbation with bilateral lower extremity edema and lung crackles, requiring IV diuretics. Most recently, on 10/09/2026, the patient reported improvement in breathing and swelling, with exam showing clearer lungs and mild residual lower extremity edema. Daily weight monitoring has been consistently reinforced throughout these visits.",
   "chart_data": null,
   "tool_calls": [
     {
       "args": {
-        "query": "fluid status weight exam"
+        "query": "daily weight log fluid status exam edema JVD"
       },
       "tool": "search_notes"
-    },
-    {
-      "args": {},
-      "tool": "get_vitals"
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "states that the information is not available in the chart",
+        "status": "mentioned",
+        "where": "\u201cThere is no record of a specific LDL cholesterol numerical result in the patient's structured laboratory data or clinical notes\u201d and \u201cthe actual values were not documented in the available chart information.\u201d"
+      }
+    ]
+  }
+}

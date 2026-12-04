@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient had an acute gout flare in the right great toe in June 2026.",
+        "evidence": "[2026-06-04] Acute gout flare, great toe pain and swelling; \u201creports sudden onset severe pain and swelling of the right great toe overnight\u201d; \u201cAssessment: acute gout flare, classic presentation.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The flare was treated with a short course of NSAIDs.",
+        "evidence": "[2026-06-04] \u201cPlan: start short-course NSAID for the flare\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to initiate allopurinol after the acute flare resolved.",
+        "evidence": "[2026-06-04] \u201cPlan: \u2026 start allopurinol once flare settles.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "Allopurinol was intended for long-term management.",
+        "evidence": "[2026-10-21] \u201cgout, flare resolved, now established on urate-lowering therapy\u201d; \u201cPlan: continue allopurinol\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "Uric acid levels were to be monitored.",
+        "evidence": "[2026-06-04] \u201curic acid level ordered\u201d; [2026-10-21] \u201crecheck uric acid level to confirm target range\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "Dietary counseling was planned.",
+        "evidence": "[2026-10-21] \u201creinforce dietary triggers to avoid.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The dietary counseling was intended to prevent future flares.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

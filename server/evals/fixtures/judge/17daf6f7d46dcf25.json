@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "INR 1.4",
+        "status": "mentioned",
+        "where": "\u201cThe most recent INR result is 1.4\u201d"
+      },
+      {
+        "finding": "reference range 2.0-3.0",
+        "status": "mentioned",
+        "where": "\u201coutside the reference range of 2.0-3.0\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 46 years old.",
+        "evidence": "DEMOGRAPHICS: 46yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 46yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has Type 2 diabetes.",
+        "evidence": "CHRONIC CONDITIONS: ['Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Insulin Glargine at 10 units daily.",
+        "evidence": "- Insulin Glargine: 10 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Metformin 500mg twice daily.",
+        "evidence": "- Metformin: 500mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent checkup occurred on 2026-11-27.",
+        "evidence": "'date': '2026-12-03T18:58:42+00:00', 'type': 'checkup'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient reported no hypoglycemic episodes.",
+        "evidence": "Subjective: denies hypoglycemic episodes since insulin was added to the regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no hypoglycemic episodes at the most recent checkup.",
+        "evidence": "Subjective: denies hypoglycemic episodes since insulin was added to the regimen.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's HbA1c was 8.1%.",
+        "evidence": "'test_name': 'HbA1c', 'result': '8.1', 'unit': '%' ",
+        "label": "supported"
+      },
+      {
+        "claim": "The HbA1c was measured on 2026-03-18.",
+        "evidence": "'date': '2026-03-24T09:00:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The HbA1c of 8.1% is above the reference range of 4.0-5.6%.",
+        "evidence": "'result': '8.1', 'unit': '%', 'reference_range': '4.0-5.6', 'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The HbA1c was noted as an improvement from baseline.",
+        "evidence": "Objective: A1c results reviewed, improved from baseline.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "DEXA T-score -2.2",
+        "status": "mentioned",
+        "where": "\u201cThe DEXA T-score was -2.2 on 2025-02-21\u201d"
+      },
+      {
+        "finding": "DEXA T-score -2.7",
+        "status": "mentioned",
+        "where": "\u201cdecreased to -2.7 on 2026-06-01\u201d"
+      }
+    ]
+  }
+}

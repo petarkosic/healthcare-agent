@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "chronic kidney disease stage 3",
+        "status": "mentioned",
+        "where": "\u201cChronic kidney disease, stage 3\u201d"
+      },
+      {
+        "finding": "essential hypertension",
+        "status": "mentioned",
+        "where": "\u201cEssential (primary) hypertension\u201d"
+      },
+      {
+        "finding": "type 2 diabetes mellitus",
+        "status": "mentioned",
+        "where": "\u201cType 2 diabetes mellitus\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Daily weight monitoring has been a key part of managing the patient's heart failure.",
+        "evidence": "The source says \u201cdaily weight monitoring reinforced,\u201d \u201ccontinue daily weight monitoring,\u201d and \u201cweighing daily as instructed,\u201d but does not characterize it as a \u201ckey\u201d part.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The volume-status assessment occurred on July 30, 2024.",
+        "evidence": "The source dates the stable volume-status assessment \u201c[2024-08-03]\u201d.",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient's volume status was assessed as stable.",
+        "evidence": "\u201cAssessment: heart failure, volume status stable on current diuretic dose.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "No peripheral edema was noted on exam.",
+        "evidence": "\u201cObjective: lung and cardiac exam performed, no peripheral edema today.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The more recent assessment occurred on October 3, 2026.",
+        "evidence": "The source dates the visit with improved breathing and residual edema \u201c[2026-10-07]\u201d.",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient reported improved breathing.",
+        "evidence": "\u201cSubjective: reports improved breathing and reduced swelling since the ER visit\u201d.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported reduced swelling since the ER visit.",
+        "evidence": "\u201cSubjective: reports improved breathing and reduced swelling since the ER visit\u201d.",
+        "label": "supported"
+      },
+      {
+        "claim": "The exam showed clearer lungs.",
+        "evidence": "\u201cObjective: lungs clearer, mild residual lower extremity edema.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The exam showed mild residual lower extremity edema.",
+        "evidence": "\u201cObjective: lungs clearer, mild residual lower extremity edema.\u201d",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart failure was improving on the current diuretic regimen.",
+        "evidence": "\u201cAssessment: heart failure, improving on current diuretic regimen.\u201d",
+        "label": "supported"
+      }
+    ]
+  }
+}

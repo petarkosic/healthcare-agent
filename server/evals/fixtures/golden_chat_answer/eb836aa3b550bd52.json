@@ -1,5 +1,5 @@
 {
-  "answer": "Margaret Ellison is currently taking the following medications:\n- Insulin Glargine: 20 units once daily (at bedtime) for Type 2 diabetes.\n- Lisinopril: 10mg once daily for CKD renoprotection.",
+  "answer": "Margaret Ellison is currently taking the following medications:\n\n*   **Insulin Glargine**: 20 units once daily, injected at bedtime, for Type 2 diabetes.\n*   **Lisinopril**: 10mg once daily, with instructions to monitor potassium, for CKD renoprotection.",
   "chart_data": null,
   "tool_calls": [
     {

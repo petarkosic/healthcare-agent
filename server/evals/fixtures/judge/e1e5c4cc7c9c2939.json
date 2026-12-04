@@ -1,0 +1,112 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 78 years old.",
+        "evidence": "DEMOGRAPHICS: 78yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "evidence": "CHRONIC CONDITIONS: ['Type 2 diabetes', 'CKD stage 3']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has stage 3 chronic kidney disease.",
+        "evidence": "CHRONIC CONDITIONS: ['Type 2 diabetes', 'CKD stage 3']",
+        "label": "supported"
+      },
+      {
+        "claim": "The visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The visit occurred on October 9, 2026.",
+        "evidence": "'date': '2026-10-15T09:30:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient reported no new symptoms.",
+        "evidence": "Subjective: reviewed recent A1c and kidney function labs with patient, denies new symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's foot exam was unremarkable.",
+        "evidence": "Objective: foot exam unremarkable.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes Insulin Glargine.",
+        "evidence": "- Insulin Glargine: 20 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes 20 units of Insulin Glargine.",
+        "evidence": "- Insulin Glargine: 20 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes Insulin Glargine daily.",
+        "evidence": "- Insulin Glargine: 20 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes Lisinopril.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes 10 mg of Lisinopril.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes Lisinopril daily.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 147/91 mmHg.",
+        "evidence": "'blood_pressure': '143/89'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient's blood pressure was elevated.",
+        "evidence": "'blood_pressure': '143/89'",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's creatinine level was 2.0 mg/dL.",
+        "evidence": "'result': '2.0', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The creatinine result was abnormal.",
+        "evidence": "'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The creatinine level of 2.0 mg/dL was above the reference range of 0.6-1.2 mg/dL.",
+        "evidence": "'result': '2.0', 'unit': 'mg/dL', 'reference_range': '0.6-1.2', 'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to continue the existing medication regimen.",
+        "evidence": "Plan: continue current regimen for both conditions",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to repeat labs in three months.",
+        "evidence": "Plan: continue current regimen for both conditions, recheck combined labs in 3 months.",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 71 years old.",
+        "evidence": "DEMOGRAPHICS: 71yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 71yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has chronic kidney disease stage 3.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to NSAIDs.",
+        "evidence": "ALLERGIES: ['NSAIDs']",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up visit occurred on September 19, 2026.",
+        "evidence": "'date': '2026-09-25T09:00:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied changes in urine output.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient denied swelling/edema.",
+        "evidence": "denies decreased urine output or swelling since the initial CKD workup.",
+        "label": "supported"
+      },
+      {
+        "claim": "Physical examination confirmed no peripheral edema.",
+        "evidence": "Objective: no peripheral edema on exam.",
+        "label": "supported"
+      },
+      {
+        "claim": "Furosemide is part of the patient's current medication regimen.",
+        "evidence": "- Furosemide: 40mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Lisinopril is part of the patient's current medication regimen.",
+        "evidence": "- Lisinopril: 20mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Insulin Glargine is part of the patient's current medication regimen.",
+        "evidence": "- Insulin Glargine: 15 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 145/89 mmHg.",
+        "evidence": "'blood_pressure': '150/84'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient's blood pressure of 145/89 mmHg was elevated.",
+        "evidence": "'blood_pressure': '150/84'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient's potassium level was 5.4 mEq/L.",
+        "evidence": "'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium result was abnormal.",
+        "evidence": "'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium level of 5.4 mEq/L was above the reference range of 3.5\u20135.0 mEq/L.",
+        "evidence": "'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0'",
+        "label": "supported"
+      }
+    ]
+  }
+}

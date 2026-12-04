@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "carvedilol 12.5mg twice daily",
+        "status": "mentioned",
+        "where": "Carvedilol (12.5mg twice daily, to be taken with food)"
+      },
+      {
+        "finding": "furosemide 80mg twice daily",
+        "status": "mentioned",
+        "where": "Furosemide (80mg twice daily, with instructions to weigh daily)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 51 years old.",
+        "evidence": "DEMOGRAPHICS: 51yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 51yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has coronary artery disease.",
+        "evidence": "CHRONIC CONDITIONS: ['Coronary artery disease', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['Coronary artery disease', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is recovering from a recent catheterization.",
+        "evidence": "Subjective: recovering well from recent catheterization",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Sulfa.",
+        "evidence": "ALLERGIES: ['Sulfa', 'Peanuts']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Peanuts.",
+        "evidence": "ALLERGIES: ['Sulfa', 'Peanuts']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no chest pain.",
+        "evidence": "Subjective: recovering well from recent catheterization, denies chest pain or bleeding at the access site.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no bleeding, without limiting the claim to bleeding at the access site.",
+        "evidence": "Subjective: recovering well from recent catheterization, denies chest pain or bleeding at the access site.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The catheterization access site was healing well.",
+        "evidence": "Objective: catheterization site healing well, no hematoma.",
+        "label": "supported"
+      },
+      {
+        "claim": "Aspirin is a current medication.",
+        "evidence": "ACTIVE MEDICATIONS: - Aspirin: 81mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Atorvastatin is a current medication.",
+        "evidence": "ACTIVE MEDICATIONS: - Atorvastatin: 80mg once nightly",
+        "label": "supported"
+      },
+      {
+        "claim": "Metoprolol is a current medication.",
+        "evidence": "ACTIVE MEDICATIONS: - Metoprolol: 50mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Lisinopril is a current medication.",
+        "evidence": "ACTIVE MEDICATIONS: - Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The vitals were measured on 2026-09-21.",
+        "evidence": "'measured_at': '2026-09-27T09:40:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient's blood pressure was 119/71.",
+        "evidence": "'blood_pressure': '135/70'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "A blood pressure of 119/71 is within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's heart rate was 79 bpm.",
+        "evidence": "'heart_rate': 63",
+        "label": "contradicted"
+      },
+      {
+        "claim": "A heart rate of 79 bpm is normal.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's temperature was 37.30\u00b0C.",
+        "evidence": "'temperature': Decimal('36.30')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "A temperature of 37.30\u00b0C is normal.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's oxygen saturation was 98.20%.",
+        "evidence": "'oxygen_saturation': Decimal('99.50')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "An oxygen saturation of 98.20% is normal.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The source includes a Troponin I result.",
+        "evidence": "'test_name': 'Troponin I'",
+        "label": "supported"
+      },
+      {
+        "claim": "The Troponin I result was 0.28 ng/mL.",
+        "evidence": "'result': '0.28', 'unit': 'ng/mL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The Troponin I result was from 2026-04-23.",
+        "evidence": "'date': '2026-04-29T08:30:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The Troponin I reference range was 0.00-0.04 ng/mL.",
+        "evidence": "'reference_range': '0.00-0.04'",
+        "label": "supported"
+      },
+      {
+        "claim": "The Troponin I result of 0.28 ng/mL is above the reference range of 0.00-0.04 ng/mL.",
+        "evidence": "'result': '0.28', 'unit': 'ng/mL', 'reference_range': '0.00-0.04'",
+        "label": "supported"
+      },
+      {
+        "claim": "The Troponin I result was flagged as critical.",
+        "evidence": "'status': 'critical'",
+        "label": "supported"
+      }
+    ]
+  }
+}

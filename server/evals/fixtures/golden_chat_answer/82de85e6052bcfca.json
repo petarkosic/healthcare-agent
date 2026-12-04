@@ -1,5 +1,5 @@
 {
-  "answer": "The patient's blood pressure readings have remained consistently elevated, with systolic values ranging between 142 and 146 mmHg and diastolic values between 86 and 95 mmHg over the recorded period from April 2024 to September 2026.",
+  "answer": "The patient's blood pressure readings over time are as follows: 141/88 mmHg (2024-04-27), 138/84 mmHg (2024-08-05), 138/92 mmHg (2024-11-13), 143/88 mmHg (2025-02-21), 146/94 mmHg (2025-06-01), 144/91 mmHg (2026-04-26), and 150/84 mmHg (2026-09-25).",
   "chart_data": {
     "label": "Blood Pressure Trend",
     "lines": [
@@ -7,32 +7,32 @@
         "name": "Systolic",
         "points": [
           {
-            "date": "2024-04-21",
-            "value": 146.0
+            "date": "2024-04-27",
+            "value": 141.0
           },
           {
-            "date": "2024-07-30",
-            "value": 146.0
+            "date": "2024-08-05",
+            "value": 138.0
           },
           {
-            "date": "2024-11-07",
-            "value": 142.0
+            "date": "2024-11-13",
+            "value": 138.0
           },
           {
-            "date": "2025-02-15",
-            "value": 146.0
-          },
-          {
-            "date": "2025-05-26",
-            "value": 146.0
-          },
-          {
-            "date": "2026-04-20",
+            "date": "2025-02-21",
             "value": 143.0
           },
           {
-            "date": "2026-09-19",
-            "value": 145.0
+            "date": "2025-06-01",
+            "value": 146.0
+          },
+          {
+            "date": "2026-04-26",
+            "value": 144.0
+          },
+          {
+            "date": "2026-09-25",
+            "value": 150.0
           }
         ]
       },
@@ -40,32 +40,32 @@
         "name": "Diastolic",
         "points": [
           {
-            "date": "2024-04-21",
-            "value": 86.0
+            "date": "2024-04-27",
+            "value": 88.0
           },
           {
-            "date": "2024-07-30",
-            "value": 95.0
+            "date": "2024-08-05",
+            "value": 84.0
           },
           {
-            "date": "2024-11-07",
+            "date": "2024-11-13",
+            "value": 92.0
+          },
+          {
+            "date": "2025-02-21",
+            "value": 88.0
+          },
+          {
+            "date": "2025-06-01",
             "value": 94.0
           },
           {
-            "date": "2025-02-15",
-            "value": 87.0
+            "date": "2026-04-26",
+            "value": 91.0
           },
           {
-            "date": "2025-05-26",
-            "value": 90.0
-          },
-          {
-            "date": "2026-04-20",
-            "value": 89.0
-          },
-          {
-            "date": "2026-09-19",
-            "value": 89.0
+            "date": "2026-09-25",
+            "value": 84.0
           }
         ]
       }

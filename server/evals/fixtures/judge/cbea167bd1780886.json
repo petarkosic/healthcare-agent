@@ -1,0 +1,137 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 48 years old.",
+        "evidence": "DEMOGRAPHICS: 48yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 48yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of lupus.",
+        "evidence": "CHRONIC CONDITIONS: ['Lupus']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Penicillin.",
+        "evidence": "ALLERGIES: ['Penicillin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent follow-up was on 2026-09-23.",
+        "evidence": "'date': '2026-09-29T10:30:00+00:00', 'type': 'followup'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient's systemic lupus erythematosus was assessed as improving.",
+        "evidence": "Assessment:systemic lupus erythematosus, disease activity improving on current regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was taking Prednisone 10 mg once daily.",
+        "evidence": "- Prednisone: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was taking Hydroxychloroquine 200 mg twice daily.",
+        "evidence": "- Hydroxychloroquine: 200mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's lupus was improving on the current medication regimen.",
+        "evidence": "Assessment:systemic lupus erythematosus, disease activity improving on current regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to continue Hydroxychloroquine.",
+        "evidence": "Plan:continue hydroxychloroquine, taper steroid as tolerated, monitor renal and hematologic labs.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to taper the steroid as tolerated.",
+        "evidence": "Plan:continue hydroxychloroquine, taper steroid as tolerated, monitor renal and hematologic labs.",
+        "label": "supported"
+      },
+      {
+        "claim": "Recent vitals were within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The blood pressure was 126/78.",
+        "evidence": "'blood_pressure': '122/83'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The blood pressure of 126/78 was within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The heart rate was 80 bpm.",
+        "evidence": "'heart_rate': 66",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The heart rate of 80 bpm was within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The temperature was 36.20\u00b0C.",
+        "evidence": "'temperature': Decimal('36.80')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The temperature of 36.20\u00b0C was within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The oxygen saturation was 99.70%.",
+        "evidence": "'oxygen_saturation': Decimal('98.00')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The oxygen saturation of 99.70% was within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The BMI was 24.01.",
+        "evidence": "'bmi': Decimal('28.60')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The BMI of 24.01 was within normal limits.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The ANA titer was 1:320.",
+        "evidence": "'test_name': 'ANA Titer', 'result': '1:320'",
+        "label": "supported"
+      },
+      {
+        "claim": "The ANA titer result was abnormal.",
+        "evidence": "'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The ANA titer was compared with a reference range of <1:40.",
+        "evidence": "'reference_range': '<1:40'",
+        "label": "supported"
+      }
+    ]
+  }
+}

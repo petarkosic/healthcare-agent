@@ -1,0 +1,47 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The most recent note was dated March 16, 2026.",
+        "evidence": "[2026-09-25] Subjective: recovering well from recent catheterization, denies chest pain or bleeding at the access site.",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient was cleared for light recreational activity.",
+        "evidence": "[2026-03-16] Assessment: cleared for light recreational activity.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was a gradual return to tennis.",
+        "evidence": "[2026-03-16] Plan: gradual return to tennis, doubles only for the first month, stop and call if any chest discomfort.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was to play doubles only for the first month.",
+        "evidence": "[2026-03-16] Plan: gradual return to tennis, doubles only for the first month, stop and call if any chest discomfort.",
+        "label": "supported"
+      },
+      {
+        "claim": "The return to tennis was conditional on the patient remaining asymptomatic.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient had a catheterization more recently than the March 16, 2026 note.",
+        "evidence": "[2026-09-25] Subjective: recovering well from recent catheterization, denies chest pain or bleeding at the access site.",
+        "label": "supported"
+      },
+      {
+        "claim": "The catheterization occurred on September 21, 2026.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The chart contains no explicit documentation confirming clearance for competitive sports following the catheterization.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

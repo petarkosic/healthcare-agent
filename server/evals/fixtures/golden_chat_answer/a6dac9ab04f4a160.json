@@ -1,7 +1,16 @@
 {
-  "answer": "The patient is taking Warfarin (5mg once daily) for atrial fibrillation and Metoprolol (25mg twice daily) for rate control to manage their heart rhythm condition.",
+  "answer": "The patient has a diagnosis of atrial fibrillation and is currently taking the following medications for it: \n- Warfarin (5mg once daily) for anticoagulation, with an INR target of 2-3.\n- Metoprolol (25mg twice daily) for rate control.",
   "chart_data": null,
   "tool_calls": [
+    {
+      "args": {
+        "statuses": [
+          "active",
+          "chronic"
+        ]
+      },
+      "tool": "get_diagnoses"
+    },
     {
       "args": {
         "status": "active"

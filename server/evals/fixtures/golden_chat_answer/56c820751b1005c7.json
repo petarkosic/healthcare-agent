@@ -1,5 +1,5 @@
 {
-  "answer": "The patient was started on Metformin on 2026-04-14 and Sitagliptin was added as a second medication on 2026-11-27. There are no documented side effects in the chart following the addition of Sitagliptin.",
+  "answer": "The patient was started on sitagliptin as an add-on to metformin on December 3, 2026. According to a clinical note from June 1, 2025 (which appears to be a documentation error in the chart regarding the timeline of the sitagliptin initiation), the patient reported no GI upset or hypoglycemic episodes after starting the sitagliptin add-on and noted that it was well tolerated.",
   "chart_data": null,
   "tool_calls": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "args": {
-        "query": "diabetes medication side effects"
+        "query": "diabetes medication side effects added second medication"
       },
       "tool": "search_notes"
     }

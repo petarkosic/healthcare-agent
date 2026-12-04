@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "In February 2025, the patient was attending cardiac rehabilitation sessions regularly.",
+        "evidence": "[2025-02-21] Subjective: reports attending cardiac rehab sessions regularly",
+        "label": "supported"
+      },
+      {
+        "claim": "In February 2025, the patient denied chest pain.",
+        "evidence": "[2025-02-21] Subjective: ... denies chest pain or dyspnea with exertion.",
+        "label": "supported"
+      },
+      {
+        "claim": "In February 2025, the patient denied dyspnea with exertion.",
+        "evidence": "[2025-02-21] Subjective: ... denies chest pain or dyspnea with exertion.",
+        "label": "supported"
+      },
+      {
+        "claim": "A cardiac event occurred in 2026.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient was referred to cardiac rehabilitation in 2026.",
+        "evidence": "[2026-09-27] Plan: continue antiplatelet and statin therapy, cardiac rehab referral given.",
+        "label": "supported"
+      },
+      {
+        "claim": "The 2026 cardiac rehabilitation referral was a repeat referral.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A cardiac rehabilitation progress check was documented on December 20, 2026.",
+        "evidence": "[2026-12-20] Cardiac rehab progress check",
+        "label": "supported"
+      }
+    ]
+  }
+}

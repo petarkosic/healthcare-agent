@@ -1,10 +1,16 @@
 {
-  "answer": "The patient's last completed visit was on October 17, 2026, for a hyperthyroidism panel review after starting methimazole.",
+  "answer": "The patient's last visit was on October 23, 2026, for a follow-up to review their hyperthyroidism panel after starting methimazole. During the visit, the patient reported improved heat tolerance and fewer palpitations. The assessment was that the hyperthyroidism was responding to the medication, and the plan was to continue methimazole and recheck TSH/FT4 levels in 6 weeks.",
   "chart_data": null,
   "tool_calls": [
     {
       "args": {},
       "tool": "get_visits"
+    },
+    {
+      "args": {
+        "query": "visit 2026-10-23 Hyperthyroidism panel review methimazole"
+      },
+      "tool": "search_notes"
     }
   ]
 }

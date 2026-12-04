@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck combined labs in 3 months",
+        "status": "mentioned",
+        "where": "\u201cplanning to recheck combined labs in 3 months\u201d"
+      }
+    ]
+  }
+}

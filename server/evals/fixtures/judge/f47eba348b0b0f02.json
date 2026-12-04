@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Sitagliptin was the patient's second diabetes medication.",
+        "evidence": "[2026-12-03] Subjective: A1c still above goal on metformin alone, denies hypoglycemic episodes. ... Plan: add sitagliptin to current regimen, recheck A1c in 3 months.",
+        "label": "supported"
+      },
+      {
+        "claim": "Sitagliptin was added on September 21, 2026.",
+        "evidence": "[2026-09-21] ... Assessment: type 2 diabetes, responding to metformin titration. Plan: continue titrated dose, recheck A1c in 3 months. / [2026-12-03] ... Plan: add sitagliptin to current regimen, recheck A1c in 3 months.",
+        "label": "contradicted"
+      },
+      {
+        "claim": "A note dated June 1, 2025, is a clinical record entry regarding the medication.",
+        "evidence": "[2025-06-01] No GI upset or hypoglycemic episodes since starting the sitagliptin add-on, exam unremarkable. Well tolerated so far.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no gastrointestinal upset after starting the add-on.",
+        "evidence": "[2025-06-01] No GI upset or hypoglycemic episodes since starting the sitagliptin add-on",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no hypoglycemic episodes after starting the add-on.",
+        "evidence": "[2025-06-01] No GI upset or hypoglycemic episodes since starting the sitagliptin add-on",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient noted that the add-on was well tolerated.",
+        "evidence": "[2025-06-01] Well tolerated so far.",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "There is no consistent pattern of rechecking kidney and diabetes labs together.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Creatinine levels were recorded on 2024-04-27.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Creatinine levels were recorded on 2026-04-26.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "There are no corresponding HbA1c results in the system.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "There are no corresponding glucose results in the system.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A concurrent monitoring frequency cannot be established from the chart data.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

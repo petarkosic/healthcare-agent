@@ -5,17 +5,17 @@
       {
         "finding": "chronic kidney disease stage 3",
         "status": "mentioned",
-        "where": "\"Chronic kidney disease, stage 3\""
+        "where": "Chronic kidney disease, stage 3"
       },
       {
         "finding": "essential hypertension",
         "status": "mentioned",
-        "where": "\"Essential (primary) hypertension\""
+        "where": "Essential (primary) hypertension"
       },
       {
         "finding": "type 2 diabetes mellitus",
         "status": "mentioned",
-        "where": "\"Type 2 diabetes mellitus\""
+        "where": "Type 2 diabetes mellitus"
       }
     ]
   }

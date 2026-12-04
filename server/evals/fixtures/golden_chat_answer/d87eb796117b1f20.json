@@ -1,10 +1,16 @@
 {
-  "answer": "The patient's most recent completed visit was on October 9, 2026, for a diabetes A1c and creatinine recheck.",
+  "answer": "The patient's most recent completed visit was on October 15, 2026. The reason for the visit was a follow-up for a diabetes A1c and creatinine recheck. During the visit, the patient's recent A1c and kidney function labs were reviewed, and the patient denied any new symptoms. The assessment was type 2 diabetes with chronic kidney disease, and the plan was to continue the current regimen for both conditions and recheck combined labs in 3 months.",
   "chart_data": null,
   "tool_calls": [
     {
       "args": {},
       "tool": "get_visits"
+    },
+    {
+      "args": {
+        "query": "2026-10-15 visit reason creatinine A1c"
+      },
+      "tool": "search_notes"
     }
   ]
 }

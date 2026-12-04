@@ -1,5 +1,5 @@
 {
-  "answer": "The patient is currently taking the following medications for Type 2 diabetes:\n\n*   **Metformin:** 1000mg, twice daily.\n*   **Sitagliptin:** 100mg, once daily.",
+  "answer": "The patient is currently taking the following medications for Type 2 diabetes:\n\n*   **Metformin**: 1000mg, taken twice daily.\n*   **Sitagliptin**: 100mg, taken once daily.",
   "chart_data": null,
   "tool_calls": [
     {

@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "denies lightheadedness or cough",
+        "status": "mentioned",
+        "where": "\u201cthe patient specifically denied experiencing lightheadedness or cough\u201d"
+      },
+      {
+        "finding": "no orthostatic drop",
+        "status": "mentioned",
+        "where": "\u201cthere were no signs of orthostatic hypotension\u201d"
+      }
+    ]
+  }
+}

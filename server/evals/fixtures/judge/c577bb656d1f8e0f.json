@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "feeling warm at night and sweating",
+        "status": "mentioned",
+        "where": "\u201cthe patient reported feeling warm at night and sweating\u201d"
+      }
+    ]
+  }
+}

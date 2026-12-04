@@ -5,12 +5,12 @@
       {
         "finding": "warfarin 5mg once daily",
         "status": "mentioned",
-        "where": "Warfarin (5mg once daily)"
+        "where": "\u201cWarfarin (5mg once daily)\u201d"
       },
       {
         "finding": "metoprolol 25mg twice daily",
         "status": "mentioned",
-        "where": "Metoprolol (25mg twice daily)"
+        "where": "\u201cMetoprolol (25mg twice daily)\u201d"
       }
     ]
   }

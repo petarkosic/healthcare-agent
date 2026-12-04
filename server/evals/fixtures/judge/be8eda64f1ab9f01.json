@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient denied bleeding symptoms at each follow-up visit while on warfarin.",
+        "evidence": "[2024-11-11] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change. [2026-09-21] Subjective: denies palpitations, dizziness, or bleeding symptoms. [2026-12-01] Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied bruising symptoms at each follow-up visit while on warfarin.",
+        "evidence": "[2024-11-11] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A report of denying bleeding or bruising symptoms occurred on 2024-11-07.",
+        "evidence": "[2024-11-11] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "contradicted"
+      },
+      {
+        "claim": "A report of denying bleeding or bruising symptoms occurred on 2026-09-17.",
+        "evidence": "[2026-09-21] Subjective: denies palpitations, dizziness, or bleeding symptoms.",
+        "label": "contradicted"
+      },
+      {
+        "claim": "A report of denying bleeding or bruising symptoms occurred on 2026-11-27.",
+        "evidence": "[2026-12-01] Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "contradicted"
+      }
+    ]
+  }
+}

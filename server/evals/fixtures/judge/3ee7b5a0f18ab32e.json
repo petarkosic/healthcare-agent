@@ -1,0 +1,92 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 34 years old.",
+        "evidence": "DEMOGRAPHICS: 34yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 34yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of asthma.",
+        "evidence": "CHRONIC CONDITIONS: ['Asthma']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to peanuts.",
+        "evidence": "ALLERGIES: ['Peanuts']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit occurred on 2026-11-27.",
+        "evidence": "'date': '2026-12-03T18:58:42+00:00' (LAST VISIT)",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient reported fewer rescue inhaler uses.",
+        "evidence": "reports fewer rescue inhaler uses since the recent exacerbation",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no nocturnal symptoms.",
+        "evidence": "denies nocturnal symptoms",
+        "label": "supported"
+      },
+      {
+        "claim": "Those reports occurred during the most recent visit.",
+        "evidence": "PREVIOUS VISIT NOTES; LAST VISIT: {'date': '2026-12-03T18:58:42+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient's lungs were clear to auscultation.",
+        "evidence": "lungs clear to auscultation today",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Fluticasone 110mcg daily.",
+        "evidence": "- Fluticasone Inhaler: 110mcg 2 puffs daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Albuterol as needed.",
+        "evidence": "- Albuterol Inhaler: 100mcg/act 2 puffs PRN",
+        "label": "supported"
+      },
+      {
+        "claim": "The spirometry test occurred on 2026-03-15.",
+        "evidence": "'date': '2026-03-21T12:00:00+00:00' (RECENT LAB)",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The spirometry test indicated mild obstruction.",
+        "evidence": "'test_name': 'Spirometry', 'result': 'Mild obstruction'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure is 179/100.",
+        "evidence": "'blood_pressure': '179/100'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure of 179/100 is significantly elevated.",
+        "evidence": "'blood_pressure': '179/100'",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The current pain level is 7.",
+        "evidence": "'pain_level': 7",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain level of 7 is elevated.",
+        "evidence": "'pain_level': 7",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "answer": "The patient has consistently denied any bleeding or bruising symptoms during their follow-up visits while on warfarin, including reports on 2024-11-07, 2026-09-17, and 2026-11-27.",
+  "answer": "Yes, the patient reported a bleeding concern on March 9, 2026, when they called to report two days of black tarry stools while on warfarin. The patient was advised to come in for a same-day evaluation and an INR check, and was instructed to hold that night's warfarin dose pending the results. They were also advised to go to the emergency department if they experienced lightheadedness or shortness of breath. On other occasions (November 13, 2024, and September 23, 2026), the patient specifically denied bleeding or bruising symptoms.",
   "chart_data": null,
   "tool_calls": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "args": {
-        "query": "bleeding"
+        "query": "Warfarin bleeding bruise hematuria epistaxis melena hematochezia"
       },
       "tool": "search_notes"
     }

@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was started on sitagliptin on December 3, 2026.",
+        "evidence": "[2026-12-03] Plan: add sitagliptin to current regimen",
+        "label": "supported"
+      },
+      {
+        "claim": "Sitagliptin was added to metformin.",
+        "evidence": "[2026-12-03] Subjective: A1c still above goal on metformin alone; ... Plan: add sitagliptin to current regimen",
+        "label": "supported"
+      },
+      {
+        "claim": "The June 1, 2025 note appears to be a documentation error regarding the timeline of sitagliptin initiation.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A clinical note is dated June 1, 2025.",
+        "evidence": "[2025-06-01] No GI upset or hypoglycemic episodes since starting the sitagliptin add-on, exam unremarkable.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no GI upset after starting the sitagliptin add-on.",
+        "evidence": "[2025-06-01] No GI upset or hypoglycemic episodes since starting the sitagliptin add-on",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no hypoglycemic episodes after starting the sitagliptin add-on.",
+        "evidence": "[2025-06-01] No GI upset or hypoglycemic episodes since starting the sitagliptin add-on",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient noted that sitagliptin was well tolerated.",
+        "evidence": "[2025-06-01] Well tolerated so far.",
+        "label": "supported"
+      }
+    ]
+  }
+}

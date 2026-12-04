@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "creatinine 1.9 mg/dL",
+        "status": "mentioned",
+        "where": "\u201cvalues of 1.9 mg/dL on 2024-04-27\u201d"
+      },
+      {
+        "finding": "creatinine 2.3 mg/dL",
+        "status": "mentioned",
+        "where": "\u201c2.3 mg/dL on 2026-04-26\u201d"
+      }
+    ]
+  }
+}

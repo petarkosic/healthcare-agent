@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "states that the information is not available in the chart",
+        "status": "mentioned",
+        "where": "\u201cThe provided medical records do not contain information regarding the patient's smoking status.\u201d"
+      }
+    ]
+  }
+}

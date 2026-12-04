@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no GI upset or hypoglycemic episodes",
+        "status": "mentioned",
+        "where": "\u201cthe patient reported no gastrointestinal upset or hypoglycemic episodes\u201d"
+      }
+    ]
+  }
+}

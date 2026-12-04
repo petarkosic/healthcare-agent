@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "troponin I 0.28 ng/mL",
+        "status": "mentioned",
+        "where": "\u201cThe patient's Troponin I result from April 29, 2026, was 0.28 ng/mL.\u201d"
+      },
+      {
+        "finding": "flagged critical",
+        "status": "mentioned",
+        "where": "\u201cThis result was flagged as critical\u201d"
+      }
+    ]
+  }
+}

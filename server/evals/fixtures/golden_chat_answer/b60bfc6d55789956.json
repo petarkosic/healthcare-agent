@@ -1,5 +1,5 @@
 {
-  "answer": "Yes, fall risk assessments have been documented in the patient's notes. For example, the note from April 6, 2026, specifically assessed the patient as being at low fall risk, and other notes from February 2025, May 2025, and May 2026 also document the review of fall-risk factors and precautions.",
+  "answer": "Yes, fall risk assessments have been documented in the patient's chart. Most recently, on April 6, 2026, the patient's gait was noted as steady, the timed up-and-go test was within normal limits, and the patient was assessed as low fall risk. Fall risk precautions and home safety have been reviewed at multiple visits, including on June 1, 2026, and June 1, 2025.",
   "chart_data": null,
   "tool_calls": [
     {

@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "toe pain from the flare fully resolved",
+        "status": "mentioned",
+        "where": "\u201cthe toe pain from the flare had fully resolved\u201d"
+      }
+    ]
+  }
+}

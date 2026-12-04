@@ -1,30 +1,30 @@
 {
-  "answer": "The patient's weight has fluctuated over time, ranging from 76.9 kg to 92.8 kg across the recorded visits between February 2025 and November 2026.",
+  "answer": "The patient's weight has fluctuated across visits, recorded as 80.30 kg on 2025-02-21, 76.70 kg on 2025-06-01, 83.40 kg on 2026-04-20, 78.40 kg on 2026-09-21, and 83.50 kg on 2026-12-03.",
   "chart_data": {
-    "label": "Weight (kg)",
+    "label": "Weight (kg) over time",
     "lines": [
       {
         "name": "Weight (kg)",
         "points": [
           {
-            "date": "2025-02-15",
-            "value": 92.6
+            "date": "2025-02-21",
+            "value": 80.3
           },
           {
-            "date": "2025-05-26",
-            "value": 91.4
+            "date": "2025-06-01",
+            "value": 76.7
           },
           {
-            "date": "2026-04-14",
-            "value": 76.9
+            "date": "2026-04-20",
+            "value": 83.4
           },
           {
-            "date": "2026-09-15",
-            "value": 92.8
+            "date": "2026-09-21",
+            "value": 78.4
           },
           {
-            "date": "2026-11-27",
-            "value": 78.6
+            "date": "2026-12-03",
+            "value": 83.5
           }
         ]
       }

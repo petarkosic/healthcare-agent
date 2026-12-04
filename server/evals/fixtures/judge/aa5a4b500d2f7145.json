@@ -1,0 +1,127 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 32 years old.",
+        "evidence": "DEMOGRAPHICS: 33yo Male",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 33yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Aspirin.",
+        "evidence": "ALLERGIES: ['Aspirin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of seasonal allergies.",
+        "evidence": "CHRONIC CONDITIONS: ['Seasonal allergies']",
+        "label": "supported"
+      },
+      {
+        "claim": "The visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up visit occurred on 2026-09-25.",
+        "evidence": "'date': '2026-10-01T10:00:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient reported significant improvement in nasal symptoms.",
+        "evidence": "Subjective: reports significant improvement in nasal symptoms since starting antihistamine.",
+        "label": "supported"
+      },
+      {
+        "claim": "The improvement occurred while the patient was taking Cetirizine 10 mg daily.",
+        "evidence": "ACTIVE MEDICATIONS: - Cetirizine: 10mg once daily; Subjective: reports significant improvement in nasal symptoms since starting antihistamine.",
+        "label": "supported"
+      },
+      {
+        "claim": "Clinical examination showed less boggy nasal mucosa than at the initial visit.",
+        "evidence": "Objective: nasal mucosa less boggy than initial visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has allergic rhinitis.",
+        "evidence": "Assessment: allergic rhinitis, responding well to therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had a positive response to treatment.",
+        "evidence": "Assessment: allergic rhinitis, responding well to therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 139/87 mmHg.",
+        "evidence": "'blood_pressure': '124/70'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "Blood pressure 139/87 mmHg is elevated.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's heart rate was 68 bpm.",
+        "evidence": "'heart_rate': 78",
+        "label": "contradicted"
+      },
+      {
+        "claim": "Heart rate 68 bpm is within normal ranges.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's temperature was 37.10\u00b0C.",
+        "evidence": "'temperature': Decimal('37.40')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "Temperature 37.10\u00b0C is within normal ranges.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's oxygen saturation was 96.50%.",
+        "evidence": "'oxygen_saturation': Decimal('97.80')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "Oxygen saturation 96.50% is within normal ranges.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's BMI was 25.60.",
+        "evidence": "'bmi': Decimal('24.55')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "BMI 25.60 is within normal ranges.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "An allergy panel was performed.",
+        "evidence": "RECENT LAB: {'test_name': 'Allergy Panel'",
+        "label": "supported"
+      },
+      {
+        "claim": "The allergy panel was performed on 2026-04-29.",
+        "evidence": "'date': '2026-05-05T09:00:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The allergy panel showed sensitivities to pollen and dust mites.",
+        "evidence": "'result': 'Positive - pollen, dust mite'",
+        "label": "supported"
+      }
+    ]
+  }
+}

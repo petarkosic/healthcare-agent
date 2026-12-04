@@ -1,5 +1,5 @@
 {
-  "answer": "The patient does not have any active medications listed in their chart.",
+  "answer": "There are no active medications listed in the patient's chart, and clinical notes from recent visits do not indicate any current medication use.",
   "chart_data": null,
   "tool_calls": [
     {
@@ -7,6 +7,16 @@
         "status": "active"
       },
       "tool": "get_medications"
+    },
+    {
+      "args": {},
+      "tool": "get_medications"
+    },
+    {
+      "args": {
+        "query": "medications current list"
+      },
+      "tool": "search_notes"
     }
   ]
 }

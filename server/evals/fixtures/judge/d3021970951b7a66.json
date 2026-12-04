@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "A cardiac rehabilitation progress check was noted on February 21, 2025.",
+        "evidence": "[2025-02-21] Cardiac rehab progress check",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported attending cardiac rehabilitation sessions regularly.",
+        "evidence": "Subjective: reports attending cardiac rehab sessions regularly",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied chest pain with exertion.",
+        "evidence": "denies chest pain or dyspnea with exertion",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied dyspnea with exertion.",
+        "evidence": "denies chest pain or dyspnea with exertion",
+        "label": "supported"
+      },
+      {
+        "claim": "The assessment noted good progress with the rehabilitation program.",
+        "evidence": "Assessment: cardiac condition, good progress with rehab program.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to continue cardiac rehabilitation.",
+        "evidence": "Plan: continue cardiac rehab",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to encourage a gradual increase in activity.",
+        "evidence": "encourage gradual activity increase",
+        "label": "supported"
+      },
+      {
+        "claim": "A cardiac rehabilitation progress check was noted on December 20, 2026.",
+        "evidence": "[2026-12-20] Cardiac rehab progress check",
+        "label": "supported"
+      },
+      {
+        "claim": "The specific details of the December 20, 2026 encounter were not retrieved.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

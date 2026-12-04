@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The most recent warfarin dose adjustment was noted in the chart on December 18, 2026.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The follow-up was an INR recheck after a warfarin dose adjustment.",
+        "evidence": "[2026-12-18] INR recheck after warfarin dose adjustment",
+        "label": "supported"
+      }
+    ]
+  }
+}

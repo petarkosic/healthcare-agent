@@ -1,0 +1,87 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's fluid status fluctuated over time.",
+        "evidence": "[2024-08-05] Assessment: heart failure, volume status stable on current diuretic dose. [2025-06-01] Assessment: heart failure, mild decompensation likely related to medication non-adherence. [2026-05-17] Assessment: acute heart failure exacerbation. [2026-10-09] Assessment: heart failure, improving on current diuretic regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 08/05/2024, the patient's heart failure volume status was stable.",
+        "evidence": "[2024-08-05] Assessment: heart failure, volume status stable on current diuretic dose.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 08/05/2024, the patient had no peripheral edema.",
+        "evidence": "[2024-08-05] Objective: lung and cardiac exam performed, no peripheral edema today.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 06/01/2025, the patient had mild lower extremity edema.",
+        "evidence": "[2025-06-01] Objective: mild lower extremity edema noted today.",
+        "label": "supported"
+      },
+      {
+        "claim": "The mild lower extremity edema on 06/01/2025 was attributed to medication non-adherence.",
+        "evidence": "[2025-06-01] Assessment: heart failure, mild decompensation likely related to medication non-adherence.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "On 05/17/2026, the patient had an acute heart failure exacerbation.",
+        "evidence": "[2026-05-17] Assessment: acute heart failure exacerbation.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 05/17/2026, the patient had bilateral lower extremity edema.",
+        "evidence": "[2026-05-17] Objective: bilateral lower extremity edema, crackles at lung bases.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 05/17/2026, the patient had lung crackles.",
+        "evidence": "[2026-05-17] Objective: bilateral lower extremity edema, crackles at lung bases.",
+        "label": "supported"
+      },
+      {
+        "claim": "The acute heart failure exacerbation required IV diuretics.",
+        "evidence": "[2026-05-17] Plan: IV diuretic given, started on oral diuretic regimen, close outpatient follow-up arranged.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "On 05/17/2026, the patient was given IV diuretics.",
+        "evidence": "[2026-05-17] Plan: IV diuretic given, started on oral diuretic regimen, close outpatient follow-up arranged.",
+        "label": "supported"
+      },
+      {
+        "claim": "The 10/09/2026 visit was the most recent visit in the source data.",
+        "evidence": "The latest dated entry is [2026-10-09].",
+        "label": "supported"
+      },
+      {
+        "claim": "On 10/09/2026, the patient reported improved breathing.",
+        "evidence": "[2026-10-09] Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 10/09/2026, the patient reported reduced swelling.",
+        "evidence": "[2026-10-09] Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 10/09/2026, the patient's lungs were clearer.",
+        "evidence": "[2026-10-09] Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 10/09/2026, the patient had mild residual lower extremity edema.",
+        "evidence": "[2026-10-09] Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "Daily weight monitoring was consistently reinforced throughout these visits.",
+        "evidence": "[2024-08-05] Plan: continue current regimen, daily weight monitoring reinforced. [2025-06-01] Plan: reinforce strict adherence, reinforce daily weight monitoring, follow up in 2 weeks. [2026-05-17] Plan: IV diuretic given, started on oral diuretic regimen, close outpatient follow-up arranged. [2026-10-09] Plan: continue current diuretic dose, continue daily weight monitoring.",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

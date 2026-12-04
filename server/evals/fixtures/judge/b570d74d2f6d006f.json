@@ -1,0 +1,117 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 66 years old.",
+        "evidence": "DEMOGRAPHICS: 66yo Male, Blood: O+",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 66yo Male, Blood: O+",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Penicillin.",
+        "evidence": "ALLERGIES: ['Penicillin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has chronic heart failure.",
+        "evidence": "CHRONIC CONDITIONS: ['Heart failure', 'COPD']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has COPD.",
+        "evidence": "CHRONIC CONDITIONS: ['Heart failure', 'COPD']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent follow-up occurred on 2026-10-03.",
+        "evidence": "'date': '2026-10-09T10:00:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient reported improved breathing.",
+        "evidence": "Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported reduced swelling.",
+        "evidence": "Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "The notes described clearer lungs.",
+        "evidence": "Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "The notes described mild residual lower extremity edema.",
+        "evidence": "Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to continue the current diuretic regimen.",
+        "evidence": "Plan: continue current diuretic dose, continue daily weight monitoring.",
+        "label": "supported"
+      },
+      {
+        "claim": "The current diuretic regimen includes Furosemide 80mg twice daily.",
+        "evidence": "- Furosemide: 80mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure is 116/75.",
+        "evidence": "'blood_pressure': '140/77'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current heart rate is 83 bpm.",
+        "evidence": "'heart_rate': 87",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current temperature is 36.70\u00b0C.",
+        "evidence": "'temperature': Decimal('36.20')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current oxygen saturation is 93.30%.",
+        "evidence": "'oxygen_saturation': Decimal('93.50')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current BMI is 30.86.",
+        "evidence": "'bmi': Decimal('30.44')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The BNP result is 620 pg/mL.",
+        "evidence": "'test_name': 'BNP', 'result': '620', 'unit': 'pg/mL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The BNP result is from 2026-05-11.",
+        "evidence": "'date': '2026-05-17T11:00:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The BNP result is classified as critical.",
+        "evidence": "'status': 'critical'",
+        "label": "supported"
+      },
+      {
+        "claim": "The BNP result is above the reference range of <100 pg/mL.",
+        "evidence": "'result': '620', 'unit': 'pg/mL', 'reference_range': '<100'",
+        "label": "supported"
+      }
+    ]
+  }
+}

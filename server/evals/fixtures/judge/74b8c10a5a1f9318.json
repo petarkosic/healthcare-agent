@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "black tarry stools for two days",
+        "status": "mentioned",
+        "where": "\u201ctwo days of black tarry stools\u201d"
+      },
+      {
+        "finding": "advised same-day evaluation and an INR check",
+        "status": "mentioned",
+        "where": "\u201cadvised to come in for a same-day evaluation and an INR check\u201d"
+      },
+      {
+        "finding": "held that night's warfarin dose",
+        "status": "mentioned",
+        "where": "\u201cinstructed to hold that night's warfarin dose pending the results\u201d"
+      }
+    ]
+  }
+}

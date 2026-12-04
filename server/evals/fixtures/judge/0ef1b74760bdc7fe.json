@@ -1,0 +1,42 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was referred to podiatry.",
+        "evidence": "[2026-03-02] ... Plan: referral to podiatry, annual foot exam, review footwear.",
+        "label": "supported"
+      },
+      {
+        "claim": "The referral occurred on March 2, 2026.",
+        "evidence": "[2026-03-02]",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had early diabetic peripheral neuropathy.",
+        "evidence": "Assessment: early diabetic peripheral neuropathy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The referral was because of the early diabetic peripheral neuropathy diagnosis.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient reported numbness and tingling in both feet at night.",
+        "evidence": "Subjective: patient reports numbness and tingling in both feet at night",
+        "label": "supported"
+      },
+      {
+        "claim": "The numbness and tingling had worsened over the previous month.",
+        "evidence": "worse over the past month.",
+        "label": "supported"
+      },
+      {
+        "claim": "Monofilament testing showed reduced sensation over the plantar surface of both feet.",
+        "evidence": "Objective: monofilament testing shows reduced sensation over the plantar surface of both feet.",
+        "label": "supported"
+      }
+    ]
+  }
+}

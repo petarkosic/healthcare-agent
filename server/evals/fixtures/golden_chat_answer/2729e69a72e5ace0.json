@@ -1,10 +1,10 @@
 {
-  "answer": "According to the most recent note from March 16, 2026, the patient has been cleared for light recreational activity, specifically a gradual return to tennis (doubles only for the first month), provided they remain asymptomatic. However, the patient also had a more recent procedure (catheterization) on September 21, 2026, and there is no explicit documentation in the chart confirming clearance for competitive sports following that procedure.",
+  "answer": "According to the most recent note from September 27, 2026, the patient is recovering from a recent catheterization and has been referred to cardiac rehab. There is no mention of clearance for sports in this latest note. Previously, on March 16, 2026, the patient was cleared for light recreational activity (specifically doubles tennis), but this was prior to the more recent cardiac event in April 2026 and the subsequent catheterization in September 2026.",
   "chart_data": null,
   "tool_calls": [
     {
       "args": {
-        "query": "sports clearance"
+        "query": "sports clearance return to play"
       },
       "tool": "search_notes"
     }

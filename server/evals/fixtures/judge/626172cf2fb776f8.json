@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "black tarry stools for two days",
+        "status": "mentioned",
+        "where": "\u201cthe patient reported two days of black tarry stools\u201d"
+      },
+      {
+        "finding": "advised same-day evaluation and an INR check",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "held that night's warfarin dose",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The clinical note was dated October 21, 2026.",
+        "evidence": "[2026-10-21]",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's toe pain from the flare had fully resolved.",
+        "evidence": "Subjective: toe pain from the flare has fully resolved",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied new joint symptoms since starting allopurinol.",
+        "evidence": "denies new joint symptoms since starting allopurinol",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint was no longer tender.",
+        "evidence": "Objective: right first MTP joint no longer tender",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no erythema.",
+        "evidence": "no erythema",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no swelling.",
+        "evidence": "no ... swelling",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to continue allopurinol.",
+        "evidence": "Plan: continue allopurinol",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to recheck the uric acid level.",
+        "evidence": "recheck uric acid level to confirm target range",
+        "label": "supported"
+      }
+    ]
+  }
+}

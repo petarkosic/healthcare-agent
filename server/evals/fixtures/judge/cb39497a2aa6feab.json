@@ -1,0 +1,87 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 31 years old.",
+        "evidence": "DEMOGRAPHICS: 31yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 31yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no chronic conditions.",
+        "evidence": "CHRONIC CONDITIONS: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit occurred on September 5, 2026.",
+        "evidence": "'date': '2026-09-11T09:30:00+00:00'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The patient received a seasonal influenza vaccination at the most recent visit.",
+        "evidence": "'type': 'vaccination' ... 'chief_complaint': 'Seasonal influenza vaccination'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient tolerated the vaccination well.",
+        "evidence": "patient tolerating vaccination well",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no immediate systemic symptoms.",
+        "evidence": "denies fever or systemic symptoms; ... routine immunization administered without immediate reaction.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no injection site reactions.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The current blood pressure was 120/71.",
+        "evidence": "'blood_pressure': '133/70'",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current heart rate was 65 bpm.",
+        "evidence": "'heart_rate': 81",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current temperature was 37.00\u00b0C.",
+        "evidence": "'temperature': Decimal('36.40')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current oxygen saturation was 99.70%.",
+        "evidence": "'oxygen_saturation': Decimal('96.40')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The current BMI was 26.33.",
+        "evidence": "'bmi': Decimal('25.02')",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The most recent CBC-WBC count was 6.8 x10^9/L.",
+        "evidence": "'test_name': 'CBC - WBC', 'result': '6.8', 'unit': 'x10^9/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC count of 6.8 x10^9/L is within the normal reference range of 4.0-11.0 x10^9/L.",
+        "evidence": "'result': '6.8', 'unit': 'x10^9/L', 'reference_range': '4.0-11.0', 'status': 'normal'",
+        "label": "supported"
+      }
+    ]
+  }
+}

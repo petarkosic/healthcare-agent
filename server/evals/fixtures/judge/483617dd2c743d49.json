@@ -1,0 +1,92 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 56 years old.",
+        "evidence": "DEMOGRAPHICS: 56yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 56yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has COPD.",
+        "evidence": "CHRONIC CONDITIONS: ['COPD', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['COPD', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Lisinopril.",
+        "evidence": "ACTIVE MEDICATIONS:\n                - Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Tiotropium.",
+        "evidence": "- Tiotropium: 18mcg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently using a Salbutamol inhaler.",
+        "evidence": "- Salbutamol Inhaler: 100mcg 2 puffs PRN",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Sulfa.",
+        "evidence": "ALLERGIES: ['Sulfa']",
+        "label": "supported"
+      },
+      {
+        "claim": "The symptom reports occurred during the most recent visit.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient reported no headache.",
+        "evidence": "Subjective: patient reports no headache, chest pain, or visual changes.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no chest pain.",
+        "evidence": "Subjective: patient reports no headache, chest pain, or visual changes.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no visual changes.",
+        "evidence": "Subjective: patient reports no headache, chest pain, or visual changes.",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure is 182/104.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-12-03T18:58:42+00:00', 'blood_pressure': '182/104'...",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure of 182/104 is significantly elevated.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-12-03T18:58:42+00:00', 'blood_pressure': '182/104'...",
+        "label": "supported"
+      },
+      {
+        "claim": "Previous spirometry testing showed an FEV1/FVC ratio of 0.58.",
+        "evidence": "RECENT LAB: {'test_name': 'Spirometry FEV1/FVC Ratio', 'result': '0.58'",
+        "label": "supported"
+      },
+      {
+        "claim": "The FEV1/FVC ratio of 0.58 is below the reference range of >0.70.",
+        "evidence": "RECENT LAB: {'test_name': 'Spirometry FEV1/FVC Ratio', 'result': '0.58', 'unit': '', 'reference_range': '>0.70'",
+        "label": "supported"
+      },
+      {
+        "claim": "The spirometry result indicates obstructive lung disease.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was started on warfarin for anticoagulation.",
+        "evidence": "[2026-04-21] ... Started on warfarin for anticoagulation and metoprolol for rate control",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient\u2019s atrial fibrillation was first identified on April 17, 2026.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Warfarin was started on April 17, 2026.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

@@ -1,27 +1,18 @@
 {
-  "answer": "There is no information regarding a family history of heart disease documented in the patient's available chart notes.",
+  "answer": "There is no information regarding the patient's family history of heart disease documented in the available clinical notes.",
   "chart_data": null,
   "tool_calls": [
     {
       "args": {
-        "query": "family history heart disease"
+        "query": "family history heart disease cardiovascular"
       },
       "tool": "search_notes"
     },
     {
       "args": {
-        "query": "family history"
+        "query": "family history father mother sibling heart disease cardiovascular myocardial infarction stroke"
       },
       "tool": "search_notes"
-    },
-    {
-      "args": {
-        "statuses": [
-          "active",
-          "chronic"
-        ]
-      },
-      "tool": "get_diagnoses"
     }
   ]
 }

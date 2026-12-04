@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no peripheral edema",
+        "status": "mentioned",
+        "where": "\u201cthe patient was stable with no peripheral edema\u201d"
+      },
+      {
+        "finding": "volume status stable on the current diuretic dose",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

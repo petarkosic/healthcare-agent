@@ -1,5 +1,5 @@
 {
-  "answer": "Yes, the patient reported occasional night-time leg cramps in a note dated March 23, 2026. The assessment at that time suggested they were likely related to diuretic therapy, and the plan included checking magnesium and potassium levels and encouraging hydration.",
+  "answer": "Yes, in a note dated 2026-03-23, the patient reported experiencing occasional night-time leg cramps, with no associated weakness. On exam, there was no edema and strength was 5/5. The assessment was nocturnal leg cramps, likely related to diuretic therapy, and the plan was to check magnesium and potassium levels and encourage hydration.",
   "chart_data": null,
   "tool_calls": [
     {

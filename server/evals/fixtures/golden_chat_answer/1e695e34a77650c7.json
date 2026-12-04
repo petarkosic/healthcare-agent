@@ -1,5 +1,5 @@
 {
-  "answer": "I could not find a specific LDL cholesterol result in the patient's chart.",
+  "answer": "There is no record of a specific LDL cholesterol numerical result in the patient's structured laboratory data or clinical notes. While clinical notes from November 2024, April 2026, and December 2026 mention reviewing lipid results or planning for a lipid panel, the actual values were not documented in the available chart information.",
   "chart_data": null,
   "tool_calls": [
     {
@@ -9,20 +9,20 @@
       "tool": "get_labs"
     },
     {
+      "args": {
+        "test_name": "LDL"
+      },
+      "tool": "get_labs"
+    },
+    {
       "args": {},
       "tool": "get_labs"
     },
     {
       "args": {
-        "query": "LDL cholesterol"
+        "query": "LDL cholesterol lipid panel"
       },
       "tool": "search_notes"
-    },
-    {
-      "args": {
-        "test_name": "lipid panel"
-      },
-      "tool": "get_labs"
     }
   ]
 }

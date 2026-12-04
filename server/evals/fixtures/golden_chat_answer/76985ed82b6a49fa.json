@@ -1,5 +1,5 @@
 {
-  "answer": "According to the clinical note from May 26, 2025, the patient denied experiencing lightheadedness (dizziness) or cough following the recent increase in their ACE-inhibitor (lisinopril) dose.",
+  "answer": "According to the clinical note from June 1, 2025, the patient specifically denied experiencing lightheadedness or cough following the recent ACE-inhibitor (lisinopril) dose increase. At that visit, the patient's blood pressure was noted to be improved, and there were no signs of orthostatic hypotension.",
   "chart_data": null,
   "tool_calls": [
     {

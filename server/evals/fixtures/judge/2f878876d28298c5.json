@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's toe pain from the flare has resolved.",
+        "evidence": "[2026-10-21] Subjective: toe pain from the flare has fully resolved",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied new joint symptoms since starting allopurinol.",
+        "evidence": "[2026-10-21] Subjective: toe pain from the flare has fully resolved, denies new joint symptoms since starting allopurinol",
+        "label": "supported"
+      }
+    ]
+  }
+}

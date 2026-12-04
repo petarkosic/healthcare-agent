@@ -1,5 +1,5 @@
 {
-  "answer": "The patient was referred to podiatry on March 2, 2026, due to early diabetic peripheral neuropathy, characterized by reports of numbness and tingling in both feet at night and reduced sensation on the plantar surface during monofilament testing.",
+  "answer": "The patient was referred to podiatry on March 2, 2026, due to a diagnosis of early diabetic peripheral neuropathy. The patient had reported numbness and tingling in both feet at night, which had worsened over the previous month, and monofilament testing revealed reduced sensation over the plantar surface of both feet.",
   "chart_data": null,
   "tool_calls": [
     {

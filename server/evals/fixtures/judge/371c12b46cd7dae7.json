@@ -1,0 +1,82 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 43 years old.",
+        "evidence": "DEMOGRAPHICS: 43yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 43yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hyperlipidemia.",
+        "evidence": "CHRONIC CONDITIONS: ['Hyperlipidemia']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking rosuvastatin.",
+        "evidence": "ACTIVE MEDICATIONS: - Rosuvastatin: 20mg once nightly",
+        "label": "supported"
+      },
+      {
+        "claim": "The rosuvastatin dose is 20 mg.",
+        "evidence": "ACTIVE MEDICATIONS: - Rosuvastatin: 20mg once nightly",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes rosuvastatin nightly.",
+        "evidence": "ACTIVE MEDICATIONS: - Rosuvastatin: 20mg once nightly",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up occurred in September 2026.",
+        "evidence": "LAST VISIT: {'date': '2026-10-05T13:30:00+00:00', 'type': 'followup', 'chief_complaint': 'Lipid panel review after rosuvastatin start', 'specialty': 'Internal Medicine', 'status': 'completed'}",
+        "label": "contradicted"
+      },
+      {
+        "claim": "At the follow-up, the patient reported no myalgia.",
+        "evidence": "Subjective: denies myalgia since starting rosuvastatin.",
+        "label": "supported"
+      },
+      {
+        "claim": "Physical examination showed no muscle tenderness.",
+        "evidence": "Objective: no muscle tenderness on exam.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient tolerated statin therapy well.",
+        "evidence": "Assessment: hyperlipidemia, tolerating statin therapy well.",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL cholesterol result was 172 mg/dL.",
+        "evidence": "RECENT LAB: {'test_name': 'LDL Cholesterol', 'result': '172', 'unit': 'mg/dL', 'reference_range': '<100', 'status': 'abnormal', 'date': '2026-05-11T08:30:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL cholesterol result was from May 2026.",
+        "evidence": "'date': '2026-05-11T08:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The May 2026 result was the most recent LDL cholesterol result.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The LDL cholesterol result of 172 mg/dL is above the stated reference range of <100 mg/dL.",
+        "evidence": "'result': '172', 'unit': 'mg/dL', 'reference_range': '<100'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      }
+    ]
+  }
+}

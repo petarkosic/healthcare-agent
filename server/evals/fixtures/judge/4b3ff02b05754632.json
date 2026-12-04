@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "recheck combined labs in 3 months",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was started on warfarin for anticoagulation.",
+        "evidence": "Started on warfarin for anticoagulation",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had new-onset atrial fibrillation.",
+        "evidence": "Cardiology evaluation for new-onset atrial fibrillation",
+        "label": "supported"
+      },
+      {
+        "claim": "The atrial fibrillation was first identified.",
+        "evidence": "identified on recent ECG",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The atrial fibrillation was identified on April 23, 2026.",
+        "evidence": "identified on recent ECG",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Warfarin was started when the atrial fibrillation was first identified.",
+        "evidence": "Started on warfarin for anticoagulation",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

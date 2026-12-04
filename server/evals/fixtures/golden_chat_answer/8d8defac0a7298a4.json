@@ -1,5 +1,5 @@
 {
-  "answer": "The patient's TSH results have been consistently low and abnormal: 0.08 mIU/L on 2025-05-26 and 0.02 mIU/L on 2026-06-01 (reference range: 0.4-4.0 mIU/L).",
+  "answer": "The patient's TSH results have been consistently low and abnormal. On 2025-06-01, the result was 0.08 mIU/L, and on 2026-06-07, it was 0.02 mIU/L (reference range: 0.4-4.0 mIU/L).",
   "chart_data": {
     "label": "TSH History",
     "lines": [
@@ -7,11 +7,11 @@
         "name": "TSH (mIU/L)",
         "points": [
           {
-            "date": "2025-05-26",
+            "date": "2025-06-01",
             "value": 0.08
           },
           {
-            "date": "2026-06-01",
+            "date": "2026-06-07",
             "value": 0.02
           }
         ]

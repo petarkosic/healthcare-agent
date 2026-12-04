@@ -1,0 +1,77 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient reported a bleeding concern on March 9, 2026.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient called on March 9, 2026.",
+        "evidence": "[2026-03-09] Telephone encounter: patient called",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported two days of black tarry stools.",
+        "evidence": "patient called to report two days of black tarry stools",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was taking warfarin when reporting the black tarry stools.",
+        "evidence": "two days of black tarry stools while on warfarin",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was advised to have a same-day evaluation.",
+        "evidence": "Advised same-day evaluation",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was advised to come in for the evaluation.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient was advised to have an INR check.",
+        "evidence": "an INR check",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was instructed to hold that night's warfarin dose pending results.",
+        "evidence": "held tonight's warfarin dose pending results",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was instructed to go to the emergency department if lightheaded.",
+        "evidence": "Instructed to go to the emergency department if lightheaded",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was instructed to go to the emergency department if short of breath.",
+        "evidence": "or short of breath",
+        "label": "supported"
+      },
+      {
+        "claim": "On November 13, 2024, the patient denied bleeding.",
+        "evidence": "[2024-11-13] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "On November 13, 2024, the patient denied bruising.",
+        "evidence": "[2024-11-13] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "On September 23, 2026, the patient denied bleeding symptoms.",
+        "evidence": "[2026-09-23] Subjective: denies palpitations, dizziness, or bleeding symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "On September 23, 2026, the patient denied bruising symptoms.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

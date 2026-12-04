@@ -1,0 +1,47 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has reported bleeding concerns while on warfarin.",
+        "evidence": "None. The source says the patient reported black tarry stools while on warfarin, but does not characterize this as a bleeding concern.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A telephone encounter occurred on March 9, 2026.",
+        "evidence": "[2026-03-09] Telephone encounter:",
+        "label": "supported"
+      },
+      {
+        "claim": "During that encounter, the patient reported black tarry stools.",
+        "evidence": "patient called to report two days of black tarry stools while on warfarin.",
+        "label": "supported"
+      },
+      {
+        "claim": "The black tarry stools had lasted two days.",
+        "evidence": "patient called to report two days of black tarry stools while on warfarin.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was on warfarin when reporting the black tarry stools.",
+        "evidence": "patient called to report two days of black tarry stools while on warfarin.",
+        "label": "supported"
+      },
+      {
+        "claim": "On November 13, 2024, the patient denied bleeding.",
+        "evidence": "[2024-11-13] Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "label": "supported"
+      },
+      {
+        "claim": "On September 23, 2026, the patient denied bleeding symptoms.",
+        "evidence": "[2026-09-23] Subjective: denies palpitations, dizziness, or bleeding symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "On December 3, 2026, the patient denied bleeding symptoms since the last visit.",
+        "evidence": "[2026-12-03] Cardiology follow-up for atrial fibrillation. Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      }
+    ]
+  }
+}

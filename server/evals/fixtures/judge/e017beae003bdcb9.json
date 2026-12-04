@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "readings trending toward target",
+        "status": "mentioned",
+        "where": "\u201creadings were trending toward the patient's target\u201d"
+      }
+    ]
+  }
+}

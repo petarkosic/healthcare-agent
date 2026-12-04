@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was started on metformin.",
+        "evidence": "[2026-04-18] Plan: start metformin",
+        "label": "supported"
+      },
+      {
+        "claim": "Metformin was started on 2026-04-14.",
+        "evidence": "[2026-04-18] Plan: start metformin",
+        "label": "contradicted"
+      },
+      {
+        "claim": "Sitagliptin was added to the current regimen.",
+        "evidence": "[2026-12-01] Plan: add sitagliptin to current regimen",
+        "label": "supported"
+      },
+      {
+        "claim": "Sitagliptin was added as a second medication.",
+        "evidence": "[2026-12-01] Subjective: A1c still above goal on metformin alone; [2026-12-01] Plan: add sitagliptin to current regimen",
+        "label": "supported"
+      },
+      {
+        "claim": "Sitagliptin was added on 2026-11-27.",
+        "evidence": "[2026-12-01] Plan: add sitagliptin to current regimen",
+        "label": "contradicted"
+      },
+      {
+        "claim": "There are no documented side effects following the addition of sitagliptin.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

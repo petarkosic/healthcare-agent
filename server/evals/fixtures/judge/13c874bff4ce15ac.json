@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient reported no dizziness after the diuretic dose change on November 13, 2024.",
+        "evidence": "[2024-11-13] No dizziness or excessive urination since the diuretic dose change",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no excessive urination after the diuretic dose change on November 13, 2024.",
+        "evidence": "[2024-11-13] No dizziness or excessive urination since the diuretic dose change",
+        "label": "supported"
+      },
+      {
+        "claim": "Electrolytes were within normal limits on November 13, 2024.",
+        "evidence": "[2024-11-13] ... electrolytes reviewed and fine.",
+        "label": "supported"
+      },
+      {
+        "claim": "The current diuretic regimen is Furosemide.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The most recent follow-up notes do not document dizziness associated with the current Furosemide regimen.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The most recent follow-up notes do not document electrolyte abnormalities associated with the current Furosemide regimen.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

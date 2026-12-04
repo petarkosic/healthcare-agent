@@ -1,5 +1,5 @@
 {
-  "answer": "There is no HbA1c result recorded in the patient's chart.",
+  "answer": "There is no record of an HbA1c test result in the patient's chart.",
   "chart_data": null,
   "tool_calls": [
     {
@@ -19,6 +19,12 @@
         "test_name": "Hemoglobin A1c"
       },
       "tool": "get_labs"
+    },
+    {
+      "args": {
+        "query": "HbA1c A1c Hemoglobin A1c"
+      },
+      "tool": "search_notes"
     }
   ]
 }

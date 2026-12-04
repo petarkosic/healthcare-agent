@@ -4,6 +4,7 @@ A metric that does not apply to a case (nothing to check) is omitted, never
 returned as Counts(0, 0). Generation is cached under `golden_*` fixture
 namespaces so these runs never collide with the older suite's fixtures.
 """
+import json
 import re
 from typing import Callable
 
@@ -19,6 +20,7 @@ from evals.harness import (
     generate_synthetic_medications_case,
     generate_synthetic_recommendations_case,
     replay_search_notes,
+    replay_tool_result,
     resolve_note_texts,
 )
 from evals.judges.completeness import judge_completeness
@@ -142,6 +144,28 @@ def evaluate_recommendations(case: dict, force_live: bool = False) -> dict[str, 
     return out
 
 
+def _chat_judge_source(case: dict, calls: list[dict]) -> tuple[str, list[dict] | None]:
+    """Faithfulness source for a chat answer: everything the model saw, i.e. every
+    logged tool call replayed. Also returns the first search_notes result (what
+    retrieval recall/precision are scored on), or None if it never searched."""
+    blocks = []
+    first_retrieved = None
+
+    for call in calls:
+        tool, args = call["tool"], call["args"]
+
+        if tool == "search_notes":
+            retrieved = replay_search_notes(case, args.get("query", ""))
+            first_retrieved = retrieved if first_retrieved is None else first_retrieved
+            body = "\n".join(f"[{r['record_date']}] {r['content']}" for r in retrieved)
+        else:
+            body = json.dumps(replay_tool_result(case, tool, args), default=str)
+
+        blocks.append(f"[{tool} {json.dumps(args)}]\n{body}")
+
+    return "\n\n".join(blocks) or "(no tool results)", first_retrieved
+
+
 def evaluate_chat(case: dict, force_live: bool = False) -> dict[str, Counts]:
     answer = generate_chat_answer_case(case, force_live=force_live, namespace_prefix=GOLDEN_PREFIX)
     text, calls = answer["answer"], answer["tool_calls"]
@@ -155,15 +179,11 @@ def evaluate_chat(case: dict, force_live: bool = False) -> dict[str, Counts]:
         note_texts = resolve_note_texts(
             case["patient_key"], case["relevant_notes"], case["case_id"], load_eval_notes("chat")
         )
-        search_calls = [c for c in calls if c["tool"] == "search_notes"]
+        source, first_retrieved = _chat_judge_source(case, calls)
+        chunks = [r["content"] for r in first_retrieved or []]
 
-        if search_calls:
-            retrieved = replay_search_notes(case, search_calls[0]["args"].get("query", ""))
-            chunks = [r["content"] for r in retrieved]
-            source = "\n".join(f"[{r['record_date']}] {r['content']}" for r in retrieved)
+        if first_retrieved is not None:
             _put(out, "context_precision", m.context_precision(chunks, note_texts))
-        else:
-            chunks, source = [], "(no notes retrieved)"
 
         out["context_recall"] = m.context_recall(chunks, note_texts)
         verdict = judge_faithfulness(source=source, output=text)

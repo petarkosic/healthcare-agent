@@ -296,6 +296,33 @@ def test_evaluate_chat_note_grounded_replays_search_with_logged_query(monkeypatc
     assert metrics["answer_correctness"] == Counts(1, 1)
 
 
+def test_evaluate_chat_faithfulness_source_includes_every_tool_result(monkeypatch):
+    seen = {}
+
+    def fake_judge(source, output):
+        seen["source"] = source
+        return _faith(2)
+
+    monkeypatch.setattr(evaluate, "generate_chat_answer_case", lambda c, force_live=False, namespace_prefix="":
+                        _chat_answer("a", [("search_notes", {"query": "first q"}),
+                                           ("get_labs", {"test_name": "HbA1c"}),
+                                           ("search_notes", {"query": "second q"})]))
+    monkeypatch.setattr(evaluate, "replay_search_notes",
+                        lambda case, query: [{"content": f"note found by {query}", "record_date": "2026-01-15"}])
+    monkeypatch.setattr(evaluate, "replay_tool_result",
+                        lambda case, tool, args: [{"test_name": "HbA1c", "value": 7.2}])
+    monkeypatch.setattr(evaluate, "resolve_note_texts", lambda key, complaints, case_id, eval_notes=(): ["n"])
+    monkeypatch.setattr(evaluate, "load_eval_notes", lambda call: [])
+    monkeypatch.setattr(evaluate, "judge_faithfulness", fake_judge)
+    monkeypatch.setattr(evaluate, "judge_completeness", _no_judge)
+
+    evaluate.evaluate_chat(_chat_case(case_type="note_grounded", expected_tool="search_notes", relevant_notes=["c"]))
+
+    assert "note found by first q" in seen["source"]
+    assert "note found by second q" in seen["source"]
+    assert '"value": 7.2' in seen["source"]
+
+
 def test_evaluate_chat_hallucination_is_complement_of_faithfulness(monkeypatch):
     monkeypatch.setattr(evaluate, "generate_chat_answer_case", lambda c, force_live=False, namespace_prefix="":
                         _chat_answer("x", [("search_notes", {"query": "q"})]))

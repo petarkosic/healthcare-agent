@@ -85,6 +85,14 @@ def replay_search_notes(case: dict, query: str) -> list[dict]:
     return rag.search_notes(patient_serial=resolve_patient_serial_for_case(case), query=query)
 
 
+def replay_tool_result(case: dict, tool: str, args: dict):
+    """Re-run a logged chat tool call (a deterministic read) so the faithfulness
+    judge can see what the model saw; the answer fixture only logs {tool, args}."""
+    dispatch = chat_service._build_tool_dispatch(resolve_patient_serial_for_case(case))
+
+    return dispatch[tool](args)
+
+
 _NOTE_BY_CHIEF_COMPLAINT_SQL = """
     SELECT cn.note_text
     FROM clinical_notes cn

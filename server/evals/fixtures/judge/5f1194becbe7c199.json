@@ -9,17 +9,17 @@
       },
       {
         "claim": "The patient has osteoporosis.",
-        "evidence": "Osteoporosis with DEXA T-score -2.7",
+        "evidence": "Osteoporosis with DEXA T-score -2.7 (normal >-1.0), worsened from -2.2 on earlier testing.",
         "label": "supported"
       },
       {
-        "claim": "The DEXA T-score is -2.7.",
-        "evidence": "DEXA T-score -2.7",
+        "claim": "The T-score is -2.7.",
+        "evidence": "Osteoporosis with DEXA T-score -2.7 (normal >-1.0), worsened from -2.2 on earlier testing.",
         "label": "supported"
       },
       {
         "claim": "The T-score worsened from -2.2 to -2.7.",
-        "evidence": "worsened from -2.2 on earlier testing",
+        "evidence": "worsened from -2.2 on earlier testing.",
         "label": "supported"
       },
       {
@@ -29,7 +29,7 @@
       },
       {
         "claim": "The patient reports occasional back pain.",
-        "evidence": "reports occasional back discomfort",
+        "evidence": "reports occasional back discomfort.",
         "label": "supported"
       },
       {

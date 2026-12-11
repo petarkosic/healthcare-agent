@@ -3,22 +3,22 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The visit was for hypertension follow-up.",
+        "claim": "The visit is for hypertension follow-up.",
         "evidence": "HTN f/u",
         "label": "supported"
       },
       {
-        "claim": "Blood pressure was 132/84 mmHg.",
+        "claim": "Blood pressure is 132/84 mmHg.",
         "evidence": "BP 132/84",
         "label": "supported"
       },
       {
-        "claim": "The patient denied complaints.",
+        "claim": "The patient denies complaints.",
         "evidence": "no c/o",
         "label": "supported"
       },
       {
-        "claim": "The assessment was hypertension.",
+        "claim": "The assessment is hypertension.",
         "evidence": "HTN f/u",
         "label": "supported"
       },
@@ -29,7 +29,7 @@
       },
       {
         "claim": "Return to clinic in 6 months.",
-        "evidence": "RTC 6mo",
+        "evidence": "RTC 6mo.",
         "label": "supported"
       }
     ]

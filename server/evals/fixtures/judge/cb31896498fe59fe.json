@@ -3,28 +3,38 @@
   "verdict": {
     "claims": [
       {
-        "claim": "Numbness and tingling were reported.",
-        "evidence": "patient reports numbness and tingling",
+        "claim": "Numbness was reported.",
+        "evidence": "patient reports numbness and tingling in both feet at night",
         "label": "supported"
       },
       {
-        "claim": "The symptoms were in the left foot.",
-        "evidence": "in both feet",
+        "claim": "Tingling was reported.",
+        "evidence": "patient reports numbness and tingling in both feet at night",
         "label": "supported"
       },
       {
-        "claim": "The symptoms were limited to the left foot only.",
-        "evidence": "in both feet",
+        "claim": "The numbness was reported in the left foot only.",
+        "evidence": "patient reports numbness and tingling in both feet at night",
         "label": "contradicted"
       },
       {
-        "claim": "The symptoms occurred at night.",
-        "evidence": "at night",
+        "claim": "The tingling was reported in the left foot only.",
+        "evidence": "patient reports numbness and tingling in both feet at night",
+        "label": "contradicted"
+      },
+      {
+        "claim": "The numbness was reported at night.",
+        "evidence": "patient reports numbness and tingling in both feet at night",
+        "label": "supported"
+      },
+      {
+        "claim": "The tingling was reported at night.",
+        "evidence": "patient reports numbness and tingling in both feet at night",
         "label": "supported"
       },
       {
         "claim": "A podiatry referral was made.",
-        "evidence": "referral to podiatry",
+        "evidence": "Plan: referral to podiatry",
         "label": "supported"
       }
     ]

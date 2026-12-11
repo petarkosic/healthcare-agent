@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient was started on Sitagliptin on September 29, 2026.",
+        "evidence": "\"medication_name\": \"Sitagliptin\" ... \"start_date\": \"2026-09-29\"",
+        "label": "supported"
+      },
+      {
+        "claim": "Sitagliptin was started as an add-on to Metformin.",
+        "evidence": "Sitagliptin is listed with \"prescribed_for\": \"Type 2 diabetes add-on\"; Metformin is listed as an active medication. The December 11 note says: \"A1c still above goal on metformin alone\" and \"Plan: add sitagliptin to current regimen\".",
+        "label": "supported"
+      },
+      {
+        "claim": "The June 9, 2025 note appears to be a documentation error regarding the timeline of Sitagliptin initiation.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A June 9, 2025 note says the patient reported no GI upset since starting the Sitagliptin add-on.",
+        "evidence": "[2025-06-09] \"No GI upset or hypoglycemic episodes since starting the sitagliptin add-on\"",
+        "label": "supported"
+      },
+      {
+        "claim": "A June 9, 2025 note says the patient reported no hypoglycemic episodes since starting the Sitagliptin add-on.",
+        "evidence": "[2025-06-09] \"No GI upset or hypoglycemic episodes since starting the sitagliptin add-on\"",
+        "label": "supported"
+      },
+      {
+        "claim": "The June 9, 2025 note says Sitagliptin was well tolerated.",
+        "evidence": "[2025-06-09] \"Well tolerated so far.\"",
+        "label": "supported"
+      }
+    ]
+  }
+}

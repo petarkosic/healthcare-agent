@@ -13,8 +13,8 @@
         "label": "supported"
       },
       {
-        "claim": "The joint pain and facial rash had been present for two weeks.",
-        "evidence": "over the past two weeks",
+        "claim": "The joint pain and new facial rash had been present over the past two weeks.",
+        "evidence": "joint pain and a new facial rash over the past two weeks",
         "label": "supported"
       },
       {
@@ -23,7 +23,12 @@
         "label": "supported"
       },
       {
-        "claim": "The patient had mild synovitis in the small joints of the hands.",
+        "claim": "The patient had mild synovitis.",
+        "evidence": "mild synovitis",
+        "label": "supported"
+      },
+      {
+        "claim": "The synovitis was in the small joints of the hands.",
         "evidence": "mild synovitis in the small joints of the hands",
         "label": "supported"
       },
@@ -48,7 +53,7 @@
         "label": "supported"
       },
       {
-        "claim": "The patient was counseled about the importance of regular eye exams while taking hydroxychloroquine.",
+        "claim": "The patient was counseled on the importance of regular eye exams while taking hydroxychloroquine.",
         "evidence": "the importance of regular eye exams while on hydroxychloroquine",
         "label": "supported"
       }

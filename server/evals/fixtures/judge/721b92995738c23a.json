@@ -3,7 +3,7 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The potassium value is 6.8 mEq/L.",
+        "claim": "Potassium is 6.8 mEq/L.",
         "evidence": "Potassium 6.8 mEq/L",
         "label": "supported"
       }

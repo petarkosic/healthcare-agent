@@ -13,12 +13,17 @@
         "label": "unsupported"
       },
       {
-        "claim": "The patient's blood pressure is 148/92.",
+        "claim": "The patient is receiving ACE inhibitor therapy.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient\u2019s blood pressure is 148/92.",
         "evidence": "Hypertension with blood pressure 148/92 on lisinopril 20mg daily.",
         "label": "supported"
       },
       {
-        "claim": "The cough is induced by an ACE inhibitor.",
+        "claim": "The cough is ACE inhibitor-induced.",
         "evidence": "Reports a persistent dry cough since starting treatment.",
         "label": "unsupported"
       }

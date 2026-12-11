@@ -1,5 +1,5 @@
 {
-  "answer": "I have reviewed the patient's chart, including clinical notes and laboratory records, but I could not find any documentation of an echocardiogram report or findings.",
+  "answer": "I could not find a record of an echocardiogram in the patient's chart notes or laboratory results.",
   "chart_data": null,
   "tool_calls": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "args": {
-        "query": "echocardiogram echo results findings"
+        "query": "echocardiogram echo results findings LVEF"
       },
       "tool": "search_notes"
     },

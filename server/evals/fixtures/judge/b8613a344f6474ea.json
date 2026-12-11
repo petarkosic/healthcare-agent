@@ -14,7 +14,7 @@
       },
       {
         "claim": "The patient's vital signs were normal.",
-        "evidence": "Blood pressure and weight are normal.",
+        "evidence": "none",
         "label": "unsupported"
       }
     ]

@@ -1,16 +1,17 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "LDL cholesterol 152 mg/dL is above the reference range of <100 mg/dL",
+      "Blood pressure 147/84 mmHg is elevated",
+      "LDL cholesterol 152 mg/dL is above the reference range",
       "Documented allergy to Penicillin"
     ],
-    "overview": "The patient is a 47-year-old male with a documented allergy to Penicillin and a history of hypertension. During the visit on 2026-11-27, the patient reported no lightheadedness or swelling following an Amlodipine dose increase. Current blood pressure of 138/85 is improved compared to previous visits, and the patient is currently managed with Lisinopril 10mg and Amlodipine 5mg daily. A previous lipid panel from 2026-03-12 showed an LDL of 152 mg/dL, which is above the reference range of <100 mg/dL.",
+    "overview": "The patient is a 47-year-old male with a documented allergy to Penicillin and a chronic history of hypertension. During the visit on 2026-12-11, the patient reported no lightheadedness or swelling following an Amlodipine dose increase. Current blood pressure of 147/84 mmHg remains elevated despite the dose adjustment. The patient is currently managed with Lisinopril 10mg and Amlodipine 5mg daily. A previous lipid panel from 2026-03-26 showed an LDL of 152 mg/dL, which is above the reference range of <100 mg/dL.",
     "suggested_questions": [
-      "Are you experiencing any side effects from your current blood pressure medications?",
-      "Have you made any recent changes to your diet or exercise routine to address your elevated LDL cholesterol?",
-      "Are you consistently taking your Lisinopril and Amlodipine as prescribed?"
+      "Are you consistently taking your Lisinopril and Amlodipine as prescribed?",
+      "Have you noticed any new symptoms such as headaches or vision changes since your last visit?",
+      "What lifestyle modifications, such as diet or exercise, have you implemented to help manage your blood pressure and cholesterol?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "PqEYgK27"
+  "patient_serial": "PcvRXbmT"
 }

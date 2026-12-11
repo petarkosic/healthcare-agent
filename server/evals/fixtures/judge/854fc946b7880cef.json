@@ -5,12 +5,12 @@
       {
         "finding": "recheck blood pressure",
         "status": "mentioned",
-        "where": "Monitor blood pressure readings at home"
+        "where": "\u201cMonitor blood pressure readings at home\u201d"
       },
       {
         "finding": "address elevated LDL cholesterol with lifestyle changes or statin therapy",
         "status": "mentioned",
-        "where": "Initiate lipid-lowering therapy or lifestyle modification (LDL cholesterol is elevated at 152 mg/dL, exceeding the reference range of <100 mg/dL.)"
+        "where": "\u201cInitiate lipid-lowering therapy or lifestyle modification (LDL cholesterol is elevated at 152 mg/dL\u2026)\u201d"
       }
     ]
   }

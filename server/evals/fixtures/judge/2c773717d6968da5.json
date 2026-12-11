@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has symptoms suggesting a sinus infection.",
+        "evidence": "Reports facial pain and nasal drainage suggesting a sinus infection.",
+        "label": "supported"
+      },
+      {
+        "claim": "A treatment was chosen as a non-sulfa alternative.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has COPD with an FEV1/FVC ratio of 0.58.",
+        "evidence": "COPD with FEV1/FVC ratio 0.58 (reference >0.70)",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "COPD with FEV1/FVC ratio 0.58 (reference >0.70) and hypertension.",
+        "label": "supported"
+      }
+    ]
+  }
+}

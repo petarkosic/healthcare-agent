@@ -1,0 +1,112 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 56 years old.",
+        "evidence": "DEMOGRAPHICS: 56yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 56yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has COPD as a chronic condition.",
+        "evidence": "CHRONIC CONDITIONS: ['COPD', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension as a chronic condition.",
+        "evidence": "CHRONIC CONDITIONS: ['COPD', 'Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented Sulfa allergy.",
+        "evidence": "ALLERGIES: ['Sulfa']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a checkup.",
+        "evidence": "'type': 'checkup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent checkup was on 2026-12-11.",
+        "evidence": "'date': '2026-12-11T21:47:01+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 182/104.",
+        "evidence": "'blood_pressure': '182/104'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure of 182/104 is elevated.",
+        "evidence": "'blood_pressure': '182/104'",
+        "label": "supported"
+      },
+      {
+        "claim": "Previous notes indicated that hypertension was stable.",
+        "evidence": "Assessment:hypertension stable on current regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The current reading suggests that hypertension is not stable.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Tiotropium is an active medication for the patient.",
+        "evidence": "- Tiotropium: 18mcg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Salbutamol Inhaler is an active medication for the patient.",
+        "evidence": "- Salbutamol Inhaler: 100mcg 2 puffs PRN",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's COPD is managed with Tiotropium.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's COPD is managed with Salbutamol.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The Spirometry FEV1/FVC Ratio result was 0.58.",
+        "evidence": "'test_name': 'Spirometry FEV1/FVC Ratio', 'result': '0.58'",
+        "label": "supported"
+      },
+      {
+        "claim": "The Spirometry FEV1/FVC Ratio result was below the reference range of >0.70.",
+        "evidence": "'result': '0.58', 'reference_range': '>0.70', 'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The spirometry result was from before the most recent visit.",
+        "evidence": "'date': '2026-04-25T09:30:00+00:00'; LAST VISIT: {'date': '2026-12-11T21:47:01+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no headache.",
+        "evidence": "Subjective: patient reports no headache, chest pain, or visual changes.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no chest pain.",
+        "evidence": "Subjective: patient reports no headache, chest pain, or visual changes.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no visual changes.",
+        "evidence": "Subjective: patient reports no headache, chest pain, or visual changes.",
+        "label": "supported"
+      }
+    ]
+  }
+}

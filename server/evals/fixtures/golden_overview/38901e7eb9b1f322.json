@@ -1,16 +1,16 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "Current pain level is 8/10, which is high and requires clinical attention."
+      "Pain level 8 is high and requires clinical attention."
     ],
-    "overview": "The patient is a 25-year-old female with a history of migraines and a documented allergy to dust. During the most recent checkup on 2026-11-27, the patient reported a pain level of 8/10. The patient currently uses Sumatriptan 50mg as needed, which provides a good abortive response when taken early. Previous clinical assessment indicates the migraine frequency remains bothersome, and the patient may be a candidate for prophylactic therapy. Recent CT head imaging from 2026-03-21 showed no acute intracranial abnormalities.",
+    "overview": "The patient is a 25-year-old female with a history of migraines and a documented allergy to dust. During the most recent checkup on 2026-12-11, the patient reported that Sumatriptan 50mg effectively aborts migraine episodes when taken early, though the frequency of attacks remains bothersome. A neurologic exam was intact. Previous imaging (CT Head, 2026-04-04) showed no acute intracranial abnormalities. Current vitals include a pain level of 8, blood pressure of 124/78, heart rate of 80 bpm, temperature of 37.00\u00b0C, and oxygen saturation of 96.00%.",
     "suggested_questions": [
-      "How many days per month are you experiencing migraine episodes?",
+      "How many migraine episodes are you experiencing per month?",
       "Are there any specific triggers you have identified for your migraines?",
-      "Would you like to discuss starting a daily prophylactic medication to reduce the frequency of your migraines?",
-      "Are you experiencing any side effects from your current Sumatriptan usage?"
+      "Would you like to discuss starting a prophylactic medication to reduce the frequency of your migraines?",
+      "Are you experiencing any side effects from the Sumatriptan?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "PhfSQFhg"
+  "patient_serial": "PtZj9X7I"
 }

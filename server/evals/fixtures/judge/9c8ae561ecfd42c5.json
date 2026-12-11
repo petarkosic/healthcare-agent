@@ -1,0 +1,152 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 48 years old.",
+        "evidence": "DEMOGRAPHICS: 48yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 48yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of systemic lupus erythematosus.",
+        "evidence": "CHRONIC CONDITIONS: ['Lupus']; Assessment:systemic lupus erythematosus",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Penicillin.",
+        "evidence": "ALLERGIES: ['Penicillin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit was on October 7, 2026.",
+        "evidence": "'date': '2026-10-07T10:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported joint pain.",
+        "evidence": "Subjective: reports joint pain and fatigue level",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported fatigue.",
+        "evidence": "Subjective: reports joint pain and fatigue level",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of photosensitivity.",
+        "evidence": "reviews photosensitivity and rash history",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of rash.",
+        "evidence": "reviews photosensitivity and rash history",
+        "label": "supported"
+      },
+      {
+        "claim": "Disease activity is improving.",
+        "evidence": "Assessment:systemic lupus erythematosus, disease activity improving on current regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current regimen includes Hydroxychloroquine.",
+        "evidence": "ACTIVE MEDICATIONS: - Hydroxychloroquine: 200mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The Hydroxychloroquine dose is 200 mg.",
+        "evidence": "Hydroxychloroquine: 200mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes Hydroxychloroquine twice daily.",
+        "evidence": "Hydroxychloroquine: 200mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current regimen includes Prednisone.",
+        "evidence": "ACTIVE MEDICATIONS: - Prednisone: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The Prednisone dose is 10 mg.",
+        "evidence": "Prednisone: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes Prednisone daily.",
+        "evidence": "Prednisone: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The listed vital signs are recent.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-10-07T10:40:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure is 114/75.",
+        "evidence": "'blood_pressure': '114/75'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart rate is 77.",
+        "evidence": "'heart_rate': 77",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart rate is 77 bpm.",
+        "evidence": "'heart_rate': 77",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's temperature is 36.50.",
+        "evidence": "'temperature': Decimal('36.50')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's temperature is 36.50\u00b0C.",
+        "evidence": "'temperature': Decimal('36.50') (no unit is stated)",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's oxygen saturation is 96.90.",
+        "evidence": "'oxygen_saturation': Decimal('96.90')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's oxygen saturation is 96.90%.",
+        "evidence": "'oxygen_saturation': Decimal('96.90') (no unit is stated)",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's BMI is 30.19.",
+        "evidence": "'bmi': Decimal('30.19')",
+        "label": "supported"
+      },
+      {
+        "claim": "The prior ANA titer was 1:320.",
+        "evidence": "RECENT LAB: {'test_name': 'ANA Titer', 'result': '1:320' ... 'date': '2026-05-10T09:30:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The ANA titer result is abnormal.",
+        "evidence": "'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The ANA reference range is <1:40.",
+        "evidence": "'reference_range': '<1:40'",
+        "label": "supported"
+      }
+    ]
+  }
+}

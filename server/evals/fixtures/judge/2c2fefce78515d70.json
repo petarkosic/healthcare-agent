@@ -1,0 +1,122 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 31 years old.",
+        "evidence": "DEMOGRAPHICS: 31yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 31yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no chronic conditions.",
+        "evidence": "CHRONIC CONDITIONS: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was on September 19, 2026.",
+        "evidence": "'date': '2026-09-19T09:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was for a seasonal influenza vaccination.",
+        "evidence": "'type': 'vaccination', 'chief_complaint': 'Seasonal influenza vaccination'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient received a seasonal influenza vaccination.",
+        "evidence": "Assessment:routine immunization administered without immediate reaction.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient tolerated the vaccination well.",
+        "evidence": "Subjective: patient tolerating vaccination well",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no immediate systemic symptoms.",
+        "evidence": "Subjective: patient tolerating vaccination well, denies fever or systemic symptoms.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient had no injection site reactions.",
+        "evidence": "Objective:injection site without erythema or induration. Assessment:routine immunization administered without immediate reaction.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The blood pressure was 128/69.",
+        "evidence": "'blood_pressure': '128/69'",
+        "label": "supported"
+      },
+      {
+        "claim": "The heart rate was 70.",
+        "evidence": "'heart_rate': 70",
+        "label": "supported"
+      },
+      {
+        "claim": "The heart rate was measured in bpm.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The temperature was 37.20.",
+        "evidence": "'temperature': Decimal('37.20')",
+        "label": "supported"
+      },
+      {
+        "claim": "The temperature was measured in \u00b0C.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The oxygen saturation was 97.80.",
+        "evidence": "'oxygen_saturation': Decimal('97.80')",
+        "label": "supported"
+      },
+      {
+        "claim": "The oxygen saturation was measured as a percentage.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The BMI was 21.53.",
+        "evidence": "'bmi': Decimal('21.53')",
+        "label": "supported"
+      },
+      {
+        "claim": "A CBC-WBC lab result was recorded on April 13, 2026.",
+        "evidence": "'test_name': 'CBC - WBC' ... 'date': '2026-04-13T10:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC result was 6.8.",
+        "evidence": "'result': '6.8'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC result was measured in x10^9/L.",
+        "evidence": "'unit': 'x10^9/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC reference range was 4.0-11.0.",
+        "evidence": "'reference_range': '4.0-11.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC result of 6.8 x10^9/L was within the normal reference range of 4.0-11.0.",
+        "evidence": "'result': '6.8', 'unit': 'x10^9/L', 'reference_range': '4.0-11.0', 'status': 'normal'",
+        "label": "supported"
+      }
+    ]
+  }
+}

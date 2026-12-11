@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no known allergies",
+        "status": "mentioned",
+        "where": "\u201cThe patient has no known allergies\u201d"
+      },
+      {
+        "finding": "no chronic conditions",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "no active medications",
+        "status": "mentioned",
+        "where": "\u201cThe patient has no known allergies and no active medications\u201d"
+      },
+      {
+        "finding": "WBC 6.2 x10^9/L, within reference range 4.0-11.0",
+        "status": "mentioned",
+        "where": "\u201cA previous CBC-WBC count of 6.2 x10^9/L was within the normal reference range.\u201d"
+      }
+    ]
+  }
+}

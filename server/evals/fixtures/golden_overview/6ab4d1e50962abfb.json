@@ -1,17 +1,17 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "Blood pressure 182/104 is severely elevated (hypertensive urgency range).",
-      "Spirometry FEV1/FVC ratio 0.58 is below the reference range of >0.70."
+      "Blood pressure 182/104 is significantly elevated and requires immediate clinical attention.",
+      "Documented allergy to Sulfa."
     ],
-    "overview": "The patient is a 56-year-old male with COPD and hypertension, currently managed with Lisinopril, Tiotropium, and a Salbutamol inhaler. The patient has a documented allergy to Sulfa. During the most recent visit, the patient reported no headache, chest pain, or visual changes. However, the current blood pressure of 182/104 is significantly elevated. Previous spirometry testing showed an FEV1/FVC ratio of 0.58, which is below the reference range of >0.70, indicating obstructive lung disease.",
+    "overview": "The patient is a 56-year-old male with chronic conditions of COPD and hypertension, and a documented allergy to Sulfa. During the most recent checkup on 2026-12-11, the patient's blood pressure was 182/104, which is elevated. Previous notes indicated hypertension was stable, but the current reading suggests otherwise. The patient's COPD is managed with Tiotropium and Salbutamol, though a previous Spirometry FEV1/FVC ratio of 0.58 is below the reference range of >0.70. The patient reports no headache, chest pain, or visual changes.",
     "suggested_questions": [
       "Are you experiencing any dizziness, shortness of breath, or palpitations today?",
-      "Have you been strictly adhering to your prescribed Lisinopril dosage?",
-      "How frequently are you currently using your Salbutamol rescue inhaler?",
-      "Can you describe your typical daily sodium intake?"
+      "Have you been strictly adhering to your prescribed Lisinopril regimen?",
+      "Have you noticed any increase in your daily sodium intake recently?",
+      "How frequently are you currently using your Salbutamol rescue inhaler?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "P1J1eLWN"
+  "patient_serial": "PPVbVdSE"
 }

@@ -5,12 +5,12 @@
       {
         "finding": "CKD stage 3",
         "status": "mentioned",
-        "where": "The patient has CKD stage 3"
+        "where": "\u201cThe patient has CKD stage 3\u201d"
       },
       {
         "finding": "hypertension",
         "status": "mentioned",
-        "where": "and hypertension"
+        "where": "\u201cand hypertension.\u201d"
       }
     ]
   }

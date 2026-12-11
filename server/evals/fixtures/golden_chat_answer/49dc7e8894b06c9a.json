@@ -1,5 +1,5 @@
 {
-  "answer": "Yes, the patient reported a bleeding concern on March 9, 2026, when they called to report two days of black tarry stools while on warfarin. The patient was advised to come in for a same-day evaluation and an INR check, and was instructed to hold that night's warfarin dose pending the results. They were also advised to go to the emergency department if they experienced lightheadedness or shortness of breath. On other occasions (November 13, 2024, and September 23, 2026), the patient specifically denied bleeding or bruising symptoms.",
+  "answer": "Yes, the patient has reported bleeding concerns while on warfarin. On March 9, 2026, the patient called to report two days of black tarry stools. The patient was advised to have a same-day evaluation and an INR check, and was instructed to hold that night's warfarin dose pending the results. They were also advised to go to the emergency department if they experienced lightheadedness or shortness of breath. In other encounters (November 21, 2024, and October 1, 2026), the patient specifically denied bleeding or bruising symptoms.",
   "chart_data": null,
   "tool_calls": [
     {

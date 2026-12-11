@@ -1,0 +1,107 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 49 years old.",
+        "evidence": "DEMOGRAPHICS: 49yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 49yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of gout.",
+        "evidence": "CHRONIC CONDITIONS: ['Gout']",
+        "label": "supported"
+      },
+      {
+        "claim": "Allopurinol is a current medication.",
+        "evidence": "ACTIVE MEDICATIONS: - Allopurinol: 300mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The Allopurinol dose is 300 mg.",
+        "evidence": "ACTIVE MEDICATIONS: - Allopurinol: 300mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Allopurinol is taken once daily.",
+        "evidence": "ACTIVE MEDICATIONS: - Allopurinol: 300mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent follow-up was on October 29, 2026.",
+        "evidence": "LAST VISIT: {'date': '2026-10-29T10:00:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The October 29, 2026 visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported that the previous toe pain had resolved.",
+        "evidence": "Subjective: toe pain from the flare has fully resolved",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no tenderness on examination.",
+        "evidence": "Objective: right first MTP joint no longer tender",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no swelling on examination.",
+        "evidence": "Objective: right first MTP joint no longer tender, no erythema or swelling.",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent uric acid result was 8.9 mg/dL.",
+        "evidence": "'test_name': 'Uric Acid', 'result': '8.9', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The uric acid reference range was 3.4\u20137.0 mg/dL.",
+        "evidence": "'reference_range': '3.4-7.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The uric acid result of 8.9 mg/dL is above the reference range of 3.4\u20137.0 mg/dL.",
+        "evidence": "'result': '8.9', 'unit': 'mg/dL', 'reference_range': '3.4-7.0', 'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure was 133/70.",
+        "evidence": "'blood_pressure': '133/70'",
+        "label": "supported"
+      },
+      {
+        "claim": "The heart rate was 78 bpm.",
+        "evidence": "'heart_rate': 78",
+        "label": "supported"
+      },
+      {
+        "claim": "The temperature was 36.50\u00b0C.",
+        "evidence": "'temperature': Decimal('36.50')",
+        "label": "supported"
+      },
+      {
+        "claim": "The oxygen saturation was 98.10%.",
+        "evidence": "'oxygen_saturation': Decimal('98.10')",
+        "label": "supported"
+      },
+      {
+        "claim": "The BMI was 27.13.",
+        "evidence": "'bmi': Decimal('27.13')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known drug allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      }
+    ]
+  }
+}

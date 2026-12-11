@@ -3,19 +3,19 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient has no chronic conditions.",
-        "evidence": "none",
-        "label": "unsupported"
+        "claim": "Patient has no chronic conditions.",
+        "evidence": "No chronic conditions",
+        "label": "supported"
       },
       {
-        "claim": "The patient's cholesterol is within normal limits.",
-        "evidence": "none",
-        "label": "unsupported"
+        "claim": "Patient's cholesterol is within normal limits.",
+        "evidence": "Cholesterol and blood pressure within normal limits",
+        "label": "supported"
       },
       {
-        "claim": "The patient's blood pressure is within normal limits.",
-        "evidence": "none",
-        "label": "unsupported"
+        "claim": "Patient's blood pressure is within normal limits.",
+        "evidence": "Cholesterol and blood pressure within normal limits",
+        "label": "supported"
       }
     ]
   }

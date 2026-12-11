@@ -3,33 +3,28 @@
   "verdict": {
     "claims": [
       {
-        "claim": "Fasting glucose is persistently above target on most mornings.",
+        "claim": "Persistent morning fasting hyperglycemia",
         "evidence": "Fasting glucose still running above target most mornings",
         "label": "supported"
       },
       {
-        "claim": "Point-of-care glucose was elevated at today's visit.",
+        "claim": "Point-of-care glucose was elevated at today's visit",
         "evidence": "Point-of-care glucose elevated at today's visit.",
         "label": "supported"
       },
       {
-        "claim": "The patient denies overnight hypoglycemia.",
-        "evidence": "no overnight hypoglycemia reported",
+        "claim": "The patient denies overnight hypoglycemia",
+        "evidence": "no overnight hypoglycemia reported.",
         "label": "supported"
       },
       {
-        "claim": "Fasting glucose is uncontrolled.",
+        "claim": "Fasting glucose is uncontrolled",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "The insulin dose is being increased per sliding scale.",
-        "evidence": "Increasing the insulin dose per sliding scale",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient should return for follow-up in 4 weeks.",
-        "evidence": "follow up in 4 weeks",
+        "claim": "Follow-up is in 4 weeks",
+        "evidence": "follow up in 4 weeks.",
         "label": "supported"
       }
     ]

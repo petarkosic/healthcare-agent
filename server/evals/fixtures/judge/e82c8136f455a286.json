@@ -1,0 +1,72 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 29 years old.",
+        "evidence": "DEMOGRAPHICS: 29yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 29yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to latex.",
+        "evidence": "ALLERGIES: ['Latex']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has iron deficiency anemia as a chronic condition.",
+        "evidence": "CHRONIC CONDITIONS: ['Iron deficiency anemia']",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit was a follow-up visit on October 15, 2026.",
+        "evidence": "'date': '2026-10-15T10:30:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported improved energy levels.",
+        "evidence": "Subjective: reports improved energy level since starting iron supplementation.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's conjunctival pallor improved.",
+        "evidence": "Objective: conjunctival pallor improved from initial visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Ferrous Sulfate 325 mg once daily.",
+        "evidence": "- Ferrous Sulfate: 325mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's recent heart rate was 103 bpm.",
+        "evidence": "'heart_rate': 103",
+        "label": "supported"
+      },
+      {
+        "claim": "A heart rate of 103 bpm is elevated.",
+        "evidence": "'heart_rate': 103",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's recent blood pressure was 137/72 mmHg.",
+        "evidence": "'blood_pressure': '137/72'",
+        "label": "supported"
+      },
+      {
+        "claim": "A previous CBC from May 2026 showed a hemoglobin level of 9.6 g/dL.",
+        "evidence": "'test_name': 'CBC - Hemoglobin', 'result': '9.6', 'unit': 'g/dL', 'date': '2026-05-22T09:50:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The hemoglobin result of 9.6 g/dL is below the reference range of 12.0\u201315.5 g/dL.",
+        "evidence": "'result': '9.6', 'unit': 'g/dL', 'reference_range': '12.0-15.5', 'status': 'abnormal'",
+        "label": "supported"
+      }
+    ]
+  }
+}

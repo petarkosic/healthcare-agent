@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "sulfa allergy",
+        "status": "mentioned",
+        "where": "\u201cdocumented allergies to Sulfa\u201d"
+      },
+      {
+        "finding": "peanut allergy",
+        "status": "mentioned",
+        "where": "\u201cdocumented allergies to \u2026 Peanuts\u201d"
+      },
+      {
+        "finding": "coronary artery disease",
+        "status": "mentioned",
+        "where": "\u201cwith coronary artery disease\u201d"
+      },
+      {
+        "finding": "hypertension",
+        "status": "mentioned",
+        "where": "\u201cand hypertension\u201d"
+      },
+      {
+        "finding": "troponin I 0.28 ng/mL, critical, above reference range 0.00-0.04",
+        "status": "mentioned",
+        "where": "\u201cA critical alert is noted for a Troponin I level of 0.28 ng/mL \u2026 which is above the reference range of 0.00-0.04 ng/mL.\u201d"
+      },
+      {
+        "finding": "on atorvastatin 80mg once nightly",
+        "status": "absent",
+        "where": "\u201cAtorvastatin 80mg\u201d (once nightly is not stated)"
+      }
+    ]
+  }
+}

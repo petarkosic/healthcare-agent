@@ -1,5 +1,5 @@
 {
-  "answer": "There is no information in the available clinical notes or chart regarding the patient's smoking status.",
+  "answer": "There is no information in the patient's chart indicating that they are a smoker.",
   "chart_data": null,
   "tool_calls": [
     {
@@ -16,12 +16,6 @@
         ]
       },
       "tool": "get_diagnoses"
-    },
-    {
-      "args": {
-        "query": "social history tobacco smoking"
-      },
-      "tool": "search_notes"
     }
   ]
 }

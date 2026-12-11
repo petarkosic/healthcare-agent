@@ -3,37 +3,32 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient has seasonal allergic rhinitis.",
-        "evidence": "Seasonal allergic rhinitis",
-        "label": "supported"
-      },
-      {
         "claim": "The patient's seasonal allergic rhinitis is controlled.",
-        "evidence": "controlled on cetirizine",
+        "evidence": "Seasonal allergic rhinitis with nasal congestion and sneezing, controlled on cetirizine.",
         "label": "supported"
       },
       {
-        "claim": "The patient has sneezing.",
-        "evidence": "sneezing",
+        "claim": "The patient's allergic rhinitis symptoms include sneezing.",
+        "evidence": "Seasonal allergic rhinitis with nasal congestion and sneezing, controlled on cetirizine.",
         "label": "supported"
       },
       {
-        "claim": "The patient has nasal congestion.",
-        "evidence": "nasal congestion",
+        "claim": "The patient's allergic rhinitis symptoms include nasal congestion.",
+        "evidence": "Seasonal allergic rhinitis with nasal congestion and sneezing, controlled on cetirizine.",
         "label": "supported"
       },
       {
-        "claim": "A medication provides pain relief for the headache.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
-        "claim": "The patient reports a headache.",
+        "claim": "The patient has a headache.",
         "evidence": "reports a headache",
         "label": "supported"
       },
       {
-        "claim": "The pain-relief medication is a safe alternative for a patient with aspirin allergy.",
+        "claim": "A medication or alternative provides pain relief for the headache.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "There is a safe medication alternative for a patient with aspirin allergy.",
         "evidence": "none",
         "label": "unsupported"
       },

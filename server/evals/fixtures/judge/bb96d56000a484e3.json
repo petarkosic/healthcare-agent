@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "penicillin allergy",
+        "status": "mentioned",
+        "where": "\u201ca documented allergy to Penicillin\u201d"
+      },
+      {
+        "finding": "hypertension",
+        "status": "mentioned",
+        "where": "\u201ca chronic history of hypertension\u201d"
+      },
+      {
+        "finding": "on lisinopril 10mg once daily",
+        "status": "mentioned",
+        "where": "\u201cmanaged with Lisinopril 10mg \u2026 daily\u201d"
+      },
+      {
+        "finding": "on amlodipine 5mg once daily",
+        "status": "mentioned",
+        "where": "\u201cmanaged with \u2026 Amlodipine 5mg daily\u201d"
+      },
+      {
+        "finding": "LDL cholesterol 152 mg/dL, above reference <100",
+        "status": "mentioned",
+        "where": "\u201can LDL of 152 mg/dL, which is above the reference range of <100 mg/dL\u201d"
+      }
+    ]
+  }
+}

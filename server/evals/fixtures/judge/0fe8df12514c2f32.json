@@ -19,7 +19,7 @@
       },
       {
         "claim": "The patient is being admitted.",
-        "evidence": "Admit for obs.",
+        "evidence": "Admit for obs",
         "label": "supported"
       }
     ]

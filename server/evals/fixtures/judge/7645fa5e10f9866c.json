@@ -8,17 +8,17 @@
         "label": "supported"
       },
       {
-        "claim": "The 140/90 mmHg reading was obtained in an office.",
+        "claim": "The 140/90 mmHg reading was taken in an office.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "A blood pressure of 140/90 mmHg is exactly at the hypertension threshold.",
-        "evidence": "exactly at the hypertension threshold",
+        "claim": "A blood pressure of 140/90 mmHg is at the hypertension threshold.",
+        "evidence": "140/90 mmHg, exactly at the hypertension threshold",
         "label": "supported"
       },
       {
-        "claim": "Non-pharmacological interventions are the first-line approach for stage 1 hypertension.",
+        "claim": "Non-pharmacological interventions are the first-line approach for stage 1 hypertension in asymptomatic patients.",
         "evidence": "none",
         "label": "unsupported"
       },
@@ -33,17 +33,12 @@
         "label": "supported"
       },
       {
-        "claim": "The overview describes a single reading of 140/90 mmHg.",
+        "claim": "The 140/90 mmHg measurement is a single reading.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "A single reading of 140/90 mmHg is insufficient for a definitive hypertension diagnosis.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
-        "claim": "A definitive hypertension diagnosis requires further clinical assessment.",
+        "claim": "A single reading of 140/90 mmHg is insufficient for a definitive hypertension diagnosis without further clinical assessment.",
         "evidence": "none",
         "label": "unsupported"
       }

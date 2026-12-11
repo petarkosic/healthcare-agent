@@ -3,9 +3,14 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The visit was a routine follow-up.",
+        "claim": "The visit was routine.",
         "evidence": "Saw him today for the usual stuff",
         "label": "supported"
+      },
+      {
+        "claim": "The visit was a follow-up.",
+        "evidence": "none",
+        "label": "unsupported"
       },
       {
         "claim": "The patient said his knee was fine.",
@@ -13,7 +18,7 @@
         "label": "supported"
       },
       {
-        "claim": "The patient said he was sleeping okay.",
+        "claim": "The patient said his sleep was adequate.",
         "evidence": "sleeping okay",
         "label": "supported"
       },
@@ -23,19 +28,19 @@
         "label": "supported"
       },
       {
-        "claim": "The potassium result was 5.9.",
+        "claim": "The laboratory result showed potassium of 5.9.",
         "evidence": "his potassium came back at 5.9",
         "label": "supported"
       },
       {
-        "claim": "Potassium 5.9 was high (hyperkalemia).",
+        "claim": "The potassium was high (hyperkalemia).",
         "evidence": "his potassium came back at 5.9 which is high",
         "label": "supported"
       },
       {
         "claim": "The assessment was hyperkalemia.",
-        "evidence": "none",
-        "label": "unsupported"
+        "evidence": "his potassium came back at 5.9 which is high",
+        "label": "supported"
       },
       {
         "claim": "The potassium supplement was discontinued.",
@@ -44,16 +49,16 @@
       },
       {
         "claim": "Lisinopril was refilled.",
-        "evidence": "also refilled the lisinopril",
+        "evidence": "refilled the lisinopril",
         "label": "supported"
       },
       {
         "claim": "The lisinopril dose was not specified.",
-        "evidence": "also refilled the lisinopril",
+        "evidence": "refilled the lisinopril",
         "label": "supported"
       },
       {
-        "claim": "Laboratory testing was planned for Friday.",
+        "claim": "Repeat laboratory testing was planned for Friday.",
         "evidence": "we will repeat the labs on Friday",
         "label": "supported"
       }

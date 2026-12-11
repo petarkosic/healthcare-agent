@@ -1,16 +1,16 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "Previous uric acid level of 8.9 mg/dL is above the reference range of 3.4-7.0 mg/dL."
+      "Uric acid level of 8.9 mg/dL is above the reference range of 3.4-7.0 mg/dL."
     ],
-    "overview": "The patient is a 49-year-old male with a history of gout, currently managed with Allopurinol 300mg daily. During the October 15, 2026 follow-up, the patient reported complete resolution of toe pain and denied new joint symptoms. Physical examination showed no tenderness, erythema, or swelling in the right first MTP joint. Vitals are within normal limits, including blood pressure 118/79, heart rate 67 bpm, temperature 37.30\u00b0C, and oxygen saturation 96.10%. A previous uric acid level of 8.9 mg/dL (reference range 3.4-7.0 mg/dL) was abnormal. The patient has no known allergies.",
+    "overview": "The patient is a 49-year-old male with a history of gout, currently managed with Allopurinol 300mg daily. At the most recent follow-up on October 29, 2026, the patient reported that previous toe pain had resolved, and physical examination showed no tenderness or swelling in the right first MTP joint. The patient's most recent uric acid level of 8.9 mg/dL (reference range 3.4-7.0 mg/dL) is above the reference range. Current vitals include a blood pressure of 133/70, heart rate of 78 bpm, temperature of 36.50\u00b0C, oxygen saturation of 98.10%, and a BMI of 27.13. The patient has no known drug allergies.",
     "suggested_questions": [
-      "Have you experienced any new joint pain or stiffness since your last visit?",
-      "Are you experiencing any side effects from the Allopurinol?",
-      "Have you been able to consistently avoid known dietary triggers for your gout?",
-      "Are you taking your Allopurinol exactly as prescribed every day?"
+      "Have you experienced any new joint pain or stiffness since starting your medication?",
+      "Are you consistently taking your Allopurinol 300mg dose every day?",
+      "Have you noticed any specific dietary triggers that seem to worsen your symptoms?",
+      "Are you experiencing any side effects from the Allopurinol?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "PVxHdJeZ"
+  "patient_serial": "PKyursAW"
 }

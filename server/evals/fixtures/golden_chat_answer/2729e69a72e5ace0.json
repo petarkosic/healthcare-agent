@@ -1,5 +1,5 @@
 {
-  "answer": "According to the most recent note from September 27, 2026, the patient is recovering from a recent catheterization and has been referred to cardiac rehab. There is no mention of clearance for sports in this latest note. Previously, on March 16, 2026, the patient was cleared for light recreational activity (specifically doubles tennis), but this was prior to the more recent cardiac event in April 2026 and the subsequent catheterization in September 2026.",
+  "answer": "The patient's most recent clinical note from October 5, 2026, indicates they are recovering from a recent catheterization and have been referred to cardiac rehab. There is no mention of clearance for sports in this note. While a note from March 16, 2026, cleared the patient for light recreational tennis (doubles only) following a supervised treadmill session, the patient subsequently experienced an acute chest pain event in May 2026, which required a catheterization in October 2026. Given the recent cardiac event and procedure, the patient should consult their cardiologist regarding their current activity status.",
   "chart_data": null,
   "tool_calls": [
     {

@@ -1,0 +1,82 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 35 years old.",
+        "evidence": "DEMOGRAPHICS: 35yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 35yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hyperthyroidism.",
+        "evidence": "CHRONIC CONDITIONS: ['Hyperthyroidism']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently taking Methimazole 10 mg once daily.",
+        "evidence": "ACTIVE MEDICATIONS: - Methimazole: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up visit was on October 31, 2026.",
+        "evidence": "'date': '2026-10-31T10:00:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported improved heat tolerance.",
+        "evidence": "Subjective: reports improved heat tolerance and fewer palpitations since starting methimazole.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported fewer palpitations.",
+        "evidence": "Subjective: reports improved heat tolerance and fewer palpitations since starting methimazole.",
+        "label": "supported"
+      },
+      {
+        "claim": "The reports of improved heat tolerance and fewer palpitations occurred during the October 31, 2026 follow-up.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The clinical assessment indicates that the condition is responding to treatment.",
+        "evidence": "Assessment: hyperthyroidism, confirmed on labs, responding to methimazole.",
+        "label": "supported"
+      },
+      {
+        "claim": "The recent lab result was dated June 15, 2026.",
+        "evidence": "'date': '2026-06-15T11:45:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The lab test was TSH, with a result of 0.02 mIU/L.",
+        "evidence": "'test_name': 'TSH', 'result': '0.02', 'unit': 'mIU/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "TSH 0.02 mIU/L is below the reference range of 0.4\u20134.0 mIU/L.",
+        "evidence": "'result': '0.02', 'unit': 'mIU/L', 'reference_range': '0.4-4.0'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current heart rate is 116 bpm.",
+        "evidence": "'heart_rate': 116",
+        "label": "supported"
+      },
+      {
+        "claim": "A heart rate of 116 bpm is elevated.",
+        "evidence": "'heart_rate': 116",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure is 131/77 mmHg.",
+        "evidence": "'blood_pressure': '131/77'",
+        "label": "supported"
+      }
+    ]
+  }
+}

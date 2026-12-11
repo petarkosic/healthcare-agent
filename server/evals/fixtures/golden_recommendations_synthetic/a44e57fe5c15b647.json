@@ -18,10 +18,10 @@
     {
       "follow_up": {
         "offset_days": 7,
-        "reason": "Assess resolution of pain and ensure no new symptoms have developed from the fall."
+        "reason": "Assess resolution of pain and ensure no new symptoms have developed post-fall."
       },
       "priority": "high",
-      "reason": "The patient reports pain following a fall; a physical assessment is necessary to rule out fractures or significant injury.",
+      "reason": "The patient reports pain following a fall; a physical assessment is necessary to rule out fractures or occult injuries.",
       "recommendation": "Schedule an evaluation for the minor fall"
     }
   ]

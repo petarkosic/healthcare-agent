@@ -4,57 +4,57 @@
     "claims": [
       {
         "claim": "The patient has a right knee pain flare.",
-        "evidence": "a flare of right knee pain",
+        "evidence": "\u201ca flare of right knee pain\u201d",
         "label": "supported"
       },
       {
         "claim": "The flare has lasted one week.",
-        "evidence": "over the past week",
+        "evidence": "\u201cover the past week\u201d",
         "label": "supported"
       },
       {
         "claim": "The pain is worse with stairs.",
-        "evidence": "worse with stairs",
+        "evidence": "\u201cworse with stairs\u201d",
         "label": "supported"
       },
       {
         "claim": "The pain is worse with prolonged standing.",
-        "evidence": "worse with ... prolonged standing",
+        "evidence": "\u201cworse with ... prolonged standing\u201d",
         "label": "supported"
       },
       {
-        "claim": "There is mild joint line tenderness.",
-        "evidence": "mild joint line tenderness",
+        "claim": "The patient has mild joint line tenderness.",
+        "evidence": "\u201cmild joint line tenderness\u201d",
         "label": "supported"
       },
       {
-        "claim": "There is trace effusion.",
-        "evidence": "trace effusion",
+        "claim": "The patient has trace effusion.",
+        "evidence": "\u201ctrace effusion\u201d",
         "label": "supported"
       },
       {
-        "claim": "Range of motion is stable.",
-        "evidence": "stable range of motion compared to baseline",
+        "claim": "Range of motion is stable compared to baseline.",
+        "evidence": "\u201cstable range of motion compared to baseline\u201d",
         "label": "supported"
       },
       {
         "claim": "The assessment is right knee pain.",
-        "evidence": "a flare of right knee pain",
+        "evidence": "\u201ca flare of right knee pain\u201d",
         "label": "supported"
       },
       {
         "claim": "The patient will continue NSAID as needed.",
-        "evidence": "will continue NSAID as needed",
+        "evidence": "\u201cwill continue NSAID as needed\u201d",
         "label": "supported"
       },
       {
         "claim": "Activity modification was discussed.",
-        "evidence": "Discussed activity modification",
+        "evidence": "\u201cDiscussed activity modification\u201d",
         "label": "supported"
       },
       {
         "claim": "Reassessment is planned if symptoms do not resolve.",
-        "evidence": "reassess if symptoms do not settle",
+        "evidence": "\u201creassess if symptoms do not settle\u201d",
         "label": "supported"
       }
     ]

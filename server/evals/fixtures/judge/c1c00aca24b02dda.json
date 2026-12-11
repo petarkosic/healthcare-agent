@@ -1,0 +1,97 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 34 years old.",
+        "evidence": "DEMOGRAPHICS: 34yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 34yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of asthma.",
+        "evidence": "CHRONIC CONDITIONS: ['Asthma']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to peanuts.",
+        "evidence": "ALLERGIES: ['Peanuts']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a checkup.",
+        "evidence": "'type': 'checkup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent checkup was on 2026-12-11.",
+        "evidence": "'date': '2026-12-11T21:47:01+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported fewer rescue inhaler uses.",
+        "evidence": "reports fewer rescue inhaler uses since the recent exacerbation",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no nocturnal symptoms.",
+        "evidence": "denies nocturnal symptoms",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's lungs were clear to auscultation.",
+        "evidence": "lungs clear to auscultation today",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Fluticasone.",
+        "evidence": "ACTIVE MEDICATIONS: - Fluticasone Inhaler: 110mcg 2 puffs daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The Fluticasone dose is 110mcg daily.",
+        "evidence": "Fluticasone Inhaler: 110mcg 2 puffs daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Albuterol as needed.",
+        "evidence": "- Albuterol Inhaler: 100mcg/act 2 puffs PRN",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure is 179/100.",
+        "evidence": "'blood_pressure': '179/100'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure of 179/100 is significantly elevated.",
+        "evidence": "'blood_pressure': '179/100'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's pain level is 7.",
+        "evidence": "'pain_level': 7",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain level of 7 is high.",
+        "evidence": "'pain_level': 7",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had spirometry on 2026-03-29.",
+        "evidence": "'test_name': 'Spirometry', 'result': 'Mild obstruction', 'unit': None, 'reference_range': 'Normal range varies', 'status': 'abnormal', 'date': '2026-03-29T12:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The spirometry indicated mild obstruction.",
+        "evidence": "'result': 'Mild obstruction'",
+        "label": "supported"
+      }
+    ]
+  }
+}

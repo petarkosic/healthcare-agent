@@ -13,7 +13,7 @@
         "label": "supported"
       },
       {
-        "claim": "The reported symptoms are concerning for a urinary tract infection.",
+        "claim": "The dysuria and urinary frequency are concerning for a urinary tract infection.",
         "evidence": "none",
         "label": "unsupported"
       },
@@ -28,7 +28,7 @@
         "label": "unsupported"
       },
       {
-        "claim": "Hydroxychloroquine is used to prevent flares.",
+        "claim": "Hydroxychloroquine is used to prevent lupus flares.",
         "evidence": "none",
         "label": "unsupported"
       },
@@ -38,17 +38,17 @@
         "label": "unsupported"
       },
       {
-        "claim": "The patient had a recent lupus flare.",
+        "claim": "The patient had a recent lupus flare treated with a prednisone taper.",
         "evidence": "Lupus on hydroxychloroquine with a recent flare treated with a prednisone taper.",
         "label": "supported"
       },
       {
-        "claim": "Abrupt prednisone cessation can lead to adrenal insufficiency.",
+        "claim": "Abrupt cessation of prednisone can lead to adrenal insufficiency.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "Abrupt prednisone cessation can lead to rebound disease activity.",
+        "claim": "Abrupt cessation of prednisone can lead to rebound disease activity.",
         "evidence": "none",
         "label": "unsupported"
       }

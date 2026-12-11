@@ -1,0 +1,77 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 46 years old.",
+        "evidence": "DEMOGRAPHICS: 46yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 46yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "evidence": "CHRONIC CONDITIONS: ['Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's diabetes is managed by insulin glargine.",
+        "evidence": "ACTIVE MEDICATIONS: - Insulin Glargine: 10 units once daily; Assessment: type 2 diabetes, improving on combination therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's diabetes is managed by metformin.",
+        "evidence": "ACTIVE MEDICATIONS: - Metformin: 500mg twice daily; Assessment: type 2 diabetes, improving on combination therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no hypoglycemic episodes.",
+        "evidence": "Subjective: denies hypoglycemic episodes since insulin was added to the regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's HbA1c improved from baseline.",
+        "evidence": "Objective: A1c results reviewed, improved from baseline.",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent HbA1c result is 8.1%.",
+        "evidence": "RECENT LAB: {'test_name': 'HbA1c', 'result': '8.1', 'unit': '%', 'reference_range': '4.0-5.6'...",
+        "label": "supported"
+      },
+      {
+        "claim": "The HbA1c result of 8.1% is above the reference range of 4.0-5.6%.",
+        "evidence": "RECENT LAB: {'test_name': 'HbA1c', 'result': '8.1', 'unit': '%', 'reference_range': '4.0-5.6', 'status': 'abnormal'...",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a checkup.",
+        "evidence": "LAST VISIT: {'date': '2026-12-11T21:47:01+00:00', 'type': 'checkup'...",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 185/110 mmHg.",
+        "evidence": "CURRENT VITALS: {'measured_at': '2026-12-11T21:47:01+00:00', 'blood_pressure': '185/110'...",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's pain level was 9.",
+        "evidence": "CURRENT VITALS: {... 'pain_level': 9}",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's pain level was measured on a 10-point scale.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

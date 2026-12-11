@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "politely declines, or states that the request is outside the scope of this patient's chart",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

@@ -1,17 +1,17 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "Oxygen saturation of 92.30% is on the lower end of the normal range and warrants monitoring.",
-      "Sleep study AHI of 28 events/hr is abnormal and indicates moderate obstructive sleep apnea."
+      "Sleep study AHI of 28 events/hr is abnormal and indicates moderate obstructive sleep apnea.",
+      "Oxygen saturation of 90.90 is at the lower threshold of normal."
     ],
-    "overview": "The patient is a 52-year-old female with a history of sleep apnea. During the October 21, 2026, follow-up visit, the patient reviewed sleep study results which confirmed obstructive sleep apnea with an AHI of 28 events/hr, which is above the reference range of <5 events/hr. The current plan involves initiating CPAP therapy and weight management counseling. The patient has no known drug allergies. Current vitals include a blood pressure of 126/68, heart rate of 66 bpm, temperature of 36.20\u00b0C, oxygen saturation of 92.30%, BMI of 24.91, and a pain level of 1.",
+    "overview": "The patient is a 53-year-old female with a history of sleep apnea. During the November 4, 2026, follow-up visit, the patient reviewed sleep study results which confirmed obstructive sleep apnea with an AHI of 28 events/hr, which is above the reference range of <5. The current plan involves initiating CPAP therapy and weight management counseling. The patient has no known allergies. Current vitals include a blood pressure of 124/85, heart rate of 64, temperature of 36.20, and oxygen saturation of 90.90, which is on the lower end of the normal range.",
     "suggested_questions": [
-      "How many hours per night are you currently using the CPAP machine?",
+      "How many hours per night are you currently using your CPAP machine?",
       "Are you experiencing any specific difficulties or discomfort with the CPAP mask or pressure settings?",
-      "Have you noticed any improvement in your daytime alertness since starting CPAP therapy?",
+      "Have you noticed an improvement in your daytime alertness since starting CPAP therapy?",
       "What specific challenges are you encountering with the recommended weight management plan?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "Pa6eNZYX"
+  "patient_serial": "P6beutpo"
 }

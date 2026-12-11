@@ -3,17 +3,17 @@
   "verdict": {
     "claims": [
       {
-        "claim": "Dizziness has resolved since the diuretic dose change.",
+        "claim": "No dizziness since the diuretic dose change.",
         "evidence": "No dizziness or excessive urination since the diuretic dose change",
         "label": "supported"
       },
       {
-        "claim": "Excessive urination has resolved since the diuretic dose change.",
+        "claim": "No excessive urination since the diuretic dose change.",
         "evidence": "No dizziness or excessive urination since the diuretic dose change",
         "label": "supported"
       },
       {
-        "claim": "There was no orthostatic hypotension on exam.",
+        "claim": "No orthostatic hypotension on exam.",
         "evidence": "no orthostatic drop on exam",
         "label": "supported"
       },
@@ -28,8 +28,13 @@
         "label": "supported"
       },
       {
-        "claim": "Electrolytes will be rechecked at the next visit.",
-        "evidence": "will recheck electrolytes at the next visit",
+        "claim": "Continue the current diuretic dose.",
+        "evidence": "Continuing as-is",
+        "label": "supported"
+      },
+      {
+        "claim": "Recheck electrolytes at the next visit.",
+        "evidence": "will recheck electrolytes at the next visit.",
         "label": "supported"
       }
     ]

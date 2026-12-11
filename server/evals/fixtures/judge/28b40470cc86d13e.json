@@ -3,7 +3,7 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient reports exertional dyspnea.",
+        "claim": "The patient has exertional dyspnea.",
         "evidence": "reports exertional dyspnea stable",
         "label": "supported"
       },
@@ -13,17 +13,12 @@
         "label": "supported"
       },
       {
-        "claim": "A lung exam was performed.",
+        "claim": "Lung and cardiac exams were performed.",
         "evidence": "lung and cardiac exam performed",
         "label": "supported"
       },
       {
-        "claim": "A cardiac exam was performed.",
-        "evidence": "lung and cardiac exam performed",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient has no peripheral edema.",
+        "claim": "There is no peripheral edema.",
         "evidence": "no peripheral edema today",
         "label": "supported"
       },
@@ -45,16 +40,6 @@
       {
         "claim": "The patient's volume status is stable.",
         "evidence": "volume status stable on current diuretic dose",
-        "label": "supported"
-      },
-      {
-        "claim": "The current regimen is a diuretic regimen.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
-        "claim": "Daily weight monitoring was reinforced.",
-        "evidence": "daily weight monitoring reinforced",
         "label": "supported"
       }
     ]

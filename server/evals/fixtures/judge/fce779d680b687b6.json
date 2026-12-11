@@ -3,7 +3,7 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient has worsening anxiety over the past several weeks.",
+        "claim": "Anxiety has been worsening over the past several weeks.",
         "evidence": "worsening anxiety ... over the past several weeks",
         "label": "supported"
       },
@@ -29,16 +29,16 @@
       },
       {
         "claim": "Sertraline was initiated.",
-        "evidence": "none",
+        "evidence": "Discussed starting sertraline",
         "label": "unsupported"
       },
       {
         "claim": "Sleep hygiene measures were discussed.",
-        "evidence": "Discussed ... basic sleep hygiene measures",
+        "evidence": "discussed ... basic sleep hygiene measures",
         "label": "supported"
       },
       {
-        "claim": "A follow-up by phone is planned in two weeks.",
+        "claim": "A phone follow-up is planned in two weeks.",
         "evidence": "will follow up by phone in two weeks",
         "label": "supported"
       },
@@ -49,7 +49,7 @@
       },
       {
         "claim": "The follow-up will assess response.",
-        "evidence": "to assess ... early response",
+        "evidence": "and early response",
         "label": "supported"
       }
     ]

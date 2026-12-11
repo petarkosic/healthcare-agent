@@ -5,12 +5,12 @@
       {
         "finding": "warfarin 5mg once daily",
         "status": "mentioned",
-        "where": "\u201cOn warfarin 5mg once daily\u201d"
+        "where": "\u201cOn warfarin 5mg once daily with INR 1.4.\u201d"
       },
       {
         "finding": "INR 1.4",
         "status": "mentioned",
-        "where": "\u201cwith INR 1.4\u201d"
+        "where": "\u201cOn warfarin 5mg once daily with INR 1.4.\u201d"
       }
     ]
   }

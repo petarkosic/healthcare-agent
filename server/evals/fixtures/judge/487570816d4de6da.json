@@ -3,28 +3,18 @@
   "verdict": {
     "claims": [
       {
-        "claim": "Rescue inhaler use increased.",
-        "evidence": "reports using rescue inhaler 2-3 times this week, more than usual",
+        "claim": "Rescue inhaler use was 2\u20133 times this week.",
+        "evidence": "reports using rescue inhaler 2-3 times this week",
         "label": "supported"
       },
       {
-        "claim": "The patient used the rescue inhaler 2\u20133 times this week.",
-        "evidence": "reports using rescue inhaler 2-3 times this week",
+        "claim": "Rescue inhaler use was more than usual.",
+        "evidence": "more than usual",
         "label": "supported"
       },
       {
         "claim": "The patient denies nocturnal symptoms.",
         "evidence": "denies nocturnal symptoms",
-        "label": "supported"
-      },
-      {
-        "claim": "There is a mild expiratory wheeze on exam.",
-        "evidence": "mild expiratory wheeze on exam",
-        "label": "supported"
-      },
-      {
-        "claim": "The lungs are otherwise clear.",
-        "evidence": "otherwise clear",
         "label": "supported"
       },
       {
@@ -38,23 +28,18 @@
         "label": "supported"
       },
       {
-        "claim": "There is a mild increase in rescue inhaler use.",
+        "claim": "There was a mild increase in rescue inhaler use.",
         "evidence": "mild increase in rescue use",
         "label": "supported"
       },
       {
-        "claim": "Controller inhaler adherence should be reinforced.",
-        "evidence": "reinforce controller inhaler adherence",
+        "claim": "There was a mild expiratory wheeze on exam.",
+        "evidence": "mild expiratory wheeze on exam",
         "label": "supported"
       },
       {
-        "claim": "Inhaler technique should be reviewed.",
-        "evidence": "review inhaler technique",
-        "label": "supported"
-      },
-      {
-        "claim": "Follow up if rescue inhaler use remains elevated.",
-        "evidence": "follow up if use remains elevated",
+        "claim": "The lungs were otherwise clear.",
+        "evidence": "otherwise clear",
         "label": "supported"
       }
     ]

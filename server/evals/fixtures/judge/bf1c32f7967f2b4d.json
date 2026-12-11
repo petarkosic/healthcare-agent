@@ -1,0 +1,102 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 71 years old.",
+        "evidence": "DEMOGRAPHICS: 71yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 71yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has chronic kidney disease stage 3.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "evidence": "CHRONIC CONDITIONS: ['CKD stage 3', 'Hypertension', 'Type 2 diabetes']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to NSAIDs.",
+        "evidence": "ALLERGIES: ['NSAIDs']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had a follow-up visit on October 3, 2026.",
+        "evidence": "'date': '2026-10-03T09:00:00+00:00', 'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied decreased urine output.",
+        "evidence": "Subjective: denies decreased urine output or swelling since the initial CKD workup.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied swelling.",
+        "evidence": "Subjective: denies decreased urine output or swelling since the initial CKD workup.",
+        "label": "supported"
+      },
+      {
+        "claim": "The denial of decreased urine output and swelling occurred during the October 3, 2026 follow-up visit.",
+        "evidence": "The notes are identified as 'PREVIOUS VISIT NOTES'; no date for those notes is stated.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Physical examination showed no peripheral edema.",
+        "evidence": "Objective: no peripheral edema on exam.",
+        "label": "supported"
+      },
+      {
+        "claim": "The examination showing no peripheral edema occurred during the October 3, 2026 follow-up visit.",
+        "evidence": "The notes are identified as 'PREVIOUS VISIT NOTES'; no date for those notes is stated.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's current medication regimen includes Furosemide.",
+        "evidence": "ACTIVE MEDICATIONS: - Furosemide: 40mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current medication regimen includes Lisinopril.",
+        "evidence": "ACTIVE MEDICATIONS: - Lisinopril: 20mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's current medication regimen includes Insulin Glargine.",
+        "evidence": "ACTIVE MEDICATIONS: - Insulin Glargine: 15 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "A recent potassium result was 5.4 mEq/L.",
+        "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal', 'date': '2026-10-03T09:30:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hyperkalemia.",
+        "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal', 'date': '2026-10-03T09:30:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium reference range is 3.5-5.0 mEq/L.",
+        "evidence": "'reference_range': '3.5-5.0', 'unit': 'mEq/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The potassium result of 5.4 mEq/L is above the reference range.",
+        "evidence": "'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0'",
+        "label": "supported"
+      }
+    ]
+  }
+}

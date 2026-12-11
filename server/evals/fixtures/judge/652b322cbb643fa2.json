@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "DEXA scan results and alendronate review",
+        "status": "mentioned",
+        "where": "\u201cdiscussed the results of the patient's DEXA scan and the initiation of alendronate therapy\u201d"
+      }
+    ]
+  }
+}

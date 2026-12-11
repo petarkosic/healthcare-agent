@@ -3,43 +3,28 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient's TSH is 0.02 mIU/L.",
-        "evidence": "\u201cTSH 0.02 mIU/L\u201d",
+        "claim": "The patient's TSH is 0.02 mIU/L and is suppressed (below the reference range).",
+        "evidence": "\u201cTSH 0.02 mIU/L (reference range 0.4-4.0 mIU/L), below range on methimazole\u201d",
         "label": "supported"
       },
       {
-        "claim": "The patient's TSH is suppressed (below range).",
-        "evidence": "\u201cTSH 0.02 mIU/L (reference range 0.4-4.0 mIU/L), below range\u201d",
-        "label": "supported"
-      },
-      {
-        "claim": "The current medication is not adequately controlling the hyperthyroidism.",
+        "claim": "The current medication is not adequately controlling hyperthyroidism.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "The patient reports palpitations.",
-        "evidence": "\u201cReports palpitations\u201d",
-        "label": "supported"
+        "claim": "Palpitations are a symptomatic manifestation of uncontrolled hyperthyroidism.",
+        "evidence": "\u201cReports palpitations and heat intolerance.\u201d",
+        "label": "unsupported"
       },
       {
-        "claim": "The palpitations are a symptomatic manifestation of hyperthyroidism.",
+        "claim": "Palpitations pose potential cardiac complications.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "The patient's hyperthyroidism is uncontrolled.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
-        "claim": "The current TSH is 0.02 mIU/L.",
-        "evidence": "\u201cTSH 0.02 mIU/L\u201d",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient has biochemical hyperthyroidism.",
-        "evidence": "none",
+        "claim": "A current TSH of 0.02 mIU/L confirms biochemical hyperthyroidism.",
+        "evidence": "\u201cHyperthyroidism with TSH 0.02 mIU/L (reference range 0.4-4.0 mIU/L), below range on methimazole.\u201d",
         "label": "unsupported"
       }
     ]

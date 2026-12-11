@@ -8,18 +8,13 @@
         "label": "supported"
       },
       {
-        "claim": "There is a good response to treatment.",
+        "claim": "There has been a good response to treatment.",
         "evidence": "Good response so far.",
         "label": "supported"
       },
       {
-        "claim": "The current dose is being continued.",
-        "evidence": "Continuing current dose",
-        "label": "supported"
-      },
-      {
-        "claim": "The medication is sertraline.",
-        "evidence": "since starting sertraline",
+        "claim": "The current dose of sertraline is being continued.",
+        "evidence": "Symptoms better controlled since starting sertraline ... Continuing current dose",
         "label": "supported"
       },
       {

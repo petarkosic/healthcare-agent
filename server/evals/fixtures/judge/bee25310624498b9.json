@@ -8,11 +8,6 @@
         "label": "supported"
       },
       {
-        "claim": "The patient has mild back pain.",
-        "evidence": "Current back pain is mild.",
-        "label": "supported"
-      },
-      {
         "claim": "Acetaminophen is a safe alternative for mild back pain.",
         "evidence": "none",
         "label": "unsupported"

@@ -1,0 +1,62 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's current INR is 1.4.",
+        "evidence": "Atrial fibrillation on warfarin with INR 1.4",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has atrial fibrillation.",
+        "evidence": "Atrial fibrillation on warfarin",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR target range is 2.0\u20133.0.",
+        "evidence": "target range 2.0-3.0",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR is subtherapeutic.",
+        "evidence": "INR 1.4 (target range 2.0-3.0), subtherapeutic.",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR increases the patient's stroke risk.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has a history of atrial fibrillation and takes warfarin.",
+        "evidence": "Atrial fibrillation on warfarin",
+        "label": "supported"
+      },
+      {
+        "claim": "NSAIDs should be avoided because they increase bleeding risk for this patient.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient has a documented codeine allergy.",
+        "evidence": "Documented codeine allergy.",
+        "label": "supported"
+      },
+      {
+        "claim": "Codeine is contraindicated for the patient.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient reports pain after a fall.",
+        "evidence": "Reports occasional pain after a minor fall",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient may have a fracture or occult injury that needs to be ruled out.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

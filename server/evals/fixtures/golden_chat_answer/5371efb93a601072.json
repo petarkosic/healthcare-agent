@@ -1,5 +1,5 @@
 {
-  "answer": "The patient is currently prescribed the following medications for heart failure: Carvedilol (12.5mg twice daily, to be taken with food) and Furosemide (80mg twice daily, with instructions to weigh daily).",
+  "answer": "The patient is currently prescribed the following medications for heart failure:\n\n*   **Carvedilol**: 12.5mg, twice daily (take with food).\n*   **Furosemide**: 80mg, twice daily (weigh daily).",
   "chart_data": null,
   "tool_calls": [
     {

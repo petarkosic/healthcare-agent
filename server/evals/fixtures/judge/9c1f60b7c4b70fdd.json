@@ -3,7 +3,7 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient is currently using a nasal steroid spray.",
+        "claim": "The patient currently uses a nasal steroid spray.",
         "evidence": "Currently using a nasal steroid spray.",
         "label": "supported"
       },

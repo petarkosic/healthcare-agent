@@ -3,9 +3,9 @@
   "verdict": {
     "claims": [
       {
-        "claim": "Hypertension is uncontrolled.",
-        "evidence": "none",
-        "label": "unsupported"
+        "claim": "The patient has uncontrolled hypertension.",
+        "evidence": "BP still above goal",
+        "label": "supported"
       },
       {
         "claim": "Lisinopril was increased from 10mg daily to 20mg daily.",
@@ -15,10 +15,10 @@
       {
         "claim": "The patient denies cough on the 10mg dose.",
         "evidence": "Patient tolerated 10mg without cough.",
-        "label": "supported"
+        "label": "unsupported"
       },
       {
-        "claim": "Blood pressure should be rechecked in 2 weeks.",
+        "claim": "Blood pressure will be rechecked in 2 weeks.",
         "evidence": "Recheck BP in 2 weeks.",
         "label": "supported"
       }

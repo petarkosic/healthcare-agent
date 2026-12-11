@@ -4,12 +4,12 @@
     "claims": [
       {
         "claim": "The patient has a history of coronary artery disease.",
-        "evidence": "\u201cCoronary artery disease\u201d",
+        "evidence": "Coronary artery disease",
         "label": "supported"
       },
       {
         "claim": "The patient had an acute chest pain presentation.",
-        "evidence": "\u201ca previous emergency presentation for acute chest pain\u201d",
+        "evidence": "previous emergency presentation for acute chest pain",
         "label": "supported"
       },
       {
@@ -18,23 +18,23 @@
         "label": "unsupported"
       },
       {
-        "claim": "Troponin I was 0.28 ng/mL.",
-        "evidence": "\u201ctroponin I was 0.28 ng/mL\u201d",
+        "claim": "The troponin I result was 0.28 ng/mL.",
+        "evidence": "troponin I was 0.28 ng/mL",
         "label": "supported"
       },
       {
-        "claim": "Troponin I was elevated.",
-        "evidence": "\u201ctroponin I was 0.28 ng/mL (reference range 0.00-0.04 ng/mL)\u201d",
+        "claim": "Troponin I at 0.28 ng/mL was elevated.",
+        "evidence": "troponin I was 0.28 ng/mL (reference range 0.00-0.04 ng/mL), a critical result",
         "label": "supported"
       },
       {
         "claim": "The patient has documented allergies.",
-        "evidence": "\u201cDocumented allergies to sulfa drugs and peanuts.\u201d",
+        "evidence": "Documented allergies to sulfa drugs and peanuts",
         "label": "supported"
       },
       {
-        "claim": "The patient has hypertension.",
-        "evidence": "\u201cHypertension is also present.\u201d",
+        "claim": "The patient has a diagnosis of hypertension.",
+        "evidence": "Hypertension is also present",
         "label": "supported"
       }
     ]

@@ -1,16 +1,16 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "TSH level of 0.02 mIU/L is below the reference range of 0.4-4.0 mIU/L",
-      "Heart rate of 96 bpm is at the high end of the normal resting range"
+      "Heart rate of 116 bpm is elevated.",
+      "TSH level of 0.02 mIU/L is below the reference range."
     ],
-    "overview": "The patient is a 35-year-old female with hyperthyroidism currently managed with Methimazole 10mg daily. During the October 17, 2026 follow-up, the patient reported improved heat tolerance and fewer palpitations. Clinical assessment indicates a positive response to treatment, with a resting heart rate of 96 bpm noted. The most recent TSH level of 0.02 mIU/L from June 2026 remains below the reference range of 0.4-4.0 mIU/L. The patient has no known drug allergies.",
+    "overview": "The patient is a 35-year-old female with hyperthyroidism currently managed with Methimazole 10mg daily. During the October 31, 2026 follow-up, the patient reported improved heat tolerance and fewer palpitations. Clinical assessment indicates the condition is responding to treatment. Recent lab results from June 15, 2026, showed a TSH of 0.02 mIU/L, which is below the reference range of 0.4-4.0 mIU/L. Current vitals include a heart rate of 116 bpm, which is elevated, and blood pressure of 131/77 mmHg.",
     "suggested_questions": [
-      "Have you experienced any new symptoms such as skin rashes, joint pain, or sore throat since starting Methimazole?",
-      "Are you still experiencing any episodes of palpitations or tremors?",
-      "How has your energy level changed since your last visit?"
+      "Are you still experiencing any episodes of palpitations or racing heart?",
+      "Have you noticed any new symptoms such as tremors, weight changes, or anxiety?",
+      "Are you experiencing any side effects from the Methimazole, such as skin rash or joint pain?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "PZs2eZCm"
+  "patient_serial": "PRreZ3Zb"
 }

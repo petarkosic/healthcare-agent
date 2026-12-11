@@ -3,7 +3,7 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient has a hypertensive emergency.",
+        "claim": "The patient is experiencing a hypertensive emergency.",
         "evidence": "none",
         "label": "unsupported"
       },
@@ -11,6 +11,11 @@
         "claim": "The patient's blood pressure is 192/118 mmHg.",
         "evidence": "Blood pressure 192/118 mmHg",
         "label": "supported"
+      },
+      {
+        "claim": "The patient has end-organ damage.",
+        "evidence": "none",
+        "label": "unsupported"
       },
       {
         "claim": "The patient has a severe headache.",
@@ -23,14 +28,14 @@
         "label": "supported"
       },
       {
-        "claim": "The severe headache and blurred vision are end-organ damage symptoms.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
         "claim": "The patient missed medication doses for the past week.",
         "evidence": "missed medication doses for the past week",
         "label": "supported"
+      },
+      {
+        "claim": "The missed medication doses contributed to the patient's current hypertensive crisis.",
+        "evidence": "none",
+        "label": "unsupported"
       },
       {
         "claim": "The patient is experiencing a hypertensive crisis.",
@@ -38,17 +43,12 @@
         "label": "unsupported"
       },
       {
-        "claim": "The missed medication doses contributed to the patient's current hypertensive crisis.",
-        "evidence": "missed medication doses for the past week",
-        "label": "unsupported"
-      },
-      {
-        "claim": "High blood pressure increases the risk of acute cardiovascular events.",
+        "claim": "The patient's blood pressure is high.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "High blood pressure increases the risk of acute neurological events.",
+        "claim": "High blood pressure increases the risk of acute cardiovascular or neurological events.",
         "evidence": "none",
         "label": "unsupported"
       }

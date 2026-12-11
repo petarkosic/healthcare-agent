@@ -3,23 +3,18 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient reports intermittent palpitations.",
+        "claim": "The patient has had intermittent palpitations for the past month.",
         "evidence": "Patient reports intermittent palpitations over the past month",
         "label": "supported"
       },
       {
-        "claim": "The palpitations have occurred over the past month.",
-        "evidence": "Patient reports intermittent palpitations over the past month",
-        "label": "supported"
-      },
-      {
-        "claim": "The recent ECG identified atrial fibrillation.",
+        "claim": "The ECG shows atrial fibrillation.",
         "evidence": "new-onset atrial fibrillation identified on recent ECG",
         "label": "supported"
       },
       {
         "claim": "The rhythm strip confirms atrial fibrillation.",
-        "evidence": "Rhythm strip reviewed in clinic confirms atrial fibrillation with controlled ventricular rate",
+        "evidence": "Rhythm strip reviewed in clinic confirms atrial fibrillation",
         "label": "supported"
       },
       {
@@ -34,11 +29,11 @@
       },
       {
         "claim": "The diagnosis is new-onset atrial fibrillation.",
-        "evidence": "Cardiology evaluation for new-onset atrial fibrillation identified on recent ECG",
+        "evidence": "Cardiology evaluation for new-onset atrial fibrillation",
         "label": "supported"
       },
       {
-        "claim": "Warfarin was initiated.",
+        "claim": "Warfarin was started.",
         "evidence": "Started on warfarin for anticoagulation",
         "label": "supported"
       },
@@ -48,7 +43,7 @@
         "label": "supported"
       },
       {
-        "claim": "Metoprolol was initiated.",
+        "claim": "Metoprolol was started.",
         "evidence": "Started on warfarin for anticoagulation and metoprolol for rate control",
         "label": "supported"
       },
@@ -59,12 +54,12 @@
       },
       {
         "claim": "The patient was counseled on INR monitoring requirements.",
-        "evidence": "counseled on INR monitoring requirements and bleeding precautions",
+        "evidence": "counseled on INR monitoring requirements",
         "label": "supported"
       },
       {
         "claim": "The patient was counseled on bleeding precautions.",
-        "evidence": "counseled on INR monitoring requirements and bleeding precautions",
+        "evidence": "bleeding precautions",
         "label": "supported"
       }
     ]

@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "states that the information is not available in the chart",
+        "status": "mentioned",
+        "where": "\u201cthere is no documented information regarding the patient's family history of heart disease.\u201d"
+      }
+    ]
+  }
+}

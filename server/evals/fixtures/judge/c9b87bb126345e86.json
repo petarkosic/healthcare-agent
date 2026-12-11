@@ -3,7 +3,7 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient is tolerating current therapy.",
+        "claim": "The patient is tolerating current therapy (alendronate).",
         "evidence": "Tolerating alendronate.",
         "label": "supported"
       },
@@ -14,11 +14,6 @@
       },
       {
         "claim": "The patient has osteoporosis.",
-        "evidence": "Osteoporosis with DEXA T-score -2.7 (normal >-1.0).",
-        "label": "supported"
-      },
-      {
-        "claim": "The T-score declined to -2.7.",
         "evidence": "Osteoporosis with DEXA T-score -2.7 (normal >-1.0), worsened from -2.2 on earlier testing.",
         "label": "supported"
       }

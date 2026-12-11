@@ -9,7 +9,7 @@
     {
       "follow_up": {
         "offset_days": 42,
-        "reason": "Evaluate lipid profile response to current statin therapy."
+        "reason": "To evaluate the impact of rosuvastatin on LDL cholesterol levels after reaching steady state."
       },
       "priority": "high",
       "reason": "The initial LDL cholesterol of 172 mg/dL is significantly above the goal of <100 mg/dL, requiring monitoring of treatment efficacy.",

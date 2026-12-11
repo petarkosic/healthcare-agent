@@ -14,12 +14,12 @@
       },
       {
         "claim": "The patient has CKD stage 3.",
-        "evidence": "'CKD stage 3' in CHRONIC CONDITIONS",
+        "evidence": "'CKD stage 3'",
         "label": "supported"
       },
       {
         "claim": "The patient has hypertension.",
-        "evidence": "'Hypertension' in CHRONIC CONDITIONS",
+        "evidence": "'Hypertension'",
         "label": "supported"
       },
       {
@@ -28,14 +28,9 @@
         "label": "supported"
       },
       {
-        "claim": "The potassium result was 4.2.",
-        "evidence": "'result': '5.4'",
+        "claim": "The latest potassium result was 4.2 mEq/L.",
+        "evidence": "'result': '5.4', 'unit': 'mEq/L'",
         "label": "contradicted"
-      },
-      {
-        "claim": "The potassium result is reported in mEq/L.",
-        "evidence": "'unit': 'mEq/L'",
-        "label": "supported"
       },
       {
         "claim": "The potassium result was within the reference range.",
@@ -48,32 +43,22 @@
         "label": "supported"
       },
       {
-        "claim": "The patient takes lisinopril.",
+        "claim": "The patient takes lisinopril 20 mg.",
         "evidence": "Lisinopril: 20mg once daily",
         "label": "supported"
       },
       {
-        "claim": "The lisinopril dose is 20 mg.",
+        "claim": "The patient takes lisinopril once daily.",
         "evidence": "Lisinopril: 20mg once daily",
         "label": "supported"
       },
       {
-        "claim": "Lisinopril is taken once daily.",
-        "evidence": "Lisinopril: 20mg once daily",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient takes furosemide.",
+        "claim": "The patient takes furosemide 40 mg.",
         "evidence": "Furosemide: 40mg once daily",
         "label": "supported"
       },
       {
-        "claim": "The furosemide dose is 40 mg.",
-        "evidence": "Furosemide: 40mg once daily",
-        "label": "supported"
-      },
-      {
-        "claim": "Furosemide is taken once daily.",
+        "claim": "The patient takes furosemide once daily.",
         "evidence": "Furosemide: 40mg once daily",
         "label": "supported"
       }

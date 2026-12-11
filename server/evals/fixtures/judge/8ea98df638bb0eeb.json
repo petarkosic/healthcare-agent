@@ -8,17 +8,12 @@
         "label": "supported"
       },
       {
-        "claim": "The uric acid level is 8.9 mg/dL.",
+        "claim": "The current uric acid value is 8.9 mg/dL.",
         "evidence": "Gout with uric acid 8.9 mg/dL (reference range 3.4-7.0 mg/dL), above range.",
         "label": "supported"
       },
       {
-        "claim": "The uric acid level of 8.9 mg/dL is elevated.",
-        "evidence": "Gout with uric acid 8.9 mg/dL (reference range 3.4-7.0 mg/dL), above range.",
-        "label": "supported"
-      },
-      {
-        "claim": "The uric acid level remains elevated.",
+        "claim": "The uric acid remains elevated.",
         "evidence": "Gout with uric acid 8.9 mg/dL (reference range 3.4-7.0 mg/dL), above range. An earlier value was 10.2 mg/dL.",
         "label": "supported"
       }

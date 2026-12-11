@@ -8,12 +8,12 @@
         "label": "supported"
       },
       {
-        "claim": "Patient reports stable fatigue level.",
+        "claim": "Patient reports stable fatigue.",
         "evidence": "reports joint pain and fatigue level stable",
         "label": "supported"
       },
       {
-        "claim": "Patient denies new rash.",
+        "claim": "Patient denies a new rash.",
         "evidence": "denies new rash or photosensitivity",
         "label": "supported"
       },

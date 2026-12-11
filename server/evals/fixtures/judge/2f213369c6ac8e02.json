@@ -1,0 +1,102 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 58 years old.",
+        "evidence": "DEMOGRAPHICS: 58yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 58yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has atrial fibrillation.",
+        "evidence": "CHRONIC CONDITIONS: ['Atrial fibrillation', 'Hypothyroidism']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hypothyroidism.",
+        "evidence": "CHRONIC CONDITIONS: ['Atrial fibrillation', 'Hypothyroidism']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Warfarin.",
+        "evidence": "ACTIVE MEDICATIONS: - Warfarin: 5mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Metoprolol.",
+        "evidence": "ACTIVE MEDICATIONS: - Metoprolol: 25mg twice daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with Levothyroxine.",
+        "evidence": "ACTIVE MEDICATIONS: - Levothyroxine: 50mcg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Codeine.",
+        "evidence": "ALLERGIES: ['Codeine']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no palpitations.",
+        "evidence": "Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no bleeding symptoms.",
+        "evidence": "Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The report of no palpitations and no bleeding occurred during the most recent specialist visit.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's rhythm is currently controlled.",
+        "evidence": "rhythm remains controlled on current rate-control regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent INR result was 1.4.",
+        "evidence": "RECENT LAB: {'test_name': 'INR', 'result': '1.4', 'unit': '', 'reference_range': '2.0-3.0', 'status': 'abnormal', 'date': '2026-05-01T11:30:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The INR result of 1.4 is below the reference range of 2.0-3.0.",
+        "evidence": "RECENT LAB: {'test_name': 'INR', 'result': '1.4', 'unit': '', 'reference_range': '2.0-3.0', 'status': 'abnormal', 'date': '2026-05-01T11:30:00+00:00'}",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure is 115/70.",
+        "evidence": "'blood_pressure': '115/70'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current heart rate is 98.",
+        "evidence": "'heart_rate': 98",
+        "label": "supported"
+      },
+      {
+        "claim": "The current temperature is 36.10.",
+        "evidence": "'temperature': Decimal('36.10')",
+        "label": "supported"
+      },
+      {
+        "claim": "The current oxygen saturation is 97.20.",
+        "evidence": "'oxygen_saturation': Decimal('97.20')",
+        "label": "supported"
+      },
+      {
+        "claim": "The current BMI is 19.69.",
+        "evidence": "'bmi': Decimal('19.69')",
+        "label": "supported"
+      }
+    ]
+  }
+}

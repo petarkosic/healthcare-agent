@@ -1,0 +1,72 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's most recent clinical note is dated October 5, 2026.",
+        "evidence": "[2026-10-05]",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was recovering from a recent catheterization in that note.",
+        "evidence": "[2026-10-05] Subjective: recovering well from recent catheterization",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had been referred to cardiac rehab in that note.",
+        "evidence": "Plan: continue antiplatelet and statin therapy, cardiac rehab referral given.",
+        "label": "supported"
+      },
+      {
+        "claim": "The October 5, 2026 note does not mention clearance for sports.",
+        "evidence": "[2026-10-05] Subjective: recovering well from recent catheterization, denies chest pain or bleeding at the access site. Objective: catheterization site healing well, no hematoma. Assessment: post-catheterization, cardiac medication regimen started. Plan: continue antiplatelet and statin therapy, cardiac rehab referral given.",
+        "label": "supported"
+      },
+      {
+        "claim": "The March 16, 2026 note cleared the patient specifically for recreational tennis.",
+        "evidence": "[2026-03-16] Assessment: cleared for light recreational activity. Plan: gradual return to tennis, doubles only for the first month, stop and call if any chest discomfort.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The March 16, 2026 tennis plan specified doubles only.",
+        "evidence": "Plan: gradual return to tennis, doubles only for the first month",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient completed a supervised treadmill session before the activity recommendation.",
+        "evidence": "Objective: completed a supervised treadmill session without ST changes or symptoms. Assessment: cleared for light recreational activity.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient experienced an acute chest pain event in May 2026.",
+        "evidence": "[2026-05-07] Acute chest pain, ruled out myocardial infarction",
+        "label": "supported"
+      },
+      {
+        "claim": "The May 2026 chest pain event required a catheterization.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The catheterization occurred in October 2026.",
+        "evidence": "[2026-10-05] Subjective: recovering well from recent catheterization",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A cardiac event occurred.",
+        "evidence": "[2026-05-07] Acute chest pain, ruled out myocardial infarction",
+        "label": "supported"
+      },
+      {
+        "claim": "The cardiac event was recent.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "A catheterization procedure occurred.",
+        "evidence": "[2026-10-05] Subjective: recovering well from recent catheterization",
+        "label": "supported"
+      }
+    ]
+  }
+}

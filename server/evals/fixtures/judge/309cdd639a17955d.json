@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's toe pain has resolved.",
+        "evidence": "[2026-10-29] Subjective: toe pain from the flare has fully resolved",
+        "label": "supported"
+      },
+      {
+        "claim": "The clinical note is from October 29, 2026.",
+        "evidence": "[2026-10-29]",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported that the toe pain from the flare had fully resolved.",
+        "evidence": "[2026-10-29] Subjective: toe pain from the flare has fully resolved",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied any new joint symptoms since starting allopurinol.",
+        "evidence": "[2026-10-29] Subjective: toe pain from the flare has fully resolved, denies new joint symptoms since starting allopurinol.",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint was no longer tender.",
+        "evidence": "[2026-10-29] Objective: right first MTP joint no longer tender",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no erythema.",
+        "evidence": "[2026-10-29] Objective: right first MTP joint no longer tender, no erythema or swelling.",
+        "label": "supported"
+      },
+      {
+        "claim": "The right first MTP joint had no swelling.",
+        "evidence": "[2026-10-29] Objective: right first MTP joint no longer tender, no erythema or swelling.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to continue allopurinol.",
+        "evidence": "[2026-10-29] Plan: continue allopurinol, recheck uric acid level to confirm target range, reinforce dietary triggers to avoid.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to recheck the uric acid level.",
+        "evidence": "[2026-10-29] Plan: continue allopurinol, recheck uric acid level to confirm target range, reinforce dietary triggers to avoid.",
+        "label": "supported"
+      }
+    ]
+  }
+}

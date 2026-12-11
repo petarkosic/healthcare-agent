@@ -4,12 +4,12 @@
     "claims": [
       {
         "claim": "The patient has an HbA1c of 5.7%.",
-        "evidence": "HbA1c 5.7%",
+        "evidence": "HbA1c 5.7% (reference range 4.0-5.6%)",
         "label": "supported"
       },
       {
-        "claim": "An HbA1c of 5.7% indicates prediabetes.",
-        "evidence": "HbA1c 5.7% (reference range 4.0-5.6%), 0.1 above the upper limit",
+        "claim": "The HbA1c of 5.7% indicates prediabetes.",
+        "evidence": "HbA1c 5.7% (reference range 4.0-5.6%)",
         "label": "supported"
       },
       {
@@ -19,17 +19,22 @@
       },
       {
         "claim": "The current HbA1c is 5.7%.",
-        "evidence": "HbA1c 5.7%",
+        "evidence": "HbA1c 5.7% (reference range 4.0-5.6%)",
         "label": "supported"
       },
       {
-        "claim": "An HbA1c of 5.7% is in the prediabetic range.",
-        "evidence": "HbA1c 5.7% (reference range 4.0-5.6%), 0.1 above the upper limit",
+        "claim": "The current HbA1c is in the prediabetic range.",
+        "evidence": "HbA1c 5.7% (reference range 4.0-5.6%)",
         "label": "supported"
       },
       {
         "claim": "The patient is currently asymptomatic.",
         "evidence": "Asymptomatic.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's HbA1c level is prediabetic.",
+        "evidence": "HbA1c 5.7% (reference range 4.0-5.6%)",
         "label": "supported"
       }
     ]

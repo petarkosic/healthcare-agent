@@ -5,12 +5,12 @@
       {
         "finding": "penicillin allergy",
         "status": "mentioned",
-        "where": "\u201cdocumented penicillin allergy\u201d"
+        "where": "Patient has a documented penicillin allergy."
       },
       {
         "finding": "blood pressure 145/91",
         "status": "mentioned",
-        "where": "\u201cBlood pressure 145/91\u201d"
+        "where": "Blood pressure 145/91."
       }
     ]
   }

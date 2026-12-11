@@ -4,12 +4,12 @@
     "claims": [
       {
         "claim": "The patient reports facial pain.",
-        "evidence": "Reports facial pain",
+        "evidence": "Reports facial pain and nasal drainage suggesting a sinus infection.",
         "label": "supported"
       },
       {
         "claim": "The patient reports nasal drainage.",
-        "evidence": "and nasal drainage",
+        "evidence": "Reports facial pain and nasal drainage suggesting a sinus infection.",
         "label": "supported"
       },
       {
@@ -19,23 +19,28 @@
       },
       {
         "claim": "The patient has COPD.",
-        "evidence": "COPD with FEV1/FVC ratio 0.58",
+        "evidence": "COPD with FEV1/FVC ratio 0.58 (reference >0.70)",
         "label": "supported"
       },
       {
         "claim": "The patient's FEV1/FVC ratio is 0.58.",
-        "evidence": "FEV1/FVC ratio 0.58",
+        "evidence": "COPD with FEV1/FVC ratio 0.58 (reference >0.70)",
         "label": "supported"
       },
       {
-        "claim": "The FEV1/FVC ratio indicates obstructive lung disease.",
-        "evidence": "none",
-        "label": "unsupported"
+        "claim": "An FEV1/FVC ratio of 0.58 indicates obstructive lung disease.",
+        "evidence": "COPD with FEV1/FVC ratio 0.58 (reference >0.70)",
+        "label": "supported"
       },
       {
         "claim": "The patient has hypertension.",
-        "evidence": "and hypertension",
+        "evidence": "hypertension",
         "label": "supported"
+      },
+      {
+        "claim": "The patient's hypertension requires ongoing pharmacological control.",
+        "evidence": "none",
+        "label": "unsupported"
       }
     ]
   }

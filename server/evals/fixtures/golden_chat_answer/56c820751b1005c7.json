@@ -1,5 +1,5 @@
 {
-  "answer": "The patient was started on sitagliptin as an add-on to metformin on December 3, 2026. According to a clinical note from June 1, 2025 (which appears to be a documentation error in the chart regarding the timeline of the sitagliptin initiation), the patient reported no GI upset or hypoglycemic episodes after starting the sitagliptin add-on and noted that it was well tolerated.",
+  "answer": "The patient was started on Sitagliptin as an add-on to Metformin on September 29, 2026. According to a note from June 9, 2025 (which appears to be a documentation error in the chart regarding the timeline of the Sitagliptin initiation), the patient reported no GI upset or hypoglycemic episodes since starting the Sitagliptin add-on and noted that it was well tolerated.",
   "chart_data": null,
   "tool_calls": [
     {

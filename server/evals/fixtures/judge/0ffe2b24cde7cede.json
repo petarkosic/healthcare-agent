@@ -8,12 +8,7 @@
         "label": "supported"
       },
       {
-        "claim": "The TSH reference range is 0.4-4.0 mIU/L.",
-        "evidence": "reference range 0.4-4.0 mIU/L",
-        "label": "supported"
-      },
-      {
-        "claim": "TSH is above the reference range.",
+        "claim": "TSH is above the reference range of 0.4-4.0 mIU/L.",
         "evidence": "TSH 4.1 mIU/L (reference range 0.4-4.0 mIU/L), marginally above range",
         "label": "supported"
       },

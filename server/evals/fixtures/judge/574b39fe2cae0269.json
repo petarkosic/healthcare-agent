@@ -1,6 +1,12 @@
 {
   "judge_model": "gpt-6-luna",
   "verdict": {
-    "claims": []
+    "claims": [
+      {
+        "claim": "Blood pressure is 124/78.",
+        "evidence": "Blood pressure 124/78.",
+        "label": "supported"
+      }
+    ]
   }
 }

@@ -20,7 +20,7 @@
       {
         "finding": "type 2 diabetes newly started on metformin and tolerating the current dose",
         "status": "mentioned",
-        "where": "\u201cType 2 diabetes; patient is tolerating current metformin dose\u201d and \u201cfollowing the initiation of metformin\u201d"
+        "where": "\u201cfollowing the initiation of metformin\u201d; \u201cType 2 diabetes; patient is tolerating current metformin dose\u201d"
       },
       {
         "finding": "continue metformin and reinforce diet and exercise",

@@ -1,13 +1,13 @@
 {
   "ai_overview": {
     "critical_alerts": [],
-    "overview": "The patient is a 31-year-old male with no known allergies and no chronic conditions. At the most recent visit on September 5, 2026, the patient received a seasonal influenza vaccination. The patient tolerated the procedure well with no immediate systemic symptoms or injection site reactions. Current vitals include a blood pressure of 120/71, heart rate of 65 bpm, temperature of 37.00\u00b0C, oxygen saturation of 99.70%, and a BMI of 26.33. The most recent CBC-WBC count of 6.8 x10^9/L is within the normal reference range of 4.0-11.0 x10^9/L.",
+    "overview": "The patient is a 31-year-old male with no known allergies and no chronic conditions. During the most recent visit on September 19, 2026, the patient received a seasonal influenza vaccination. The patient tolerated the procedure well with no immediate systemic symptoms or injection site reactions. Current vitals recorded at the visit include a blood pressure of 128/69, a heart rate of 70 bpm, a temperature of 37.20\u00b0C, an oxygen saturation of 97.80%, and a BMI of 21.53. A previous CBC-WBC lab result from April 13, 2026, was 6.8 x10^9/L, which is within the normal reference range of 4.0-11.0.",
     "suggested_questions": [
-      "Have you experienced any delayed symptoms such as soreness, fatigue, or low-grade fever since your vaccination?",
-      "Are you currently experiencing any new health concerns or symptoms that were not present at your last visit?",
-      "Do you have any questions regarding your immunization record or future vaccination schedule?"
+      "Have you experienced any soreness, redness, or swelling at the injection site since your vaccination?",
+      "Have you developed any new symptoms such as fever, chills, or body aches since your last visit?",
+      "Are you currently experiencing any pain or discomfort?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "Pf2D7kFi"
+  "patient_serial": "PWWFWaKo"
 }

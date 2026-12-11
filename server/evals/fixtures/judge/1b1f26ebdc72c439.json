@@ -3,8 +3,13 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient reported numbness and tingling in both feet at night.",
-        "evidence": "patient reports numbness and tingling in both feet at night",
+        "claim": "Numbness in both feet was reported at night.",
+        "evidence": "patient reports numbness and tingling in both feet at night.",
+        "label": "supported"
+      },
+      {
+        "claim": "Tingling in both feet was reported at night.",
+        "evidence": "patient reports numbness and tingling in both feet at night.",
         "label": "supported"
       }
     ]

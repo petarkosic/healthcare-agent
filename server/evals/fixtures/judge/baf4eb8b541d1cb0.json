@@ -13,17 +13,17 @@
         "label": "unsupported"
       },
       {
-        "claim": "The patient has had no palpitations since the dose change.",
+        "claim": "The patient has no palpitations reported.",
         "evidence": "No palpitations, tremor, or heat intolerance since the dose change.",
         "label": "supported"
       },
       {
-        "claim": "The patient has had no tremor since the dose change.",
+        "claim": "The patient has no tremor reported.",
         "evidence": "No palpitations, tremor, or heat intolerance since the dose change.",
         "label": "supported"
       },
       {
-        "claim": "The patient has had no heat intolerance since the dose change.",
+        "claim": "The patient has no heat intolerance reported.",
         "evidence": "No palpitations, tremor, or heat intolerance since the dose change.",
         "label": "supported"
       },
@@ -34,7 +34,7 @@
       },
       {
         "claim": "No tremor was observed on physical exam.",
-        "evidence": "no tremor on exam today.",
+        "evidence": "no tremor on exam today",
         "label": "supported"
       },
       {
@@ -43,7 +43,7 @@
         "label": "supported"
       },
       {
-        "claim": "Recheck TSH at the next scheduled visit.",
+        "claim": "TSH will be rechecked at the next scheduled visit.",
         "evidence": "will recheck TSH at the next scheduled visit.",
         "label": "supported"
       }

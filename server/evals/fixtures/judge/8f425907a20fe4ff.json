@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is experiencing mild seasonal allergy symptoms.",
+        "evidence": "Mild seasonal allergy symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "No contraindications were noted.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Mild seasonal allergies may progress to secondary infection.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Mild seasonal allergies may progress to other conditions.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

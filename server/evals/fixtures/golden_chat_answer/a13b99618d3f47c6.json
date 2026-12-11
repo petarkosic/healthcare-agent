@@ -1,5 +1,5 @@
 {
-  "answer": "Yes, the patient has an active diagnosis of Thyrotoxicosis, unspecified (E05.90), which was diagnosed on June 7, 2026.",
+  "answer": "Yes, the patient has an active, chronic diagnosis of Thyrotoxicosis, unspecified (ICD-10 E05.90), which was diagnosed on June 15, 2026.",
   "chart_data": null,
   "tool_calls": [
     {

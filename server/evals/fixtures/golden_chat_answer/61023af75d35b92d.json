@@ -1,5 +1,5 @@
 {
-  "answer": "When the patient's atrial fibrillation was first identified on April 23, 2026, they were started on warfarin for anticoagulation, along with metoprolol for rate control. The patient was counseled on INR monitoring requirements and bleeding precautions at that time.",
+  "answer": "The patient was started on warfarin for anticoagulation when their new-onset atrial fibrillation was first identified during a cardiology evaluation on May 1, 2026. At that time, they were also started on metoprolol for rate control and were counseled on INR monitoring requirements and bleeding precautions.",
   "chart_data": null,
   "tool_calls": [
     {

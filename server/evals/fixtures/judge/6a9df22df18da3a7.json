@@ -3,18 +3,18 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient had mild GI upset.",
-        "evidence": "reports mild GI upset when starting metformin",
+        "claim": "The patient reports mild GI upset.",
+        "evidence": "reports mild GI upset when starting metformin, now resolved",
         "label": "supported"
       },
       {
-        "claim": "The GI upset has resolved.",
-        "evidence": "now resolved",
+        "claim": "The mild GI upset occurred when starting metformin.",
+        "evidence": "reports mild GI upset when starting metformin, now resolved",
         "label": "supported"
       },
       {
-        "claim": "The GI upset occurred when starting metformin.",
-        "evidence": "mild GI upset when starting metformin",
+        "claim": "The mild GI upset has resolved.",
+        "evidence": "reports mild GI upset when starting metformin, now resolved",
         "label": "supported"
       },
       {
@@ -28,8 +28,8 @@
         "label": "supported"
       },
       {
-        "claim": "The point-of-care glucose is consistent with the recent A1c.",
-        "evidence": "consistent with recent A1c result",
+        "claim": "The elevated point-of-care glucose is consistent with the recent A1c result.",
+        "evidence": "point-of-care glucose elevated, consistent with recent A1c result",
         "label": "supported"
       },
       {

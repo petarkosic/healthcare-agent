@@ -1,17 +1,18 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "BNP level of 620 pg/mL is critical and significantly above the reference range of <100 pg/mL.",
+      "BNP level of 620 pg/mL is critical and above the reference range of <100 pg/mL.",
+      "Oxygen saturation of 91.4% is low for a patient with COPD and heart failure.",
       "Documented allergy to Penicillin."
     ],
-    "overview": "The patient is a 66-year-old male with a documented allergy to Penicillin, chronic heart failure, and COPD. During the most recent follow-up on 2026-10-03, the patient reported improved breathing and reduced swelling. Clinical assessment noted clearer lungs and mild residual lower extremity edema, with a plan to continue the current diuretic regimen of Furosemide 80mg twice daily. Current vitals include blood pressure 116/75, heart rate 83 bpm, temperature 36.70\u00b0C, oxygen saturation 93.30%, and BMI 30.86. A previous BNP lab result of 620 pg/mL from 2026-05-11 is critical as it is above the reference range of <100 pg/mL.",
+    "overview": "The patient is a 66-year-old male with a history of heart failure and COPD, and a documented allergy to Penicillin. During the October 17, 2026, follow-up visit, the patient reported improved breathing and reduced edema. Clinical assessment noted clearer lungs and mild residual lower extremity edema, with a plan to continue the current diuretic regimen of Furosemide 80mg twice daily. Current vitals include blood pressure 134/78, heart rate 89 bpm, and oxygen saturation 91.4%, which is below the typical optimal range. A previous BNP lab result of 620 pg/mL is critical as it is significantly above the reference range of <100 pg/mL.",
     "suggested_questions": [
-      "Have you noticed any recent fluctuations in your daily weight?",
-      "Are you experiencing any new or worsening shortness of breath during physical activity?",
-      "Are you consistently adhering to your daily medication schedule for heart failure and COPD?",
-      "Have you noticed any increase in swelling in your legs or ankles since your last visit?"
+      "Have you noticed any recent changes in your daily weight?",
+      "Are you experiencing any new or worsening shortness of breath or chest pain?",
+      "How well are you tolerating the current dosage of Furosemide?",
+      "Are you experiencing any dizziness or lightheadedness with your current blood pressure of 134/78?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "Pu2p9sTw"
+  "patient_serial": "PfXUcuw6"
 }

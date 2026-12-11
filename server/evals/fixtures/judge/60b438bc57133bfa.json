@@ -8,29 +8,24 @@
         "label": "supported"
       },
       {
-        "claim": "Troponin I of 0.28 ng/mL was elevated.",
-        "evidence": "troponin I was 0.28 ng/mL (reference range 0.00-0.04 ng/mL), a critical result",
+        "claim": "The patient has hypertension.",
+        "evidence": "Hypertension is also present.",
+        "label": "supported"
+      },
+      {
+        "claim": "Troponin I was 0.28 ng/mL.",
+        "evidence": "troponin I was 0.28 ng/mL",
+        "label": "supported"
+      },
+      {
+        "claim": "Troponin I was elevated.",
+        "evidence": "troponin I was 0.28 ng/mL (reference range 0.00-0.04 ng/mL), a critical result.",
         "label": "supported"
       },
       {
         "claim": "The statin therapy is high-intensity.",
-        "evidence": "Atorvastatin: 80mg, once nightly",
+        "evidence": "- Atorvastatin: 80mg, once nightly",
         "label": "unsupported"
-      },
-      {
-        "claim": "The patient has hypertension.",
-        "evidence": "Hypertension is also present.",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient has coronary artery disease.",
-        "evidence": "Coronary artery disease",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient has hypertension.",
-        "evidence": "Hypertension is also present.",
-        "label": "supported"
       }
     ]
   }

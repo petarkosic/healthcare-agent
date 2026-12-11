@@ -1,0 +1,92 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 47 years old.",
+        "evidence": "DEMOGRAPHICS: 47yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 47yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Penicillin.",
+        "evidence": "ALLERGIES: ['Penicillin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a chronic history of hypertension.",
+        "evidence": "CHRONIC CONDITIONS: ['Hypertension']",
+        "label": "supported"
+      },
+      {
+        "claim": "The visit occurred on 2026-12-11.",
+        "evidence": "'date': '2026-12-11T10:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied lightheadedness after the Amlodipine dose increase.",
+        "evidence": "Subjective: denies lightheadedness or swelling since the Amlodipine dose increase.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient denied swelling after the Amlodipine dose increase.",
+        "evidence": "Subjective: denies lightheadedness or swelling since the Amlodipine dose increase.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 147/84.",
+        "evidence": "'blood_pressure': '147/84'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure of 147/84 is elevated.",
+        "evidence": "'blood_pressure': '147/84'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure remained elevated after the dose adjustment.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "An Amlodipine dose increase had occurred before the visit.",
+        "evidence": "chief_complaint': 'Blood pressure recheck after Amlodipine dose increase'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure of 147/84 was recorded in mmHg.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient currently takes Lisinopril 10 mg once daily.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient currently takes Amlodipine 5 mg once daily.",
+        "evidence": "- Amlodipine: 5mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "A lipid panel was recorded on 2026-03-26.",
+        "evidence": "'date': '2026-03-26T09:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL result was 152 mg/dL.",
+        "evidence": "'result': '152', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL result of 152 mg/dL is above the reference range of <100 mg/dL.",
+        "evidence": "'result': '152', 'unit': 'mg/dL', 'reference_range': '<100'",
+        "label": "supported"
+      }
+    ]
+  }
+}

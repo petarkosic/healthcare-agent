@@ -5,12 +5,12 @@
       {
         "finding": "atherosclerotic heart disease",
         "status": "mentioned",
-        "where": "Atherosclerotic heart disease"
+        "where": "\u201cAtherosclerotic heart disease\u201d"
       },
       {
         "finding": "essential hypertension",
         "status": "mentioned",
-        "where": "Essential (primary) hypertension"
+        "where": "\u201cEssential (primary) hypertension\u201d"
       }
     ]
   }

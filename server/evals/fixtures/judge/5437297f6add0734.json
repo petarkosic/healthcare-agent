@@ -8,13 +8,13 @@
         "label": "supported"
       },
       {
-        "claim": "The target INR range is 2.0-3.0.",
+        "claim": "An INR of 1.4 is subtherapeutic relative to the target range of 2.0-3.0.",
         "evidence": "Atrial fibrillation on warfarin with INR 1.4 (target range 2.0-3.0), subtherapeutic.",
         "label": "supported"
       },
       {
-        "claim": "An INR of 1.4 is subtherapeutic relative to the target range of 2.0-3.0.",
-        "evidence": "Atrial fibrillation on warfarin with INR 1.4 (target range 2.0-3.0), subtherapeutic.",
+        "claim": "The patient has pain.",
+        "evidence": "Reports occasional pain after a minor fall and asks about analgesics.",
         "label": "supported"
       },
       {
@@ -23,7 +23,12 @@
         "label": "unsupported"
       },
       {
-        "claim": "A codeine allergy is documented.",
+        "claim": "The patient takes warfarin.",
+        "evidence": "Warfarin: 5mg, once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented codeine allergy.",
         "evidence": "Documented codeine allergy.",
         "label": "supported"
       }

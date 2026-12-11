@@ -10,7 +10,7 @@
       {
         "finding": "continue rosuvastatin and consider a dose increase",
         "status": "absent",
-        "where": "\u201cContinue rosuvastatin therapy as prescribed\u201d (considering a dose increase is not mentioned)"
+        "where": "\u201cContinue rosuvastatin therapy as prescribed\u201d mentions continuing rosuvastatin; considering a dose increase is absent."
       }
     ]
   }

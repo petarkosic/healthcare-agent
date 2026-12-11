@@ -16,9 +16,12 @@
       "recommendation": "Maintain current medication regimen"
     },
     {
-      "follow_up": null,
+      "follow_up": {
+        "offset_days": 30,
+        "reason": "Routine check-up if symptoms persist."
+      },
       "priority": "routine",
-      "reason": "To ensure mild allergy symptoms do not progress to secondary infection or other conditions.",
+      "reason": "To ensure mild seasonal allergies do not progress to secondary infection or other conditions.",
       "recommendation": "Monitor for worsening respiratory symptoms or fever"
     }
   ]

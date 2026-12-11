@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "low fall risk",
+        "status": "mentioned",
+        "where": "\u201cthe assessment noted a 'low fall risk'\u201d"
+      }
+    ]
+  }
+}

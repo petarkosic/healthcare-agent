@@ -8,13 +8,13 @@
         "label": "supported"
       },
       {
-        "claim": "The patient has had no recurrent palpitations since the last visit.",
-        "evidence": "Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "claim": "The patient has no recurrent palpitations.",
+        "evidence": "Patient reports no recurrent palpitations",
         "label": "supported"
       },
       {
-        "claim": "The patient has had no bleeding symptoms since the last visit.",
-        "evidence": "Patient reports no recurrent palpitations or bleeding symptoms since last visit.",
+        "claim": "The patient has no bleeding symptoms.",
+        "evidence": "or bleeding symptoms since last visit.",
         "label": "supported"
       },
       {
@@ -38,12 +38,12 @@
         "label": "supported"
       },
       {
-        "claim": "The patient is continuing current anticoagulation medication.",
+        "claim": "Continue the current anticoagulation medication.",
         "evidence": "Continuing current anticoagulation and rate-control medications",
         "label": "supported"
       },
       {
-        "claim": "The patient is continuing current rate-control medication.",
+        "claim": "Continue the current rate-control medication.",
         "evidence": "Continuing current anticoagulation and rate-control medications",
         "label": "supported"
       },

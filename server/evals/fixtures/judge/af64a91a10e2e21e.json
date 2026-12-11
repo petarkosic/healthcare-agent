@@ -4,12 +4,12 @@
     "claims": [
       {
         "claim": "Monofilament testing showed normal sensation in both feet.",
-        "evidence": "Objective: monofilament testing shows reduced sensation.",
+        "evidence": "monofilament testing shows reduced sensation",
         "label": "contradicted"
       },
       {
         "claim": "No neuropathy was found.",
-        "evidence": "Assessment: early diabetic peripheral neuropathy.",
+        "evidence": "Assessment: early diabetic peripheral neuropathy",
         "label": "contradicted"
       }
     ]

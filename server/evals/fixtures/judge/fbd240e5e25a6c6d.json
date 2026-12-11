@@ -8,43 +8,33 @@
         "label": "supported"
       },
       {
-        "claim": "The INR is subtherapeutic after the dose adjustment.",
-        "evidence": "INR not yet at target after dose adjustment.",
+        "claim": "The INR is subtherapeutic (below target).",
+        "evidence": "Assessment: atrial fibrillation, INR not yet at target after dose adjustment.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The INR status is after a warfarin dose adjustment.",
+        "evidence": "Assessment: atrial fibrillation, INR not yet at target after dose adjustment.",
         "label": "supported"
       },
       {
         "claim": "The patient denies bleeding since the warfarin dose change.",
-        "evidence": "denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "evidence": "Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
         "label": "supported"
       },
       {
         "claim": "The patient denies bruising since the warfarin dose change.",
-        "evidence": "denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "evidence": "Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
         "label": "supported"
       },
       {
         "claim": "The patient denies palpitations since the warfarin dose change.",
-        "evidence": "denies bleeding, bruising, or palpitations since warfarin dose change.",
+        "evidence": "Subjective: denies bleeding, bruising, or palpitations since warfarin dose change.",
         "label": "supported"
       },
       {
-        "claim": "The physical exam shows no signs of bleeding.",
-        "evidence": "no signs of bleeding on exam.",
-        "label": "supported"
-      },
-      {
-        "claim": "The warfarin dose will be adjusted per the INR result.",
-        "evidence": "adjust warfarin dose per INR result",
-        "label": "supported"
-      },
-      {
-        "claim": "The INR result is current.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
-        "claim": "The INR will be rechecked in one week.",
-        "evidence": "recheck INR in one week.",
+        "claim": "Physical exam shows no signs of bleeding.",
+        "evidence": "Objective: no signs of bleeding on exam.",
         "label": "supported"
       }
     ]

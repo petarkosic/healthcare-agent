@@ -3,17 +3,12 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient has Type 2 Diabetes Mellitus.",
+        "claim": "The patient was newly diagnosed with Type 2 Diabetes Mellitus.",
         "evidence": "newly dx T2DM",
         "label": "supported"
       },
       {
-        "claim": "The Type 2 Diabetes Mellitus is newly diagnosed.",
-        "evidence": "newly dx T2DM",
-        "label": "supported"
-      },
-      {
-        "claim": "A1c is 7.4%.",
+        "claim": "The patient's A1c was 7.4%.",
         "evidence": "A1c 7.4",
         "label": "supported"
       },
@@ -23,13 +18,13 @@
         "label": "supported"
       },
       {
-        "claim": "The metformin dose is 500 mg.",
-        "evidence": "metformn 500mg",
+        "claim": "The metformin dose was 500 mg.",
+        "evidence": "500mg",
         "label": "supported"
       },
       {
-        "claim": "Metformin is taken twice daily (BID).",
-        "evidence": "500mg bid",
+        "claim": "Metformin was prescribed twice daily (BID).",
+        "evidence": "bid",
         "label": "supported"
       },
       {
@@ -38,17 +33,17 @@
         "label": "supported"
       },
       {
-        "claim": "The patient was instructed to avoid alcohol.",
+        "claim": "The patient was instructed not to take metformin with alcohol.",
         "evidence": "Dont take w/ alcohol.",
-        "label": "unsupported"
+        "label": "supported"
       },
       {
-        "claim": "A1c should be rechecked in 3 months.",
+        "claim": "A1c was to be rechecked in 3 months.",
         "evidence": "recheck A1c 3mo.",
         "label": "supported"
       },
       {
-        "claim": "The patient has no allergies.",
+        "claim": "The patient had no allergies.",
         "evidence": "no allergies.",
         "label": "supported"
       }

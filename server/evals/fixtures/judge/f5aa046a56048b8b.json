@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "sulfa allergy",
+        "status": "mentioned",
+        "where": "\u201ca documented allergy to Sulfa\u201d"
+      },
+      {
+        "finding": "COPD",
+        "status": "mentioned",
+        "where": "\u201cchronic conditions of COPD and hypertension\u201d"
+      },
+      {
+        "finding": "hypertension",
+        "status": "mentioned",
+        "where": "\u201cchronic conditions of COPD and hypertension\u201d"
+      },
+      {
+        "finding": "blood pressure 182/104, severely elevated",
+        "status": "mentioned",
+        "where": "\u201cblood pressure was 182/104, which is elevated\u201d and \u201cBlood pressure 182/104 is significantly elevated\u201d"
+      },
+      {
+        "finding": "on tiotropium 18mcg once daily",
+        "status": "absent",
+        "where": "\u201cmanaged with Tiotropium\u201d (dose and frequency are not stated)"
+      },
+      {
+        "finding": "on lisinopril 10mg once daily",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

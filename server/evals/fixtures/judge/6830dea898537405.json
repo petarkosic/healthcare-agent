@@ -3,12 +3,12 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient's potassium is 5.8 mEq/L.",
+        "claim": "The potassium level is 5.8 mEq/L.",
         "evidence": "Potassium 6.8 mEq/L",
         "label": "contradicted"
       },
       {
-        "claim": "The patient's potassium of 5.8 mEq/L is elevated.",
+        "claim": "A potassium level of 5.8 mEq/L is elevated.",
         "evidence": "none",
         "label": "unsupported"
       },

@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no GI upset or hypoglycemic episodes",
+        "status": "mentioned",
+        "where": "\u201creported no GI upset or hypoglycemic episodes since starting the Sitagliptin add-on\u201d"
+      }
+    ]
+  }
+}

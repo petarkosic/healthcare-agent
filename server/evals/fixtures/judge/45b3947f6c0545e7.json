@@ -13,17 +13,17 @@
         "label": "supported"
       },
       {
-        "claim": "The patient reports muscle weakness.",
+        "claim": "The patient has muscle weakness.",
         "evidence": "Reports muscle weakness",
         "label": "supported"
       },
       {
-        "claim": "The patient reports palpitations.",
-        "evidence": "Reports muscle weakness and palpitations.",
+        "claim": "The patient has palpitations.",
+        "evidence": "Reports muscle weakness and palpitations",
         "label": "supported"
       },
       {
-        "claim": "The potassium level is associated with the symptoms of muscle weakness and palpitations.",
+        "claim": "The muscle weakness and palpitations are associated with the potassium level.",
         "evidence": "none",
         "label": "unsupported"
       },

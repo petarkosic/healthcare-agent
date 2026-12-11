@@ -8,14 +8,14 @@
         "label": "supported"
       },
       {
-        "claim": "The hypertension is uncontrolled.",
-        "evidence": "has hypertension with blood pressure 152/94",
-        "label": "supported"
-      },
-      {
         "claim": "The blood pressure reading is 152/94.",
         "evidence": "blood pressure 152/94",
         "label": "supported"
+      },
+      {
+        "claim": "The patient's hypertension is uncontrolled.",
+        "evidence": "none",
+        "label": "unsupported"
       },
       {
         "claim": "The patient missed two previous follow-up visits.",
@@ -33,7 +33,7 @@
         "label": "supported"
       },
       {
-        "claim": "There are concerns about the patient's treatment compliance.",
+        "claim": "The missed visits raise concerns about treatment compliance.",
         "evidence": "none",
         "label": "unsupported"
       },
@@ -43,9 +43,9 @@
         "label": "supported"
       },
       {
-        "claim": "The reading indicates inadequate control on the existing amlodipine regimen.",
-        "evidence": "has hypertension with blood pressure 152/94 on amlodipine",
-        "label": "supported"
+        "claim": "The 152/94 reading indicates inadequate control on the existing amlodipine regimen.",
+        "evidence": "none",
+        "label": "unsupported"
       }
     ]
   }

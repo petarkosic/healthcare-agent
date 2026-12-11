@@ -1,0 +1,137 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 33 years old.",
+        "evidence": "DEMOGRAPHICS: 33yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 33yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to Aspirin.",
+        "evidence": "ALLERGIES: ['Aspirin']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of seasonal allergies.",
+        "evidence": "CHRONIC CONDITIONS: ['Seasonal allergies']",
+        "label": "supported"
+      },
+      {
+        "claim": "The last visit was a follow-up.",
+        "evidence": "'type': 'followup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up visit was on 2026-10-09.",
+        "evidence": "'date': '2026-10-09T10:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported significant improvement in nasal symptoms.",
+        "evidence": "Subjective: reports significant improvement in nasal symptoms since starting antihistamine.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was taking Cetirizine 10 mg daily at the time of the reported improvement.",
+        "evidence": "ACTIVE MEDICATIONS: - Cetirizine: 10mg once daily; Subjective: reports significant improvement in nasal symptoms since starting antihistamine.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Cetirizine is listed as an active medication at 10 mg once daily.",
+        "evidence": "ACTIVE MEDICATIONS: - Cetirizine: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Clinical examination showed less boggy nasal mucosa than at the initial visit.",
+        "evidence": "Objective: nasal mucosa less boggy than initial visit.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has allergic rhinitis.",
+        "evidence": "Assessment: allergic rhinitis, responding well to therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's allergic rhinitis was responding well to therapy.",
+        "evidence": "Assessment: allergic rhinitis, responding well to therapy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The allergy panel was performed on 2026-05-13.",
+        "evidence": "'date': '2026-05-13T09:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The allergy panel result was abnormal.",
+        "evidence": "'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The allergy panel was positive for pollen.",
+        "evidence": "'result': 'Positive - pollen, dust mite'",
+        "label": "supported"
+      },
+      {
+        "claim": "The allergy panel was positive for dust mite.",
+        "evidence": "'result': 'Positive - pollen, dust mite'",
+        "label": "supported"
+      },
+      {
+        "claim": "The allergy panel was positive for dust mites.",
+        "evidence": "'result': 'Positive - pollen, dust mite'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's blood pressure was 129/84.",
+        "evidence": "'blood_pressure': '129/84'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart rate was 65.",
+        "evidence": "'heart_rate': 65",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's heart rate was 65 bpm.",
+        "evidence": "'heart_rate': 65",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's temperature was 36.30.",
+        "evidence": "'temperature': Decimal('36.30')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's temperature was 36.30\u00b0C.",
+        "evidence": "'temperature': Decimal('36.30')",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's oxygen saturation was 99.50.",
+        "evidence": "'oxygen_saturation': Decimal('99.50')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's oxygen saturation was 99.50%.",
+        "evidence": "'oxygen_saturation': Decimal('99.50')",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient's BMI was 28.94.",
+        "evidence": "'bmi': Decimal('28.94')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient's pain level was 1.",
+        "evidence": "'pain_level': 1",
+        "label": "supported"
+      }
+    ]
+  }
+}

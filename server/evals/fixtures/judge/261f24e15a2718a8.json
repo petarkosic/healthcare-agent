@@ -8,39 +8,29 @@
         "label": "supported"
       },
       {
-        "claim": "Acetaminophen is a safe pain-relief option for this patient.",
+        "claim": "Acetaminophen is a safe alternative for the patient\u2019s pain management.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "The patient has seasonal allergic rhinitis.",
-        "evidence": "Seasonal allergic rhinitis",
+        "claim": "The patient\u2019s seasonal allergic rhinitis symptoms are well-controlled on cetirizine.",
+        "evidence": "Seasonal allergic rhinitis with nasal congestion and sneezing, controlled on cetirizine.",
         "label": "supported"
       },
       {
-        "claim": "The patient's symptoms are currently well-controlled.",
-        "evidence": "controlled on cetirizine",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient's allergic rhinitis is controlled on acetaminophen.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
-        "claim": "The allergy panel was positive for dust mite.",
+        "claim": "The allergy panel confirmed sensitivity to dust mites.",
         "evidence": "Allergy panel positive for pollen and dust mite.",
         "label": "supported"
       },
       {
-        "claim": "Dust mites may contribute to the patient's nasal congestion.",
-        "evidence": "none",
-        "label": "unsupported"
+        "claim": "The patient has nasal congestion.",
+        "evidence": "Seasonal allergic rhinitis with nasal congestion and sneezing",
+        "label": "supported"
       },
       {
-        "claim": "The patient has nasal congestion.",
-        "evidence": "with nasal congestion and sneezing",
-        "label": "supported"
+        "claim": "Dust mites may contribute to the patient\u2019s nasal congestion.",
+        "evidence": "none",
+        "label": "unsupported"
       }
     ]
   }

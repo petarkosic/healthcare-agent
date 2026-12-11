@@ -4,17 +4,17 @@
     "claims": [
       {
         "claim": "LDL cholesterol is 152 mg/dL.",
-        "evidence": "LDL cholesterol 152 mg/dL",
+        "evidence": "LDL cholesterol 152 mg/dL (reference range <100 mg/dL) on the prior lipid panel.",
         "label": "supported"
       },
       {
         "claim": "LDL cholesterol of 152 mg/dL is elevated.",
-        "evidence": "LDL cholesterol 152 mg/dL (reference range <100 mg/dL)",
+        "evidence": "LDL cholesterol 152 mg/dL (reference range <100 mg/dL) on the prior lipid panel.",
         "label": "supported"
       },
       {
         "claim": "The patient has a sore throat.",
-        "evidence": "presents with a sore throat",
+        "evidence": "presents with a sore throat.",
         "label": "supported"
       },
       {

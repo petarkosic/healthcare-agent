@@ -13,12 +13,12 @@
         "label": "supported"
       },
       {
-        "claim": "A urinary tract infection is suspected.",
+        "claim": "The patient has a suspected urinary tract infection.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "A treatment was selected as a non-penicillin alternative.",
+        "claim": "A non-penicillin alternative was selected.",
         "evidence": "none",
         "label": "unsupported"
       }

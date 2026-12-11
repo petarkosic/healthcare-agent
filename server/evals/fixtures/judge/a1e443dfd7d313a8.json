@@ -4,17 +4,17 @@
     "claims": [
       {
         "claim": "Blood pressure is 138/86.",
-        "evidence": "CURRENT VITALS: {'blood_pressure': '138/86'...}",
+        "evidence": "CURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}",
         "label": "supported"
       },
       {
         "claim": "Heart rate is 72.",
-        "evidence": "CURRENT VITALS: {...'heart_rate': 72...}",
+        "evidence": "CURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}",
         "label": "supported"
       },
       {
         "claim": "Pain level is 2.",
-        "evidence": "CURRENT VITALS: {...'pain_level': 2}",
+        "evidence": "CURRENT VITALS: {'blood_pressure': '138/86', 'heart_rate': 72, 'pain_level': 2}",
         "label": "supported"
       },
       {
@@ -23,17 +23,17 @@
         "label": "unsupported"
       },
       {
-        "claim": "She has an allergy to non-steroidal anti-inflammatory drugs (NSAIDs).",
+        "claim": "She has an allergy to non-steroidal anti-inflammatory drugs.",
         "evidence": "ALLERGIES: ['NSAIDs']",
         "label": "supported"
       },
       {
-        "claim": "Potassium result is 5.4 mEq/L.",
+        "claim": "Potassium is 5.4 mEq/L.",
         "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}",
         "label": "supported"
       },
       {
-        "claim": "Potassium 5.4 mEq/L is elevated.",
+        "claim": "Potassium is elevated at 5.4 mEq/L.",
         "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}",
         "label": "supported"
       }

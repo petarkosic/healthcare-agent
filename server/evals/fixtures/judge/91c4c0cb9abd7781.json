@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "peanut allergy",
+        "status": "mentioned",
+        "where": "\u201ca documented allergy to peanuts\u201d"
+      },
+      {
+        "finding": "asthma",
+        "status": "mentioned",
+        "where": "\u201ca history of asthma\u201d"
+      },
+      {
+        "finding": "blood pressure 179/100, elevated",
+        "status": "mentioned",
+        "where": "\u201ca blood pressure of 179/100, which is significantly elevated\u201d"
+      },
+      {
+        "finding": "pain level 7",
+        "status": "mentioned",
+        "where": "\u201ca reported pain level of 7\u201d"
+      },
+      {
+        "finding": "on fluticasone inhaler 110mcg 2 puffs daily",
+        "status": "absent",
+        "where": "\u201cFluticasone 110mcg daily\u201d does not specify an inhaler or 2 puffs daily."
+      }
+    ]
+  }
+}

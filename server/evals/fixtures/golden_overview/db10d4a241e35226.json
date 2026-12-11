@@ -1,16 +1,13 @@
 {
   "ai_overview": {
-    "critical_alerts": [
-      "Documented allergy to Aspirin",
-      "Blood pressure 139/87 mmHg is elevated"
-    ],
-    "overview": "The patient is a 32-year-old male with a documented allergy to Aspirin and a history of seasonal allergies. During the follow-up visit on 2026-09-25, the patient reported significant improvement in nasal symptoms while taking Cetirizine 10mg daily. Clinical examination showed less boggy nasal mucosa compared to the initial visit, confirming a positive response to treatment for allergic rhinitis. The patient's blood pressure of 139/87 mmHg is elevated, while heart rate 68 bpm, temperature 37.10\u00b0C, oxygen saturation 96.50%, and BMI 25.60 are within normal ranges. An allergy panel from 2026-04-29 confirmed sensitivities to pollen and dust mites.",
+    "critical_alerts": [],
+    "overview": "The patient is a 33-year-old male with a documented allergy to Aspirin and a history of seasonal allergies. During the follow-up visit on 2026-10-09, the patient reported significant improvement in nasal symptoms while taking Cetirizine 10mg daily. Clinical examination showed less boggy nasal mucosa compared to the initial visit, confirming a positive response to treatment for allergic rhinitis. Recent allergy panel results from 2026-05-13 were abnormal, testing positive for pollen and dust mites. Current vitals include blood pressure 129/84, heart rate 65 bpm, temperature 36.30\u00b0C, oxygen saturation 99.50%, BMI 28.94, and a pain level of 1.",
     "suggested_questions": [
       "Are you experiencing any side effects from the daily Cetirizine?",
-      "Have you noticed any specific triggers that worsen your nasal symptoms despite the medication?",
-      "Would you like to discuss strategies for managing your blood pressure, such as lifestyle modifications?"
+      "Have you noticed any breakthrough symptoms despite the current medication?",
+      "Would you like to discuss the potential use of nasal steroids for future seasonal symptom management?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "PNS5lxjY"
+  "patient_serial": "PfokfbkG"
 }

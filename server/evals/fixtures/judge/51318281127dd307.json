@@ -1,0 +1,32 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "type 2 diabetes",
+        "status": "mentioned",
+        "where": "\u201ctype 2 diabetes\u201d"
+      },
+      {
+        "finding": "CKD stage 3",
+        "status": "mentioned",
+        "where": "\u201cCKD stage 3\u201d"
+      },
+      {
+        "finding": "creatinine 2.0 mg/dL, above reference range 0.6-1.2",
+        "status": "mentioned",
+        "where": "\u201ca creatinine level of 2.0 mg/dL, which is above the reference range of 0.6-1.2 mg/dL\u201d"
+      },
+      {
+        "finding": "on insulin glargine 20 units once daily",
+        "status": "mentioned",
+        "where": "\u201cInsulin Glargine 20 units daily\u201d"
+      },
+      {
+        "finding": "on lisinopril 10mg once daily",
+        "status": "mentioned",
+        "where": "\u201cLisinopril 10mg daily\u201d"
+      }
+    ]
+  }
+}

@@ -3,13 +3,23 @@
   "verdict": {
     "claims": [
       {
-        "claim": "Hemoglobin improved from 8.2 g/dL to 9.6 g/dL.",
-        "evidence": "Iron deficiency anemia with hemoglobin 9.6 g/dL ... up from 8.2 g/dL earlier.",
+        "claim": "Hemoglobin was 8.2 g/dL earlier.",
+        "evidence": "up from 8.2 g/dL earlier",
         "label": "supported"
       },
       {
-        "claim": "Hemoglobin 9.6 g/dL is below the reference range of 12.0\u201315.5 g/dL.",
-        "evidence": "Hemoglobin 9.6 g/dL (reference range 12.0-15.5 g/dL).",
+        "claim": "Hemoglobin is 9.6 g/dL.",
+        "evidence": "hemoglobin 9.6 g/dL",
+        "label": "supported"
+      },
+      {
+        "claim": "Hemoglobin improved from 8.2 g/dL to 9.6 g/dL.",
+        "evidence": "hemoglobin 9.6 g/dL ... up from 8.2 g/dL earlier",
+        "label": "supported"
+      },
+      {
+        "claim": "Hemoglobin 9.6 g/dL is below the reference range of 12.0-15.5 g/dL.",
+        "evidence": "hemoglobin 9.6 g/dL (reference range 12.0-15.5 g/dL)",
         "label": "supported"
       }
     ]

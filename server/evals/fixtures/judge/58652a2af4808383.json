@@ -15,17 +15,17 @@
       {
         "finding": "chronic kidney disease with renal function monitored closely",
         "status": "mentioned",
-        "where": "\u201cAssessment: Chronic kidney disease.\u201d and \u201cmonitor potassium and creatinine trends.\u201d"
+        "where": "\u201cChronic kidney disease\u201d and \u201cmonitor potassium and creatinine trends.\u201d"
       },
       {
         "finding": "continue renoprotective regimen",
         "status": "mentioned",
-        "where": "\u201cContinue renoprotective regimen\u201d"
+        "where": "\u201cContinue renoprotective regimen.\u201d"
       },
       {
         "finding": "monitor potassium and creatinine trend",
         "status": "mentioned",
-        "where": "\u201cmonitor potassium and creatinine trends.\u201d"
+        "where": "\u201cMonitor potassium and creatinine trends.\u201d"
       }
     ]
   }

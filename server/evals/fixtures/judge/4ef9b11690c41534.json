@@ -8,8 +8,8 @@
         "label": "supported"
       },
       {
-        "claim": "Blood pressure is well controlled.",
-        "evidence": "well controlled",
+        "claim": "Blood pressure is well controlled at 118/76.",
+        "evidence": "Blood pressure 118/76, well controlled on lisinopril 10mg daily.",
         "label": "supported"
       }
     ]

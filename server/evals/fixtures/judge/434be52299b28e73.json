@@ -3,7 +3,7 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient is following up for seasonal allergies.",
+        "claim": "The visit is a follow-up for seasonal allergies.",
         "evidence": "Follow-up for seasonal allergies",
         "label": "supported"
       },
@@ -13,17 +13,22 @@
         "label": "supported"
       },
       {
-        "claim": "The patient has no new complaints.",
+        "claim": "There are no new complaints.",
         "evidence": "No new complaints",
         "label": "supported"
       },
       {
-        "claim": "The patient uses cetirizine daily.",
+        "claim": "Continue cetirizine.",
+        "evidence": "continue cetirizine",
+        "label": "supported"
+      },
+      {
+        "claim": "Cetirizine is taken daily.",
         "evidence": "using cetirizine daily",
         "label": "supported"
       },
       {
-        "claim": "The patient should return in 6 months.",
+        "claim": "Return in 6 months.",
         "evidence": "return in 6 months",
         "label": "supported"
       }

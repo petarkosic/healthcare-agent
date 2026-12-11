@@ -3,13 +3,13 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient is tolerating the medication.",
-        "evidence": "rosuvastatin was started and is tolerated without muscle symptoms",
+        "claim": "The patient is tolerating the medication well.",
+        "evidence": "rosuvastatin was started and is tolerated",
         "label": "supported"
       },
       {
         "claim": "The patient has no muscle symptoms.",
-        "evidence": "rosuvastatin was started and is tolerated without muscle symptoms",
+        "evidence": "tolerated without muscle symptoms",
         "label": "supported"
       },
       {
@@ -18,27 +18,17 @@
         "label": "supported"
       },
       {
-        "claim": "The LDL cholesterol of 172 mg/dL is elevated/above goal.",
-        "evidence": "LDL cholesterol 172 mg/dL (reference range <100 mg/dL), above goal on initial screening",
+        "claim": "The LDL cholesterol of 172 mg/dL is above the goal of <100 mg/dL.",
+        "evidence": "LDL cholesterol 172 mg/dL (reference range <100 mg/dL), above goal",
         "label": "supported"
       },
       {
-        "claim": "The LDL cholesterol result was from initial screening.",
-        "evidence": "above goal on initial screening",
-        "label": "supported"
-      },
-      {
-        "claim": "The LDL cholesterol is significantly above the goal of <100 mg/dL.",
+        "claim": "The LDL cholesterol is significantly above goal.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
         "claim": "Lifestyle modifications are foundational components of hyperlipidemia management.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
-        "claim": "Lifestyle modifications are used alongside pharmacotherapy.",
         "evidence": "none",
         "label": "unsupported"
       }

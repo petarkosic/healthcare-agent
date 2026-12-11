@@ -1,0 +1,97 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's fluid status fluctuated over time.",
+        "evidence": "[2024-08-13] Assessment: heart failure, volume status stable on current diuretic dose. [2025-06-09] Objective: mild lower extremity edema noted today. [2026-05-25] Assessment: acute heart failure exacerbation. [2026-10-17] Assessment: heart failure, improving on current diuretic regimen.",
+        "label": "supported"
+      },
+      {
+        "claim": "On August 13, 2024, no peripheral edema was noted on exam.",
+        "evidence": "[2024-08-13] Objective: lung and cardiac exam performed, no peripheral edema today.",
+        "label": "supported"
+      },
+      {
+        "claim": "On August 13, 2024, the weight log was stable.",
+        "evidence": "[2024-08-13] Subjective: reports exertional dyspnea stable, denies orthopnea, reviews daily weight log.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "On June 9, 2025, mild lower extremity edema was noted.",
+        "evidence": "[2025-06-09] Objective: mild lower extremity edema noted today.",
+        "label": "supported"
+      },
+      {
+        "claim": "The mild edema was attributed to non-adherence with diuretic medication.",
+        "evidence": "[2025-06-09] Subjective: admits occasionally skipping diuretic dose on busy days, denies worsening symptoms. Assessment: heart failure, mild decompensation likely related to medication non-adherence.",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient was advised to strictly adhere to the medication.",
+        "evidence": "[2025-06-09] Plan: reinforce strict adherence, reinforce daily weight monitoring, follow up in 2 weeks.",
+        "label": "supported"
+      },
+      {
+        "claim": "On May 25, 2026, the patient experienced an acute heart failure exacerbation.",
+        "evidence": "[2026-05-25] Assessment: acute heart failure exacerbation.",
+        "label": "supported"
+      },
+      {
+        "claim": "On May 25, 2026, bilateral lower extremity edema was present.",
+        "evidence": "[2026-05-25] Objective: bilateral lower extremity edema, crackles at lung bases.",
+        "label": "supported"
+      },
+      {
+        "claim": "On May 25, 2026, lung crackles were present.",
+        "evidence": "[2026-05-25] Objective: bilateral lower extremity edema, crackles at lung bases.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was treated with IV diuretics on May 25, 2026.",
+        "evidence": "[2026-05-25] Plan: IV diuretic given, started on oral diuretic regimen, close outpatient follow-up arranged.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was started on an oral diuretic regimen on May 25, 2026.",
+        "evidence": "[2026-05-25] Plan: IV diuretic given, started on oral diuretic regimen, close outpatient follow-up arranged.",
+        "label": "supported"
+      },
+      {
+        "claim": "The October 17, 2026, update followed the May 25, 2026, exacerbation.",
+        "evidence": "[2026-05-25] Assessment: acute heart failure exacerbation. [2026-10-17] Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "On October 17, 2026, the patient reported improved breathing.",
+        "evidence": "[2026-10-17] Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "On October 17, 2026, the patient reported reduced swelling.",
+        "evidence": "[2026-10-17] Subjective: reports improved breathing and reduced swelling since the ER visit, weighing daily as instructed.",
+        "label": "supported"
+      },
+      {
+        "claim": "On October 17, 2026, the lungs were clearer.",
+        "evidence": "[2026-10-17] Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "On October 17, 2026, mild residual lower extremity edema was present.",
+        "evidence": "[2026-10-17] Objective: lungs clearer, mild residual lower extremity edema.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was advised to continue the current diuretic dose.",
+        "evidence": "[2026-10-17] Plan: continue current diuretic dose, continue daily weight monitoring.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was advised to continue daily weight monitoring.",
+        "evidence": "[2026-10-17] Plan: continue current diuretic dose, continue daily weight monitoring.",
+        "label": "supported"
+      }
+    ]
+  }
+}

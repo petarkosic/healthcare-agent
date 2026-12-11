@@ -4,21 +4,16 @@
     "claims": [
       {
         "claim": "The patient has knee osteoarthritis.",
-        "evidence": "Knee osteoarthritis with intermittent pain flares",
+        "evidence": "Knee osteoarthritis",
         "label": "supported"
       },
       {
         "claim": "The patient has intermittent pain flares.",
-        "evidence": "Knee osteoarthritis with intermittent pain flares",
+        "evidence": "intermittent pain flares",
         "label": "supported"
       },
       {
-        "claim": "The patient has no reported stomach complaints.",
-        "evidence": "No kidney or stomach complaints.",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient has no reported kidney complaints.",
+        "claim": "The patient has no reported stomach or kidney complaints.",
         "evidence": "No kidney or stomach complaints.",
         "label": "supported"
       }

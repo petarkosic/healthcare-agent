@@ -1,18 +1,18 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "Blood pressure 179/100 is significantly elevated and requires immediate clinical review.",
-      "Pain level 7 is elevated and requires assessment.",
+      "Blood pressure 179/100 is significantly elevated and requires immediate clinical evaluation.",
+      "Pain level 7 is high and warrants investigation.",
       "Documented allergy to peanuts."
     ],
-    "overview": "The patient is a 34-year-old female with a history of asthma and a documented allergy to peanuts. During the most recent visit on 2026-11-27, the patient reported fewer rescue inhaler uses and no nocturnal symptoms, with lungs clear to auscultation. The patient is currently managed with Fluticasone 110mcg daily and Albuterol PRN. A previous spirometry test from 2026-03-15 indicated mild obstruction. Current vitals show a blood pressure of 179/100, which is significantly elevated, and a pain level of 7, which is elevated.",
+    "overview": "The patient is a 34-year-old female with a history of asthma and a documented allergy to peanuts. During the most recent checkup on 2026-12-11, the patient reported fewer rescue inhaler uses and no nocturnal symptoms, with lungs clear to auscultation. The patient is currently managed with Fluticasone 110mcg daily and Albuterol PRN. Clinical findings include a blood pressure of 179/100, which is significantly elevated, and a reported pain level of 7, which is high. Previous spirometry from 2026-03-29 indicated mild obstruction.",
     "suggested_questions": [
-      "Are you currently experiencing any symptoms such as headache, chest pain, or shortness of breath associated with your elevated blood pressure?",
+      "Are you currently experiencing any symptoms such as headache, chest pain, or vision changes associated with your elevated blood pressure?",
       "Can you describe the location and nature of the pain you are currently experiencing?",
-      "Have you noticed any changes in your asthma control since your last visit?",
-      "Are you taking any over-the-counter medications or supplements that might affect your blood pressure?"
+      "Have you noticed any recent changes in your breathing or asthma control since your last visit?",
+      "Are you taking any over-the-counter medications or supplements that might be contributing to your blood pressure reading?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "PUjZDUGa"
+  "patient_serial": "PTRja4wZ"
 }

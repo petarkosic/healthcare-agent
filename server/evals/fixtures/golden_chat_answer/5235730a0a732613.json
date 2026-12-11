@@ -1,5 +1,5 @@
 {
-  "answer": "The patient's active diagnoses are:\n- Chronic kidney disease, stage 3\n- Essential (primary) hypertension\n- Type 2 diabetes mellitus",
+  "answer": "The patient has the following active diagnoses: Chronic kidney disease, stage 3; Essential (primary) hypertension; and Type 2 diabetes mellitus.",
   "chart_data": null,
   "tool_calls": [
     {

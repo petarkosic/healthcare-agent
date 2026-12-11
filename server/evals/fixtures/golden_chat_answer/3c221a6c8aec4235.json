@@ -1,5 +1,5 @@
 {
-  "answer": "Based on the clinical notes, the patient's kidney function (creatinine and potassium) and diabetes-related labs are monitored in the context of their chronic conditions. A note from November 13, 2024, specifically mentions managing type 2 diabetes and chronic kidney disease together and planning to recheck combined labs in 3 months. Other notes indicate that creatinine and potassium are frequently rechecked, sometimes in response to medication changes (such as an ACE-inhibitor dose change on December 19, 2026) or as part of routine monitoring for chronic kidney disease.",
+  "answer": "Based on the clinical notes, the patient's kidney and diabetes labs are monitored in conjunction with their chronic conditions. A note from November 21, 2024, specifically mentions reviewing home glucose logs alongside kidney function results and planning to recheck these combined labs in 3 months. Other notes indicate that creatinine and potassium are frequently monitored, sometimes in response to medication changes (such as an ACE-inhibitor dose change in December 2026) or as part of routine chronic kidney disease management.",
   "chart_data": null,
   "tool_calls": [
     {

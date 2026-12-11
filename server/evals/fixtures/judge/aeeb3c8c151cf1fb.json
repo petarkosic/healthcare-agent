@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "migraine",
+        "status": "mentioned",
+        "where": "\u201ca history of migraines\u201d"
+      },
+      {
+        "finding": "dust allergy",
+        "status": "mentioned",
+        "where": "\u201ca documented allergy to dust\u201d"
+      },
+      {
+        "finding": "severe pain, pain level 8",
+        "status": "mentioned",
+        "where": "\u201ca pain level of 8\u201d and \u201cPain level 8 is high and requires clinical attention.\u201d"
+      },
+      {
+        "finding": "on sumatriptan 50mg as needed",
+        "status": "mentioned",
+        "where": "\u201cSumatriptan 50mg effectively aborts migraine episodes when taken early\u201d"
+      }
+    ]
+  }
+}

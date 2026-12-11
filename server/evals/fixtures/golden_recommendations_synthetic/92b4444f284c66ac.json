@@ -3,26 +3,26 @@
     {
       "follow_up": {
         "offset_days": 28,
-        "reason": "Monitor hemoglobin levels to ensure continued recovery toward the reference range of 12.0-15.5 g/dL."
+        "reason": "Monitor hemoglobin levels to ensure continued recovery from anemia."
       },
       "priority": "high",
-      "reason": "Hemoglobin has improved from 8.2 g/dL to 9.6 g/dL, indicating a positive response to treatment for iron deficiency anemia.",
+      "reason": "Hemoglobin is currently 9.6 g/dL, indicating ongoing iron deficiency anemia despite improvement from 8.2 g/dL.",
       "recommendation": "Continue iron supplementation as prescribed by your physician"
     },
     {
       "follow_up": null,
       "priority": "high",
-      "reason": "Patient has a documented latex allergy, which requires strict avoidance to prevent allergic reactions.",
+      "reason": "Patient has a documented latex allergy which requires strict avoidance to prevent allergic reactions.",
       "recommendation": "Avoid all products containing natural rubber latex"
     },
     {
       "follow_up": {
         "offset_days": 28,
-        "reason": "Assess ongoing symptoms and evaluate the need for further diagnostic testing or adjustment of the anemia treatment plan."
+        "reason": "Assess if fatigue improves as hemoglobin levels normalize."
       },
       "priority": "routine",
-      "reason": "Despite the improvement in hemoglobin levels, the patient continues to report fatigue, which warrants further clinical evaluation.",
-      "recommendation": "Schedule a follow-up appointment to discuss persistent fatigue"
+      "reason": "Fatigue is a reported symptom associated with the current hemoglobin level of 9.6 g/dL.",
+      "recommendation": "Monitor for persistent fatigue and report any worsening symptoms"
     }
   ]
 }

@@ -1,16 +1,17 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "DEXA T-score of -2.7 is abnormal and indicates osteoporosis.",
-      "Documented allergy to NSAIDs."
+      "DEXA T-score of -2.7 indicates osteoporosis",
+      "Documented allergy to NSAIDs"
     ],
-    "overview": "The patient is a 61-year-old female with a history of osteoporosis and a documented allergy to NSAIDs. During the October 13, 2026, follow-up visit, the patient's DEXA T-score of -2.7 was reviewed, confirming the diagnosis of osteoporosis. The patient is currently managed with Alendronate 70mg weekly. Vitals recorded at the last visit included blood pressure 136/85, heart rate 73 bpm, temperature 37.10\u00b0C, oxygen saturation 99.50%, and a BMI of 29.99. The patient reports no difficulty with the weekly dosing regimen, and gait and balance were assessed as stable.",
+    "overview": "The patient is a 61-year-old female with a documented allergy to NSAIDs and a chronic condition of osteoporosis. During the October 27, 2026, follow-up visit, the patient's DEXA T-score of -2.7 was reviewed, which is abnormal as it falls below the reference range of >-1.0. The patient is currently managed with Alendronate 70mg weekly. Clinical assessment confirmed stable gait and balance, and the plan is to continue current bisphosphonate therapy while ensuring adequate calcium and vitamin D intake. Vitals recorded at the visit included a blood pressure of 117/71, heart rate of 71 bpm, temperature of 36.30\u00b0C, oxygen saturation of 99.10%, and a BMI of 27.46, all of which are within normal limits.",
     "suggested_questions": [
-      "Are you experiencing any new bone or joint pain since starting the Alendronate?",
-      "Are you consistently taking your calcium and vitamin D supplements as recommended?",
-      "Have you experienced any falls or balance issues since your last assessment?"
+      "Are you experiencing any new bone or joint pain?",
+      "Have you had any recent falls or fractures?",
+      "Are you consistently taking your weekly Alendronate as prescribed?",
+      "Are you currently taking daily calcium and vitamin D supplements?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "POjZpJMt"
+  "patient_serial": "PGofFnuW"
 }

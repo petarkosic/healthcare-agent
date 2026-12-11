@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "cleared for light recreational activity",
+        "status": "mentioned",
+        "where": "\u201ccleared the patient for light recreational tennis\u201d"
+      },
+      {
+        "finding": "doubles only for the first month",
+        "status": "absent",
+        "where": "\u201cdoubles only\u201d is mentioned, but no first-month limitation is stated."
+      },
+      {
+        "finding": "stop and call if any chest discomfort",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

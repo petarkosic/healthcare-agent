@@ -3,8 +3,18 @@
   "verdict": {
     "claims": [
       {
-        "claim": "LDL cholesterol is 152 mg/dL.",
+        "claim": "LDL cholesterol was 152 mg/dL.",
         "evidence": "LDL cholesterol 152 mg/dL",
+        "label": "supported"
+      },
+      {
+        "claim": "LDL cholesterol at 152 mg/dL is elevated.",
+        "evidence": "LDL cholesterol 152 mg/dL (reference range <100 mg/dL)",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL reference range is <100 mg/dL.",
+        "evidence": "reference range <100 mg/dL",
         "label": "supported"
       },
       {

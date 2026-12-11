@@ -15,12 +15,12 @@
       {
         "finding": "counseled on diet",
         "status": "mentioned",
-        "where": "\u201cDietary counseling provided\u201d"
+        "where": "\u201cDietary counseling provided.\u201d"
       },
       {
         "finding": "advised not to take with alcohol",
         "status": "mentioned",
-        "where": "\u201cinstructed to avoid alcohol\u201d"
+        "where": "\u201cinstructed to avoid alcohol.\u201d"
       },
       {
         "finding": "recheck A1c in 3 months",

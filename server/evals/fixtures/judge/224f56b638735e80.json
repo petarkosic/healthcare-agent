@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "hyperlipidemia",
+        "status": "mentioned",
+        "where": "\u201cwith hyperlipidemia\u201d"
+      },
+      {
+        "finding": "LDL cholesterol 172 mg/dL, above reference <100",
+        "status": "mentioned",
+        "where": "\u201cLDL cholesterol of 172 mg/dL, which is above the reference range of <100 mg/dL.\u201d"
+      },
+      {
+        "finding": "on rosuvastatin 20mg once nightly",
+        "status": "mentioned",
+        "where": "\u201ccurrently managed with Rosuvastatin 20mg nightly.\u201d"
+      }
+    ]
+  }
+}

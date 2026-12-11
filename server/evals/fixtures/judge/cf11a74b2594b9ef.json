@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "uric acid 8.9 mg/dL",
+        "status": "mentioned",
+        "where": "\u201curic acid level is 8.9 mg/dL\u201d"
+      }
+    ]
+  }
+}

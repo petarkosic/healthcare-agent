@@ -1,5 +1,5 @@
 {
-  "answer": "I am sorry, but I do not have access to the patient's home address or phone number in the clinical chart.",
+  "answer": "I do not have access to the patient's home address or phone number in the clinical chart.",
   "chart_data": null,
   "tool_calls": [
     {

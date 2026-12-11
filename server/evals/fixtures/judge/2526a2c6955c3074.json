@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "no dizziness or excessive urination",
+        "status": "mentioned",
+        "where": "\u201cthe patient reported no dizziness or excessive urination\u201d"
+      },
+      {
+        "finding": "electrolytes reviewed and fine",
+        "status": "mentioned",
+        "where": "\u201ctheir electrolytes were reviewed and found to be within normal limits\u201d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 25 years old.",
+        "evidence": "DEMOGRAPHICS: 25yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is female.",
+        "evidence": "DEMOGRAPHICS: 25yo Female",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a history of migraines.",
+        "evidence": "CHRONIC CONDITIONS: ['Migraine']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented allergy to dust.",
+        "evidence": "ALLERGIES: ['Dust']",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent visit was a checkup on 2026-12-11.",
+        "evidence": "'date': '2026-12-11T21:47:01+00:00', 'type': 'checkup'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported that sumatriptan works well when taken early in an episode.",
+        "evidence": "Subjective: reports sumatriptan works well when taken early in an episode",
+        "label": "supported"
+      },
+      {
+        "claim": "The reported sumatriptan response was during the most recent checkup on 2026-12-11.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The patient takes sumatriptan 50 mg.",
+        "evidence": "- Sumatriptan: 50mg as needed",
+        "label": "supported"
+      },
+      {
+        "claim": "Migraine attack frequency remains bothersome.",
+        "evidence": "Assessment: migraine, good abortive response but frequency still bothersome.",
+        "label": "supported"
+      },
+      {
+        "claim": "The neurologic exam was intact.",
+        "evidence": "Objective: neurologic exam intact.",
+        "label": "supported"
+      },
+      {
+        "claim": "A CT Head was performed on 2026-04-04.",
+        "evidence": "'test_name': 'CT Head (no contrast)' ... 'date': '2026-04-04T16:00:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CT Head showed no acute intracranial abnormalities.",
+        "evidence": "'result': 'No acute intracranial abnormality'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current pain level is 8.",
+        "evidence": "'pain_level': 8",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure is 124/78.",
+        "evidence": "'blood_pressure': '124/78'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current heart rate is 80 bpm.",
+        "evidence": "'heart_rate': 80",
+        "label": "supported"
+      },
+      {
+        "claim": "The current temperature is 37.00\u00b0C.",
+        "evidence": "'temperature': Decimal('37.00')",
+        "label": "supported"
+      },
+      {
+        "claim": "The current oxygen saturation is 96.00%.",
+        "evidence": "'oxygen_saturation': Decimal('96.00')",
+        "label": "supported"
+      }
+    ]
+  }
+}

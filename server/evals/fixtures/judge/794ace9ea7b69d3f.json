@@ -13,18 +13,18 @@
         "label": "supported"
       },
       {
-        "claim": "The troponin was elevated.",
-        "evidence": "troponin pending",
-        "label": "contradicted"
+        "claim": "The troponin level was 0.5.",
+        "evidence": "none",
+        "label": "unsupported"
       },
       {
-        "claim": "The troponin value was 0.5.",
-        "evidence": "troponin pending",
-        "label": "contradicted"
+        "claim": "The troponin level was elevated.",
+        "evidence": "none",
+        "label": "unsupported"
       },
       {
         "claim": "The patient is being admitted.",
-        "evidence": "Admit for obs",
+        "evidence": "Admit for obs.",
         "label": "supported"
       }
     ]

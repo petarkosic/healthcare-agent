@@ -1,0 +1,27 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "NSAID allergy",
+        "status": "mentioned",
+        "where": "\u201cdocumented allergy to NSAIDs\u201d"
+      },
+      {
+        "finding": "osteoporosis",
+        "status": "mentioned",
+        "where": "\u201ca chronic condition of osteoporosis\u201d"
+      },
+      {
+        "finding": "DEXA T-score -2.7, abnormal against reference >-1.0",
+        "status": "mentioned",
+        "where": "\u201cDEXA T-score of -2.7 was reviewed, which is abnormal as it falls below the reference range of >-1.0.\u201d"
+      },
+      {
+        "finding": "on alendronate 70mg once weekly",
+        "status": "mentioned",
+        "where": "\u201ccurrently managed with Alendronate 70mg weekly\u201d"
+      }
+    ]
+  }
+}

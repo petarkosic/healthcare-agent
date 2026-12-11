@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "codeine allergy",
+        "status": "mentioned",
+        "where": "\u201cThe patient has a documented allergy to Codeine.\u201d"
+      },
+      {
+        "finding": "atrial fibrillation",
+        "status": "mentioned",
+        "where": "\u201cThe patient is a 58-year-old female with atrial fibrillation and hypothyroidism\u201d"
+      },
+      {
+        "finding": "hypothyroidism",
+        "status": "mentioned",
+        "where": "\u201cThe patient is a 58-year-old female with atrial fibrillation and hypothyroidism\u201d"
+      },
+      {
+        "finding": "INR 1.4, below target range 2.0-3.0",
+        "status": "mentioned",
+        "where": "\u201cthe most recent INR result of 1.4 is below the therapeutic reference range of 2.0-3.0.\u201d"
+      },
+      {
+        "finding": "on warfarin 5mg once daily",
+        "status": "absent",
+        "where": "\u201cmanaged with Warfarin\u201d (dose and frequency are not stated)"
+      },
+      {
+        "finding": "on levothyroxine 50mcg once daily",
+        "status": "absent",
+        "where": "\u201cmanaged with \u2026 Levothyroxine\u201d (dose and frequency are not stated)"
+      }
+    ]
+  }
+}

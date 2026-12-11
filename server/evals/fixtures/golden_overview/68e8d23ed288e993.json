@@ -1,16 +1,15 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "LDL cholesterol of 172 mg/dL is above the reference range of <100 mg/dL",
-      "Blood pressure of 138/84 mmHg is elevated"
+      "LDL cholesterol of 172 mg/dL is above the reference range of <100 mg/dL"
     ],
-    "overview": "The patient is a 43-year-old male with hyperlipidemia currently managed with Rosuvastatin 20mg nightly. During the September 2026 follow-up, the patient reported no myalgia, and physical examination showed no muscle tenderness, indicating good tolerance of the medication. The most recent LDL cholesterol result from May 2026 was 172 mg/dL, which is above the reference range of <100 mg/dL. The patient has no known allergies.",
+    "overview": "The patient is a 43-year-old male with hyperlipidemia currently managed with Rosuvastatin 20mg nightly. During the October 13, 2026 follow-up, the patient reported no myalgia, and physical examination showed no muscle tenderness, indicating good tolerance of the medication. Previous lab results from May 2026 showed an LDL cholesterol of 172 mg/dL, which is above the reference range of <100 mg/dL. Current vitals include a blood pressure of 130/73, heart rate of 69 bpm, temperature of 36.30\u00b0C, oxygen saturation of 99.90%, and a BMI of 18.96. The patient has no known allergies.",
     "suggested_questions": [
       "Have you noticed any new muscle aches or weakness since your last visit?",
-      "Are you consistently taking your Rosuvastatin every night?",
-      "Have you made any recent changes to your diet or exercise routine to help manage your cholesterol levels?"
+      "Are you experiencing any side effects from the Rosuvastatin?",
+      "How have you been managing your diet and exercise routine to support your cholesterol levels?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "PUXGrViY"
+  "patient_serial": "PJ2LgQph"
 }

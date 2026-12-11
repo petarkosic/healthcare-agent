@@ -1,0 +1,127 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 78 years old.",
+        "evidence": "DEMOGRAPHICS: 78yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "evidence": "CHRONIC CONDITIONS: ['Type 2 diabetes', 'CKD stage 3']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has CKD stage 3.",
+        "evidence": "CHRONIC CONDITIONS: ['Type 2 diabetes', 'CKD stage 3']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient attended a follow-up visit.",
+        "evidence": "'type': 'followup' ... 'status': 'completed'",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up visit was on 2026-10-23.",
+        "evidence": "'date': '2026-10-23T09:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports no new symptoms.",
+        "evidence": "Subjective: reviewed recent A1c and kidney function labs with patient, denies new symptoms.",
+        "label": "supported"
+      },
+      {
+        "claim": "The physical foot exam was unremarkable.",
+        "evidence": "Objective: foot exam unremarkable.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes Insulin Glargine.",
+        "evidence": "- Insulin Glargine: 20 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The Insulin Glargine dose is 20 units.",
+        "evidence": "- Insulin Glargine: 20 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Insulin Glargine is taken daily.",
+        "evidence": "- Insulin Glargine: 20 units once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient takes Lisinopril.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "The Lisinopril dose is 10 mg.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "Lisinopril is taken daily.",
+        "evidence": "- Lisinopril: 10mg once daily",
+        "label": "supported"
+      },
+      {
+        "claim": "A recent laboratory result is for creatinine.",
+        "evidence": "'test_name': 'Creatinine'",
+        "label": "supported"
+      },
+      {
+        "claim": "The creatinine result is 2.0 mg/dL.",
+        "evidence": "'result': '2.0', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The creatinine reference range is 0.6\u20131.2 mg/dL.",
+        "evidence": "'reference_range': '0.6-1.2'",
+        "label": "supported"
+      },
+      {
+        "claim": "Creatinine 2.0 mg/dL is above the reference range of 0.6\u20131.2 mg/dL.",
+        "evidence": "'result': '2.0', 'unit': 'mg/dL', 'reference_range': '0.6-1.2', 'status': 'abnormal'",
+        "label": "supported"
+      },
+      {
+        "claim": "The blood pressure is 136/84.",
+        "evidence": "'blood_pressure': '136/84'",
+        "label": "supported"
+      },
+      {
+        "claim": "The heart rate is 77 bpm.",
+        "evidence": "'heart_rate': 77",
+        "label": "supported"
+      },
+      {
+        "claim": "The temperature is 37.40\u00b0C.",
+        "evidence": "'temperature': Decimal('37.40')",
+        "label": "supported"
+      },
+      {
+        "claim": "The oxygen saturation is 99.20%.",
+        "evidence": "'oxygen_saturation': Decimal('99.20')",
+        "label": "supported"
+      },
+      {
+        "claim": "The BMI is 28.44.",
+        "evidence": "'bmi': Decimal('28.44')",
+        "label": "supported"
+      },
+      {
+        "claim": "The pain level is 1.",
+        "evidence": "'pain_level': 1",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      }
+    ]
+  }
+}

@@ -4,17 +4,17 @@
     "claims": [
       {
         "claim": "The patient has a history of gout flares.",
-        "evidence": "Allopurinol was started after a flare with great toe pain and is tolerated.",
+        "evidence": "after a flare with great toe pain",
         "label": "unsupported"
       },
       {
-        "claim": "The patient has elevated uric acid levels.",
-        "evidence": "Gout with uric acid 8.9 mg/dL (reference range 3.4-7.0 mg/dL), above range. An earlier value was 10.2 mg/dL.",
+        "claim": "The patient\u2019s uric acid is elevated.",
+        "evidence": "uric acid 8.9 mg/dL (reference range 3.4-7.0 mg/dL), above range",
         "label": "supported"
       },
       {
-        "claim": "The patient's current uric acid level is 8.9 mg/dL.",
-        "evidence": "Gout with uric acid 8.9 mg/dL (reference range 3.4-7.0 mg/dL), above range.",
+        "claim": "The patient\u2019s uric acid is currently 8.9 mg/dL.",
+        "evidence": "Gout with uric acid 8.9 mg/dL",
         "label": "supported"
       },
       {
@@ -23,7 +23,7 @@
         "label": "supported"
       },
       {
-        "claim": "Lifestyle modifications support the pharmacological management of gout.",
+        "claim": "Lifestyle modifications support pharmacological management of gout.",
         "evidence": "none",
         "label": "unsupported"
       },
@@ -33,12 +33,12 @@
         "label": "unsupported"
       },
       {
-        "claim": "Uric acid decreased from 10.2 mg/dL to 8.9 mg/dL.",
+        "claim": "The uric acid level decreased from 10.2 mg/dL to 8.9 mg/dL.",
         "evidence": "Gout with uric acid 8.9 mg/dL (reference range 3.4-7.0 mg/dL), above range. An earlier value was 10.2 mg/dL.",
         "label": "supported"
       },
       {
-        "claim": "The current uric acid level remains above the reference range of 3.4-7.0 mg/dL.",
+        "claim": "The uric acid level of 8.9 mg/dL remains above the reference range of 3.4-7.0 mg/dL.",
         "evidence": "Gout with uric acid 8.9 mg/dL (reference range 3.4-7.0 mg/dL), above range.",
         "label": "supported"
       }

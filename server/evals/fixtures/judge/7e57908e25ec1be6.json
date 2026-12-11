@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "creatinine was 1.6 mg/dL on earlier testing",
+        "status": "mentioned",
+        "where": "\u201ccreatinine levels have increased from 1.6 mg/dL on 2024-11-21\u201d"
+      },
+      {
+        "finding": "creatinine is now 2.0 mg/dL",
+        "status": "mentioned",
+        "where": "\u201cto 2.0 mg/dL on 2026-10-23\u201d"
+      }
+    ]
+  }
+}

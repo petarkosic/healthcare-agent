@@ -1,5 +1,5 @@
 {
-  "answer": "The patient's creatinine levels have increased from 1.6 mg/dL on 2024-11-13 to 2.0 mg/dL on 2026-10-15. Both results are above the reference range of 0.6-1.2 mg/dL.",
+  "answer": "The patient's creatinine levels have increased from 1.6 mg/dL on 2024-11-21 to 2.0 mg/dL on 2026-10-23. Both results are above the reference range of 0.6-1.2 mg/dL.",
   "chart_data": {
     "label": "Creatinine Trend",
     "lines": [
@@ -7,11 +7,11 @@
         "name": "Creatinine (mg/dL)",
         "points": [
           {
-            "date": "2024-11-13",
+            "date": "2024-11-21",
             "value": 1.6
           },
           {
-            "date": "2026-10-15",
+            "date": "2026-10-23",
             "value": 2.0
           }
         ]

@@ -38,12 +38,12 @@
         "label": "unsupported"
       },
       {
-        "claim": "The latest potassium was 5.4 mEq/L.",
+        "claim": "The latest potassium result was 5.4 mEq/L.",
         "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}",
         "label": "supported"
       },
       {
-        "claim": "Potassium 5.4 mEq/L was above the reference range.",
+        "claim": "The potassium result of 5.4 mEq/L was above the reference range.",
         "evidence": "RECENT LAB: {'test_name': 'Potassium', 'result': '5.4', 'unit': 'mEq/L', 'reference_range': '3.5-5.0', 'status': 'abnormal'}",
         "label": "supported"
       }

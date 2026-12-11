@@ -1,0 +1,87 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 26 years old.",
+        "evidence": "DEMOGRAPHICS: 26yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient received a tetanus booster vaccination.",
+        "evidence": "'chief_complaint': 'Tetanus booster vaccination'; 'routine immunization administered without immediate reaction.'",
+        "label": "supported"
+      },
+      {
+        "claim": "The tetanus booster vaccination occurred on 2026-10-25.",
+        "evidence": "'date': '2026-10-25T08:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient tolerated the procedure well.",
+        "evidence": "patient tolerating vaccination well",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no immediate systemic symptoms.",
+        "evidence": "denies fever or systemic symptoms; routine immunization administered without immediate reaction.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had no immediate injection site reactions.",
+        "evidence": "injection site without erythema or induration; routine immunization administered without immediate reaction.",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure was 129/77.",
+        "evidence": "'blood_pressure': '129/77'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current heart rate was 62 bpm.",
+        "evidence": "'heart_rate': 62",
+        "label": "supported"
+      },
+      {
+        "claim": "The current temperature was 36.10\u00b0C.",
+        "evidence": "'temperature': Decimal('36.10')",
+        "label": "supported"
+      },
+      {
+        "claim": "The current oxygen saturation was 96.20%.",
+        "evidence": "'oxygen_saturation': Decimal('96.20')",
+        "label": "supported"
+      },
+      {
+        "claim": "The current BMI was 29.56.",
+        "evidence": "'bmi': Decimal('29.56')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no active medications.",
+        "evidence": "ACTIVE MEDICATIONS: No active medications",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient had a previous CBC-WBC test.",
+        "evidence": "'test_name': 'CBC - WBC'; 'date': '2026-06-06T09:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC result was 6.2 x10^9/L.",
+        "evidence": "'result': '6.2', 'unit': 'x10^9/L'",
+        "label": "supported"
+      },
+      {
+        "claim": "The CBC-WBC result was within the normal reference range.",
+        "evidence": "'reference_range': '4.0-11.0', 'status': 'normal'",
+        "label": "supported"
+      }
+    ]
+  }
+}

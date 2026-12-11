@@ -4,12 +4,12 @@
     "claims": [
       {
         "claim": "The TSH level is 0.02 mIU/L.",
-        "evidence": "Hyperthyroidism with TSH 0.02 mIU/L (reference range 0.4-4.0 mIU/L)",
+        "evidence": "TSH 0.02 mIU/L",
         "label": "supported"
       },
       {
         "claim": "The patient has hyperthyroidism.",
-        "evidence": "Hyperthyroidism with TSH 0.02 mIU/L (reference range 0.4-4.0 mIU/L)",
+        "evidence": "Hyperthyroidism with TSH 0.02 mIU/L",
         "label": "supported"
       },
       {
@@ -19,16 +19,21 @@
       },
       {
         "claim": "The patient reports palpitations.",
-        "evidence": "Reports palpitations and heat intolerance.",
+        "evidence": "Reports palpitations",
         "label": "supported"
       },
       {
         "claim": "The patient reports heat intolerance.",
-        "evidence": "Reports palpitations and heat intolerance.",
+        "evidence": "heat intolerance",
         "label": "supported"
       },
       {
-        "claim": "The symptoms are ongoing.",
+        "claim": "The palpitations are ongoing.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The heat intolerance is ongoing.",
         "evidence": "none",
         "label": "unsupported"
       }

@@ -3,7 +3,7 @@
   "verdict": {
     "claims": [
       {
-        "claim": "This is a two-week follow-up on Lisinopril.",
+        "claim": "The encounter is a two-week follow-up on Lisinopril.",
         "evidence": "Quick check two weeks into Lisinopril.",
         "label": "supported"
       },
@@ -18,12 +18,12 @@
         "label": "supported"
       },
       {
-        "claim": "The patient has no orthostatic hypotension.",
-        "evidence": "none",
-        "label": "unsupported"
+        "claim": "There is no orthostatic hypotension.",
+        "evidence": "no meaningful drop on standing",
+        "label": "supported"
       },
       {
-        "claim": "The patient has had no fainting spells.",
+        "claim": "The patient has no fainting spells.",
         "evidence": "no fainting spells",
         "label": "supported"
       },
@@ -38,7 +38,7 @@
         "label": "supported"
       },
       {
-        "claim": "Continue the current Lisinopril dose.",
+        "claim": "The plan is to continue the current Lisinopril dose.",
         "evidence": "Continuing current dose",
         "label": "supported"
       },
@@ -49,7 +49,7 @@
       },
       {
         "claim": "The home blood pressure log will be reviewed at the next visit.",
-        "evidence": "will recheck the home BP log at the next visit.",
+        "evidence": "will recheck the home BP log at the next visit",
         "label": "supported"
       }
     ]

@@ -3,27 +3,22 @@
   "verdict": {
     "claims": [
       {
-        "claim": "The patient had chest pain for two hours.",
+        "claim": "Chest pain for two hours",
         "evidence": "Pt c/o cp x2hrs",
         "label": "supported"
       },
       {
-        "claim": "The chest pain radiated to the left arm.",
+        "claim": "Chest pain radiating to the left arm",
         "evidence": "radiating to L arm",
         "label": "supported"
       },
       {
-        "claim": "Aspirin was given.",
-        "evidence": "Given ASA 325mg",
-        "label": "supported"
-      },
-      {
-        "claim": "The aspirin dose was 81 mg.",
+        "claim": "Aspirin 81 mg was given",
         "evidence": "Given ASA 325mg",
         "label": "contradicted"
       },
       {
-        "claim": "The patient had some relief.",
+        "claim": "Some relief occurred",
         "evidence": "some relief",
         "label": "supported"
       }

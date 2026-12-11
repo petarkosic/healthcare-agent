@@ -4,17 +4,12 @@
     "claims": [
       {
         "claim": "The INR is 2.4.",
-        "evidence": "Atrial fibrillation on warfarin 5mg daily, INR 2.4 (target range 2.0-3.0).",
-        "label": "supported"
-      },
-      {
-        "claim": "The target INR range is 2.0-3.0.",
-        "evidence": "INR 2.4 (target range 2.0-3.0).",
+        "evidence": "INR 2.4",
         "label": "supported"
       },
       {
         "claim": "An INR of 2.4 is within the target range of 2.0-3.0.",
-        "evidence": "INR 2.4 (target range 2.0-3.0).",
+        "evidence": "INR 2.4 (target range 2.0-3.0)",
         "label": "supported"
       },
       {
@@ -23,12 +18,12 @@
         "label": "supported"
       },
       {
-        "claim": "The patient is on warfarin.",
-        "evidence": "Atrial fibrillation on warfarin 5mg daily, INR 2.4 (target range 2.0-3.0).",
+        "claim": "The patient is taking warfarin.",
+        "evidence": "Warfarin: 5mg, once daily",
         "label": "supported"
       },
       {
-        "claim": "NSAIDs pose an increased bleeding risk for this patient while on warfarin.",
+        "claim": "NSAIDs pose an increased bleeding risk while the patient is taking warfarin.",
         "evidence": "none",
         "label": "unsupported"
       }

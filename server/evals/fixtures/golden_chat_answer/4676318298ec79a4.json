@@ -1,5 +1,5 @@
 {
-  "answer": "There is no information regarding the patient's family history of heart disease documented in the available clinical notes.",
+  "answer": "I have reviewed the available clinical notes, and there is no documented information regarding the patient's family history of heart disease.",
   "chart_data": null,
   "tool_calls": [
     {

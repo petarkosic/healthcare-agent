@@ -8,7 +8,7 @@
         "label": "supported"
       },
       {
-        "claim": "The patient has early diabetic peripheral neuropathy.",
+        "claim": "The patient had early diabetic peripheral neuropathy.",
         "evidence": "Assessment: early diabetic peripheral neuropathy.",
         "label": "supported"
       },

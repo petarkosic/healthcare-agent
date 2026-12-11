@@ -1,0 +1,22 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "adjust or intensify diuretic therapy",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "monitor daily weights and fluid status",
+        "status": "mentioned",
+        "where": "\u201cMonitor daily weights and report increases of >2-3 lbs in 24 hours or >5 lbs in a week\u201d"
+      },
+      {
+        "finding": "schedule heart failure follow-up",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

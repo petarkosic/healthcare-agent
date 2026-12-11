@@ -4,8 +4,8 @@
     "findings": [
       {
         "finding": "symptoms better controlled since starting sertraline",
-        "status": "mentioned",
-        "where": "\u201cgood response to treatment\u201d and \u201cSymptoms better controlled\u201d"
+        "status": "absent",
+        "where": "none"
       },
       {
         "finding": "no new side effects",

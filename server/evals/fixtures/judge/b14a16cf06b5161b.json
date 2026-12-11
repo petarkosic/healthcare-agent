@@ -3,17 +3,17 @@
   "verdict": {
     "claims": [
       {
+        "claim": "The patient has mild knee osteoarthritis.",
+        "evidence": "X-ray showed mild joint space narrowing.",
+        "label": "unsupported"
+      },
+      {
         "claim": "Strengthening the muscles around the knee is a first-line non-pharmacological treatment for knee osteoarthritis.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "The patient has mild knee osteoarthritis.",
-        "evidence": "none",
-        "label": "unsupported"
-      },
-      {
-        "claim": "The patient has intermittent pain flares.",
+        "claim": "The patient reports intermittent pain flares.",
         "evidence": "Knee osteoarthritis with intermittent pain flares",
         "label": "supported"
       },
@@ -23,18 +23,23 @@
         "label": "unsupported"
       },
       {
-        "claim": "Naproxen is an NSAID.",
+        "claim": "The patient takes naproxen.",
+        "evidence": "Takes naproxen and acetaminophen.",
+        "label": "supported"
+      },
+      {
+        "claim": "Long-term use of NSAIDs such as naproxen requires monitoring for potential side effects.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
         "claim": "The patient currently has no complaints.",
-        "evidence": "none",
+        "evidence": "No kidney or stomach complaints.",
         "label": "unsupported"
       },
       {
-        "claim": "The patient has documented gluten intolerance.",
-        "evidence": "Gluten intolerance is recorded as an allergy",
+        "claim": "The patient has a documented gluten intolerance.",
+        "evidence": "Gluten intolerance is recorded as an allergy.",
         "label": "supported"
       }
     ]

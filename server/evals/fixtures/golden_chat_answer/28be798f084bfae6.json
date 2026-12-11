@@ -1,5 +1,5 @@
 {
-  "answer": "Yes, the patient's bone density has changed. The DEXA T-score was -2.2 on February 21, 2025, and decreased to -2.7 on June 1, 2026, indicating a decline in bone density. Following the June 2026 results, the patient was started on alendronate therapy, which they have continued as of their most recent follow-up on December 31, 2026.",
+  "answer": "The patient's bone density has shown a decline between the recorded DEXA scans. The T-score was -2.2 on 2025-03-01 and decreased to -2.7 on 2026-06-09. The patient is currently on bisphosphonate therapy (alendronate) to manage osteoporosis, with ongoing monitoring of calcium and vitamin D intake and fall-risk precautions.",
   "chart_data": {
     "label": "DEXA T-score Trend",
     "lines": [
@@ -7,11 +7,11 @@
         "name": "T-score",
         "points": [
           {
-            "date": "2025-02-21",
+            "date": "2025-03-01",
             "value": -2.2
           },
           {
-            "date": "2026-06-01",
+            "date": "2026-06-09",
             "value": -2.7
           }
         ]
@@ -29,6 +29,18 @@
     {
       "args": {
         "test_name": "DEXA"
+      },
+      "tool": "get_labs"
+    },
+    {
+      "args": {
+        "query": "DEXA T-score 2027-01-08"
+      },
+      "tool": "search_notes"
+    },
+    {
+      "args": {
+        "test_name": "DEXA T-score"
       },
       "tool": "get_labs"
     }

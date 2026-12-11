@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The note was from November 21, 2024.",
+        "evidence": "[2024-11-21]",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no dizziness since the diuretic dose change.",
+        "evidence": "No dizziness or excessive urination since the diuretic dose change",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no excessive urination since the diuretic dose change.",
+        "evidence": "No dizziness or excessive urination since the diuretic dose change",
+        "label": "supported"
+      },
+      {
+        "claim": "There was no orthostatic drop on exam.",
+        "evidence": "no orthostatic drop on exam",
+        "label": "supported"
+      },
+      {
+        "claim": "The electrolytes were reviewed.",
+        "evidence": "electrolytes reviewed and fine",
+        "label": "supported"
+      },
+      {
+        "claim": "The electrolytes were within normal limits.",
+        "evidence": "electrolytes reviewed and fine",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient was tolerating the current dose well.",
+        "evidence": "Tolerating the current dose well.",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to continue the regimen as-is.",
+        "evidence": "Continuing as-is",
+        "label": "supported"
+      },
+      {
+        "claim": "The plan was to recheck electrolytes at the next visit.",
+        "evidence": "will recheck electrolytes at the next visit.",
+        "label": "supported"
+      }
+    ]
+  }
+}

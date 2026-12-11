@@ -27,10 +27,10 @@
     {
       "follow_up": {
         "offset_days": 28,
-        "reason": "Assess pulmonary function and medication efficacy."
+        "reason": "Assess respiratory function and medication efficacy."
       },
-      "priority": "high",
-      "reason": "Co-existing COPD complicates the management of exertional dyspnea and requires stabilization alongside heart failure treatment.",
+      "priority": "routine",
+      "reason": "Co-existing COPD complicates the clinical picture of exertional dyspnea and requires stable management alongside heart failure treatment.",
       "recommendation": "Evaluate COPD management and optimize respiratory status"
     }
   ]

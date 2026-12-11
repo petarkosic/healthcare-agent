@@ -1,0 +1,52 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient's kidney and diabetes labs are monitored in conjunction with their chronic conditions.",
+        "evidence": "[2024-11-21] Subjective: reviewed home glucose log alongside recent kidney function results ... Assessment: type 2 diabetes and chronic kidney disease, managed together this visit. Plan: continue current regimen for both conditions, recheck combined labs in 3 months.",
+        "label": "supported"
+      },
+      {
+        "claim": "On November 21, 2024, home glucose logs were reviewed alongside kidney function results.",
+        "evidence": "[2024-11-21] Subjective: reviewed home glucose log alongside recent kidney function results",
+        "label": "supported"
+      },
+      {
+        "claim": "On November 21, 2024, the plan was to recheck the combined labs in 3 months.",
+        "evidence": "[2024-11-21] Plan: continue current regimen for both conditions, recheck combined labs in 3 months.",
+        "label": "supported"
+      },
+      {
+        "claim": "Creatinine and potassium are monitored.",
+        "evidence": "[2026-05-04] Assessment:chronic kidney disease, renal function trending per recent labs. Plan:continue renoprotective regimen, monitor potassium and creatinine",
+        "label": "supported"
+      },
+      {
+        "claim": "Creatinine and potassium are monitored frequently.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "Creatinine and potassium are sometimes rechecked in response to medication changes.",
+        "evidence": "[2026-12-27] Recheck creatinine and potassium after ACE-inhibitor dose change",
+        "label": "supported"
+      },
+      {
+        "claim": "An ACE-inhibitor dose change occurred in December 2026.",
+        "evidence": "[2026-12-27] Recheck creatinine and potassium after ACE-inhibitor dose change",
+        "label": "supported"
+      },
+      {
+        "claim": "Creatinine and potassium are monitored as part of chronic kidney disease management.",
+        "evidence": "[2026-10-03] Assessment: chronic kidney disease stage 3, renal function being tracked. Plan: continue renoprotective measures, recheck creatinine and potassium.",
+        "label": "supported"
+      },
+      {
+        "claim": "This monitoring is routine.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

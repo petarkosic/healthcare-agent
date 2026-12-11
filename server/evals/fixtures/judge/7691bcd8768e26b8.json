@@ -3,13 +3,18 @@
   "verdict": {
     "claims": [
       {
-        "claim": "BNP is elevated at 620 pg/mL.",
+        "claim": "BNP was 620 pg/mL.",
+        "evidence": "BNP 620 pg/mL",
+        "label": "supported"
+      },
+      {
+        "claim": "BNP of 620 pg/mL was elevated.",
         "evidence": "BNP 620 pg/mL (reference range <100 pg/mL), critically elevated at the acute presentation",
         "label": "supported"
       },
       {
         "claim": "Weight gain was reported.",
-        "evidence": "with weight gain and exertional dyspnea reported since.",
+        "evidence": "with weight gain and exertional dyspnea reported since",
         "label": "supported"
       },
       {
@@ -18,18 +23,23 @@
         "label": "supported"
       },
       {
-        "claim": "There was an acute presentation with BNP of 620 pg/mL.",
+        "claim": "The acute presentation involved a BNP of 620 pg/mL.",
         "evidence": "BNP 620 pg/mL (reference range <100 pg/mL), critically elevated at the acute presentation",
         "label": "supported"
       },
       {
-        "claim": "The patient has COPD symptoms.",
+        "claim": "The patient has COPD.",
+        "evidence": "Heart failure and COPD.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has symptoms attributable to COPD.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
         "claim": "Exertional dyspnea was reported.",
-        "evidence": "with weight gain and exertional dyspnea reported since.",
+        "evidence": "with weight gain and exertional dyspnea reported since",
         "label": "supported"
       }
     ]

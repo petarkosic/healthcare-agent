@@ -8,7 +8,7 @@
         "label": "supported"
       },
       {
-        "claim": "The chest pain had lasted for two hours.",
+        "claim": "The chest pain had been present for two hours.",
         "evidence": "cp x2hrs",
         "label": "supported"
       },

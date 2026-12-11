@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient has been making good progress with the cardiac rehabilitation programme.",
+        "evidence": "[2025-03-01] Assessment: cardiac condition, good progress with rehab program.",
+        "label": "supported"
+      },
+      {
+        "claim": "The most recent cardiac rehabilitation progress check was on 2026-12-28.",
+        "evidence": "[2026-12-28] Cardiac rehab progress check",
+        "label": "supported"
+      },
+      {
+        "claim": "As of the 2026-12-28 progress check, the patient had been encouraged to continue with the programme.",
+        "evidence": "none",
+        "label": "unsupported"
+      },
+      {
+        "claim": "On 2025-03-01, the patient reported attending cardiac rehabilitation sessions regularly.",
+        "evidence": "[2025-03-01] Subjective: reports attending cardiac rehab sessions regularly",
+        "label": "supported"
+      },
+      {
+        "claim": "On 2025-03-01, the patient denied chest pain with exertion.",
+        "evidence": "[2025-03-01] Subjective: reports attending cardiac rehab sessions regularly, denies chest pain or dyspnea with exertion.",
+        "label": "supported"
+      },
+      {
+        "claim": "On 2025-03-01, the patient denied dyspnea with exertion.",
+        "evidence": "[2025-03-01] Subjective: reports attending cardiac rehab sessions regularly, denies chest pain or dyspnea with exertion.",
+        "label": "supported"
+      }
+    ]
+  }
+}

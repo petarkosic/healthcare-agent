@@ -8,27 +8,17 @@
         "label": "supported"
       },
       {
-        "claim": "The pain was severe.",
+        "claim": "The patient had severe pain in the right great toe.",
         "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
         "label": "supported"
       },
       {
-        "claim": "The pain was in the right great toe.",
+        "claim": "The patient had swelling in the right great toe.",
         "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
         "label": "supported"
       },
       {
-        "claim": "There was swelling of the right great toe.",
-        "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
-        "label": "supported"
-      },
-      {
-        "claim": "The swelling had a sudden onset overnight.",
-        "evidence": "reports sudden onset severe pain and swelling of the right great toe overnight",
-        "label": "supported"
-      },
-      {
-        "claim": "The patient denies trauma.",
+        "claim": "The patient denied trauma.",
         "evidence": "denies trauma",
         "label": "supported"
       },
@@ -54,7 +44,7 @@
       },
       {
         "claim": "The assessment was an acute gout flare.",
-        "evidence": "Assessment: acute gout flare, classic presentation.",
+        "evidence": "acute gout flare, classic presentation",
         "label": "supported"
       },
       {

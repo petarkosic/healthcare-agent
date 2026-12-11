@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "warfarin 5mg once daily",
+        "status": "mentioned",
+        "where": "Warfarin (5mg once daily)"
+      },
+      {
+        "finding": "metoprolol 25mg twice daily",
+        "status": "mentioned",
+        "where": "Metoprolol (25mg twice daily)"
+      }
+    ]
+  }
+}

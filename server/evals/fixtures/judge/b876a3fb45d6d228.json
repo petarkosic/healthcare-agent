@@ -23,7 +23,7 @@
         "label": "supported"
       },
       {
-        "claim": "The shortness of breath is worse with exertion.",
+        "claim": "The shortness of breath worsens with exertion.",
         "evidence": "worse w/ exertion",
         "label": "supported"
       },
@@ -33,13 +33,13 @@
         "label": "supported"
       },
       {
-        "claim": "The patient uses two pillows for orthopnea.",
+        "claim": "The patient uses two pillows.",
         "evidence": "2 pillow",
         "label": "supported"
       },
       {
         "claim": "The patient has bilateral lower extremity edema.",
-        "evidence": "bilat LE edema",
+        "evidence": "bilat LE edema 2+",
         "label": "supported"
       },
       {
@@ -48,12 +48,7 @@
         "label": "supported"
       },
       {
-        "claim": "The patient gained 4 lbs.",
-        "evidence": "wt up 4lb",
-        "label": "supported"
-      },
-      {
-        "claim": "The 4-lb weight gain occurred over the past week.",
+        "claim": "The patient gained 4 lbs over the past week.",
         "evidence": "wt up 4lb since last wk",
         "label": "supported"
       },
@@ -63,32 +58,32 @@
         "label": "supported"
       },
       {
-        "claim": "The clinical presentation is consistent with fluid overload.",
+        "claim": "The presentation is consistent with fluid overload.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "The clinical presentation is consistent with decompensated heart failure.",
+        "claim": "The presentation is consistent with decompensated heart failure.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "Furosemide is to be increased from 40 mg daily to 40 mg twice daily.",
+        "claim": "Furosemide is being increased from 40 mg daily to 40 mg twice daily.",
         "evidence": "cont furosemide 40 daily, inc to bid",
         "label": "supported"
       },
       {
-        "claim": "The patient is to follow up in 1 week.",
+        "claim": "Follow-up is planned in 1 week.",
         "evidence": "f/u 1wk",
         "label": "supported"
       },
       {
-        "claim": "The follow-up is at a clinic.",
+        "claim": "The follow-up is specifically at a clinic.",
         "evidence": "none",
         "label": "unsupported"
       },
       {
-        "claim": "The patient is to proceed to the ED if symptoms worsen.",
+        "claim": "The patient should proceed to the ED if symptoms worsen.",
         "evidence": "ED if worse",
         "label": "supported"
       }

@@ -1,16 +1,10 @@
 {
-  "answer": "The patient has shown good progress with the cardiac rehabilitation programme. In a progress check on February 21, 2025, the patient reported attending sessions regularly and denied experiencing chest pain or dyspnea with exertion. The assessment at that time noted good progress, and the plan was to continue the programme and encourage a gradual increase in activity. While a cardiac rehab progress check was also noted on December 20, 2026, the specific details of that encounter were not retrieved.",
+  "answer": "The patient has been making good progress with the cardiac rehabilitation programme. As of the most recent progress check on 2026-12-28, the patient has been encouraged to continue with the programme. In previous notes (2025-03-01), the patient reported attending sessions regularly and denied experiencing chest pain or dyspnea with exertion.",
   "chart_data": null,
   "tool_calls": [
     {
       "args": {
         "query": "cardiac rehabilitation programme"
-      },
-      "tool": "search_notes"
-    },
-    {
-      "args": {
-        "query": "cardiac rehab progress check 2026-12-20"
       },
       "tool": "search_notes"
     }

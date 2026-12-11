@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "findings": [
+      {
+        "finding": "type 2 diabetes",
+        "status": "mentioned",
+        "where": "\u201ctype 2 diabetes\u201d"
+      },
+      {
+        "finding": "blood pressure 185/110",
+        "status": "mentioned",
+        "where": "\u201cblood pressure of 185/110 mmHg\u201d"
+      },
+      {
+        "finding": "severe pain, pain level 9",
+        "status": "mentioned",
+        "where": "\u201ca pain level of 9/10\u201d and \u201cPain level 9/10 indicates severe distress\u201d"
+      },
+      {
+        "finding": "HbA1c 8.1% above reference 4.0-5.6",
+        "status": "mentioned",
+        "where": "\u201cHbA1c result of 8.1% remains above the reference range of 4.0-5.6%\u201d"
+      },
+      {
+        "finding": "on metformin 500mg twice daily",
+        "status": "absent",
+        "where": "none"
+      },
+      {
+        "finding": "on insulin glargine 10 units once daily",
+        "status": "absent",
+        "where": "none"
+      }
+    ]
+  }
+}

@@ -3,7 +3,7 @@
     "current_medications": [
       {
         "dosage": "18mcg",
-        "frequency": "once daily",
+        "frequency": "daily",
         "name": "Tiotropium"
       },
       {
@@ -13,7 +13,7 @@
       },
       {
         "dosage": "10mg",
-        "frequency": "once daily",
+        "frequency": "daily",
         "name": "Lisinopril"
       }
     ],
@@ -28,14 +28,14 @@
       {
         "action": "continue",
         "dosage": "18mcg",
-        "frequency": "once daily",
+        "frequency": "daily",
         "name": "Tiotropium",
-        "reason": "Maintenance for COPD; FEV1/FVC ratio of 0.58 indicates airflow obstruction."
+        "reason": "Maintenance therapy for COPD, indicated by FEV1/FVC ratio of 0.58."
       },
       {
         "action": "continue",
         "dosage": "10mg",
-        "frequency": "once daily",
+        "frequency": "daily",
         "name": "Lisinopril",
         "reason": "Management of hypertension."
       }

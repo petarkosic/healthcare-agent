@@ -1,18 +1,17 @@
 {
   "ai_overview": {
     "critical_alerts": [
-      "Heart rate of 111 bpm is elevated",
-      "INR result of 1.4 is below the therapeutic reference range of 2.0-3.0",
-      "Documented allergy to Codeine"
+      "INR result of 1.4 is below the therapeutic reference range of 2.0-3.0, indicating a need for anticoagulation management.",
+      "Heart rate of 98 is at the high end of the normal resting range."
     ],
-    "overview": "The patient is a 58-year-old female with atrial fibrillation and hypothyroidism, currently managed with Warfarin, Metoprolol, and Levothyroxine. The patient has a documented allergy to Codeine. During the most recent specialist visit, the patient reported no palpitations or bleeding. While the rhythm is controlled, the most recent INR result of 1.4 is below the therapeutic reference range of 2.0-3.0. Current vitals show a heart rate of 111 bpm, which is elevated, while blood pressure of 120/81 mmHg, temperature of 37.00\u00b0C, and oxygen saturation of 99.30% are within normal limits.",
+    "overview": "The patient is a 58-year-old female with atrial fibrillation and hypothyroidism, currently managed with Warfarin, Metoprolol, and Levothyroxine. The patient has a documented allergy to Codeine. During the most recent specialist visit, the patient reported no palpitations or bleeding. The patient's rhythm is currently controlled, though the most recent INR result of 1.4 is below the therapeutic reference range of 2.0-3.0. Current vitals include a blood pressure of 115/70, heart rate of 98, temperature of 36.10, oxygen saturation of 97.20, and BMI of 19.69.",
     "suggested_questions": [
       "Have you noticed any new symptoms such as dizziness, shortness of breath, or chest discomfort?",
-      "Are you strictly adhering to your daily Warfarin dosage as prescribed?",
-      "Have you started any new medications, supplements, or herbal remedies that might interfere with your anticoagulation therapy?",
-      "Have you experienced any unusual bruising or bleeding since your last visit?"
+      "Are you experiencing any signs of abnormal bleeding or bruising?",
+      "Are you strictly adhering to your daily Warfarin dosage schedule?",
+      "Have you started any new medications, supplements, or herbal remedies that might interact with your blood thinners?"
     ]
   },
   "chroma_sources": 1,
-  "patient_serial": "PjLqaDTc"
+  "patient_serial": "PLrsrChh"
 }

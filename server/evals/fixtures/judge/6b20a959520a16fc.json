@@ -1,0 +1,37 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "Hemoglobin is currently 9.6 g/dL.",
+        "evidence": "hemoglobin 9.6 g/dL",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has iron deficiency anemia.",
+        "evidence": "Iron deficiency anemia",
+        "label": "supported"
+      },
+      {
+        "claim": "The hemoglobin has improved from 8.2 g/dL.",
+        "evidence": "up from 8.2 g/dL earlier",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has a documented latex allergy.",
+        "evidence": "Documented latex allergy.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reports fatigue.",
+        "evidence": "Reports fatigue.",
+        "label": "supported"
+      },
+      {
+        "claim": "The fatigue is associated with the hemoglobin level of 9.6 g/dL.",
+        "evidence": "none",
+        "label": "unsupported"
+      }
+    ]
+  }
+}

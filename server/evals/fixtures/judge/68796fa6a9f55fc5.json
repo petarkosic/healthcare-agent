@@ -1,0 +1,92 @@
+{
+  "judge_model": "gpt-6-luna",
+  "verdict": {
+    "claims": [
+      {
+        "claim": "The patient is 43 years old.",
+        "evidence": "DEMOGRAPHICS: 43yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is male.",
+        "evidence": "DEMOGRAPHICS: 43yo Male",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has hyperlipidemia.",
+        "evidence": "CHRONIC CONDITIONS: ['Hyperlipidemia']",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient is currently managed with rosuvastatin 20 mg nightly.",
+        "evidence": "ACTIVE MEDICATIONS:\n                - Rosuvastatin: 20mg once nightly",
+        "label": "supported"
+      },
+      {
+        "claim": "The follow-up occurred on October 13, 2026.",
+        "evidence": "'date': '2026-10-13T13:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient reported no myalgia.",
+        "evidence": "Subjective: denies myalgia since starting rosuvastatin.",
+        "label": "supported"
+      },
+      {
+        "claim": "Physical examination showed no muscle tenderness.",
+        "evidence": "Objective: no muscle tenderness on exam.",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient tolerated the medication well.",
+        "evidence": "Assessment: hyperlipidemia, tolerating statin therapy well.",
+        "label": "supported"
+      },
+      {
+        "claim": "The lab result was from May 2026.",
+        "evidence": "'date': '2026-05-19T08:30:00+00:00'",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL cholesterol result was 172 mg/dL.",
+        "evidence": "'test_name': 'LDL Cholesterol', 'result': '172', 'unit': 'mg/dL'",
+        "label": "supported"
+      },
+      {
+        "claim": "The LDL cholesterol result of 172 mg/dL is above the reference range of <100 mg/dL.",
+        "evidence": "'result': '172', 'unit': 'mg/dL', 'reference_range': '<100'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current blood pressure was 130/73.",
+        "evidence": "'blood_pressure': '130/73'",
+        "label": "supported"
+      },
+      {
+        "claim": "The current heart rate was 69 bpm.",
+        "evidence": "'heart_rate': 69",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The current temperature was 36.30\u00b0C.",
+        "evidence": "'temperature': Decimal('36.30')",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The current oxygen saturation was 99.90%.",
+        "evidence": "'oxygen_saturation': Decimal('99.90')",
+        "label": "unsupported"
+      },
+      {
+        "claim": "The current BMI was 18.96.",
+        "evidence": "'bmi': Decimal('18.96')",
+        "label": "supported"
+      },
+      {
+        "claim": "The patient has no known allergies.",
+        "evidence": "ALLERGIES: None",
+        "label": "supported"
+      }
+    ]
+  }
+}

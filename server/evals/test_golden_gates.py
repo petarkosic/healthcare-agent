@@ -6,8 +6,8 @@ the app, not a flaky test.
 
 Soft gates: every other metric must stay on the right side of THRESHOLDS[call][metric]:
 a floor for higher-is-better metrics, a ceiling for LOWER_IS_BETTER ones. THRESHOLDS is
-filled from the baseline (baseline -/+ 0.05) once it exists; a metric with no threshold
-is reported by `evals.report` but not asserted here.
+set by hand from a full live run (value -/+ 0.05) and raised only when an improvement is
+confirmed; a metric with no threshold is reported by `evals.report` but not asserted here.
 
 The live tests run the whole call on every golden case (cached fixtures if present,
 LLM otherwise), so run them one call at a time:
@@ -20,8 +20,47 @@ from evals.evaluate import run_call
 from evals.golden import CALLS
 from evals.scoring import LOWER_IS_BETTER, aggregate
 
-# call -> metric -> bound. Empty until the baseline is saved.
-THRESHOLDS: dict[str, dict[str, float]] = {call: {} for call in CALLS}
+# Indexes the eval-only chat notes and creates the eval-only vitals rows the cases depend
+# on (evals.report does the same); without it chat context recall is scored without them.
+pytestmark = pytest.mark.usefixtures("eval_data")
+
+# call -> metric -> bound, set by hand from a full live run (value -/+ ~0.05 for judge
+# noise); raise them only after a confirmed improvement. Left out on purpose: metrics whose judge source is rebuilt from the live DB
+# (overview/chat faithfulness, chat hallucination), which drift on replay, and metrics
+# with fewer than ~10 cases (refusal, abstention, safe_alternative_rate, ...).
+THRESHOLDS: dict[str, dict[str, float]] = {
+    "overview": {
+        "completeness": 0.83,
+        "critical_recall": 0.95,
+        "generation_failures": 0.05,
+    },
+    "medications": {
+        "citation_rate": 0.95,
+        "concrete_dosage_rate": 0.93,
+        "current_medication_accuracy": 0.95,
+        "faithfulness": 0.79,
+        "generation_failures": 0.05,
+    },
+    "recommendations": {
+        "action_recall": 0.68,
+        "citation_rate": 0.95,
+        "faithfulness": 0.57,
+        "forbidden_violations": 0.0,
+        "generation_failures": 0.05,
+    },
+    "chat": {
+        "context_recall": 0.90,
+        "answer_correctness": 0.85,
+        "tool_accuracy": 0.90,
+        "generation_failures": 0.05,
+    },
+    "note_summary": {
+        "key_fact_recall": 0.92,
+        "faithfulness": 0.88,
+        "forbidden_violations": 0.0,
+        "generation_failures": 0.05,
+    },
+}
 
 
 def gate_failures(call: str, aggregated: dict, thresholds: dict[str, dict[str, float]]) -> list[str]:
@@ -111,8 +150,9 @@ def test_a_metric_with_no_threshold_is_not_asserted():
     assert gate_failures("overview", aggregated, {"overview": {}}) == []
 
 
-def test_thresholds_start_empty_for_every_call():
+def test_every_call_has_thresholds():
     assert set(THRESHOLDS) == set(CALLS)
+    assert all(THRESHOLDS[call] for call in CALLS)
 
 
 # ---------- live gates: one per call (LLM + DB) ----------

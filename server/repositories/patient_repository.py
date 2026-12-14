@@ -121,21 +121,39 @@ class PatientRepository(BaseRepository):
     def get_patients(self, doctor_serial_number: str, limit: int = 100, offset: int = 0):
         return self._execute_query(
             """
+            WITH visit_stats AS (
+                SELECT
+                    patient_serial_number,
+                    COUNT(*) AS total_visits,
+                    MAX(visit_date) FILTER (WHERE status = 'completed') AS last_visit_date
+                FROM visits
+                WHERE doctor_serial_number = %s
+                GROUP BY patient_serial_number
+            ),
+            patient_page AS (
+                SELECT
+                    p.patient_serial_number, p.first_name, p.last_name,
+                    p.date_of_birth, p.gender, p.created_at,
+                    v.total_visits, v.last_visit_date
+                FROM patients p
+                JOIN visit_stats v ON p.patient_serial_number = v.patient_serial_number
+                ORDER BY p.created_at DESC
+                LIMIT %s OFFSET %s
+            )
             SELECT
                 p.patient_serial_number,
                 p.first_name || ' ' || p.last_name AS full_name,
                 EXTRACT(YEAR FROM AGE(CURRENT_DATE, p.date_of_birth)) AS age,
                 p.gender,
-                COUNT(DISTINCT v.visit_id) AS total_visits,
-                MAX(CASE WHEN v.status = 'completed' THEN v.visit_date END) AS last_visit_date,
-                COUNT(DISTINCT m.medication_id) AS active_medications_count
-            FROM patients p
-            JOIN visits v ON p.patient_serial_number = v.patient_serial_number
-            LEFT JOIN medications m ON p.patient_serial_number = m.patient_serial_number AND m.status = 'active'
-            WHERE v.doctor_serial_number = %s
-            GROUP BY p.patient_serial_number, p.first_name, p.last_name, p.date_of_birth, p.gender, p.created_at
+                p.total_visits,
+                p.last_visit_date,
+                (
+                    SELECT COUNT(*)
+                    FROM medications m
+                    WHERE m.patient_serial_number = p.patient_serial_number AND m.status = 'active'
+                ) AS active_medications_count
+            FROM patient_page p
             ORDER BY p.created_at DESC
-            LIMIT %s OFFSET %s
             """,
             (doctor_serial_number, limit, offset),
         )

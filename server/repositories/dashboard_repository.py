@@ -117,9 +117,13 @@ class DashboardRepository(BaseRepository):
                 d.diagnosis_name AS name,
                 COUNT(DISTINCT d.patient_serial_number) AS patients
             FROM diagnoses d
-            JOIN visits v ON d.patient_serial_number = v.patient_serial_number
-            WHERE v.doctor_serial_number = %s
-              AND d.status = 'active'
+            WHERE d.status = 'active'
+              AND EXISTS (
+                  SELECT 1
+                  FROM visits v
+                  WHERE v.patient_serial_number = d.patient_serial_number
+                    AND v.doctor_serial_number = %s
+              )
             GROUP BY d.diagnosis_name
             ORDER BY patients DESC
             LIMIT 6

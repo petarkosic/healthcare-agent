@@ -4,6 +4,12 @@ import './AIAssistant.css';
 import { AIRecommendations } from './AIRecommendations';
 import { AIMedications } from './AIMedications';
 import { AIChat } from './AIChat';
+import { ThinkingIndicator } from './ThinkingIndicator';
+import {
+	OVERVIEW_THINKING_MESSAGES,
+	RECOMMENDATIONS_THINKING_MESSAGES,
+	MEDICATIONS_THINKING_MESSAGES,
+} from './thinkingMessages';
 import { useAppDispatch, useAppSelector } from '../../../store/hooks';
 import { useMediaQuery } from '../../../hooks/useMediaQuery';
 import {
@@ -90,6 +96,17 @@ export const AIAssistant = () => {
 			: activeView === 'medications'
 				? medications
 				: null;
+
+	const actionThinking =
+		!!activeView && activeView !== 'chat' && !activeData && !overviewLoading;
+	const isThinking = overviewLoading || actionThinking;
+	const isBusy = isThinking || actionLoading;
+	const thinkingKey = overviewLoading ? 'overview' : (activeView ?? 'overview');
+	const thinkingMessages = overviewLoading
+		? OVERVIEW_THINKING_MESSAGES
+		: activeView === 'recommendations'
+			? RECOMMENDATIONS_THINKING_MESSAGES
+			: MEDICATIONS_THINKING_MESSAGES;
 
 	const handleBack = () => {
 		if (isScheduling) return;
@@ -194,7 +211,7 @@ export const AIAssistant = () => {
 
 			{open && (
 				<div className='ai-assistant__body'>
-					{activeView && (
+					{activeView && !isBusy && (
 						<span
 							className={isScheduling ? 'btn-tooltip-wrap' : undefined}
 							data-tooltip={
@@ -204,7 +221,7 @@ export const AIAssistant = () => {
 							<button
 								className='ai-back-btn'
 								onClick={handleBack}
-								disabled={actionLoading || isScheduling}
+								disabled={isScheduling}
 							>
 								&#8592; Overview
 							</button>
@@ -213,17 +230,12 @@ export const AIAssistant = () => {
 
 					{error && <p className='ai-assistant__error'>{error}</p>}
 
-					{overviewLoading && (
+					{isThinking && (
 						<div className='ai-loading'>
-							<span className='ai-spinner' />
-							<p>Analyzing patient data...</p>
-						</div>
-					)}
-
-					{activeView && activeView !== 'chat' && !activeData && !overviewLoading && (
-						<div className='ai-loading'>
-							<span className='ai-spinner' />
-							<p>Getting {activeView}...</p>
+							<ThinkingIndicator
+								key={thinkingKey}
+								messages={thinkingMessages}
+							/>
 						</div>
 					)}
 
@@ -286,12 +298,15 @@ export const AIAssistant = () => {
 					)}
 
 					{activeView === 'chat' && (
-						<div key='chat' className='ai-assistant__tab-content ai-assistant__tab-content--chat'>
+						<div
+							key='chat'
+							className='ai-assistant__tab-content ai-assistant__tab-content--chat'
+						>
 							<AIChat />
 						</div>
 					)}
 
-					{overview && activeView !== 'chat' && (
+					{overview && activeView !== 'chat' && !isBusy && (
 						<div className='ai-quick-action'>
 							<span
 								className={
@@ -306,7 +321,7 @@ export const AIAssistant = () => {
 								<button
 									type='button'
 									className={`ai-quick-action-button${activeView === 'recommendations' ? ' active' : ''}`}
-									disabled={actionLoading || isScheduling}
+									disabled={isScheduling}
 									onClick={() => handleQuickAction('recommendations')}
 								>
 									Recommendations
@@ -325,7 +340,7 @@ export const AIAssistant = () => {
 								<button
 									type='button'
 									className={`ai-quick-action-button${activeView === 'medications' ? ' active' : ''}`}
-									disabled={actionLoading || isScheduling}
+									disabled={isScheduling}
 									onClick={() => handleQuickAction('medications')}
 								>
 									Medications
@@ -334,7 +349,7 @@ export const AIAssistant = () => {
 						</div>
 					)}
 
-					{activeView !== 'chat' && (
+					{activeView !== 'chat' && !isBusy && (
 						<div className='ai-quick-action'>
 							<span className='ai-quick-action-wrap'>
 								<button

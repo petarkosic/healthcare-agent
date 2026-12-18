@@ -1,0 +1,54 @@
+.ai-thinking {
+	position: relative;
+	display: inline-block;
+	min-height: 1.2em;
+}
+
+.ai-thinking__caption {
+	display: inline-block;
+	font-size: var(--fs-base);
+	background: linear-gradient(
+		100deg,
+		var(--text-muted) 40%,
+		var(--text) 50%,
+		var(--text-muted) 60%
+	);
+	background-size: 250% 100%;
+	background-repeat: repeat;
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	color: transparent;
+	animation:
+		ai-thinking-caption-in 0.4s ease,
+		ai-thinking-text-sweep 1.6s linear infinite;
+}
+
+@keyframes ai-thinking-caption-in {
+	from {
+		opacity: 0;
+		transform: translateY(2px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes ai-thinking-text-sweep {
+	from {
+		background-position: 0% 0;
+	}
+	to {
+		background-position: -166.667% 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ai-thinking__caption {
+		animation: none;
+		background: none;
+		-webkit-text-fill-color: currentColor;
+		color: var(--text-muted);
+	}
+}

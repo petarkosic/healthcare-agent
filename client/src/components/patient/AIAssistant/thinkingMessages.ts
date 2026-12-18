@@ -1,0 +1,62 @@
+export const CHAT_THINKING_MESSAGES = [
+	'Thinking...',
+	'Checking the chart...',
+	'Reviewing recent data...',
+	'Looking at vitals and labs...',
+	'Cross-referencing medications...',
+	'Scanning visit notes...',
+	'Double-checking the details...',
+	'Putting together an answer...',
+];
+
+export const OVERVIEW_THINKING_MESSAGES = [
+	'Opening the chart...',
+	'Reading through past visits...',
+	'Pulling up the latest vitals...',
+	'Checking recent lab results...',
+	'Skimming the visit notes...',
+	'Noting active diagnoses...',
+	'Looking for anything urgent...',
+	'Spotting abnormal values...',
+	'Comparing against earlier readings...',
+	'Connecting the dots across visits...',
+	'Picking out what matters most today...',
+	'Thinking of questions worth asking...',
+	'Writing up the brief...',
+	'Almost there, polishing the summary...',
+	'Still working, a long chart takes a moment...',
+];
+
+export const RECOMMENDATIONS_THINKING_MESSAGES = [
+	'Looking at why the patient is here...',
+	'Weighing the recent trends...',
+	'Seeing what changed since the last visit...',
+	'Checking what is still unresolved...',
+	'Considering follow-up timing...',
+	'Matching findings to next steps...',
+	'Ruling out anything risky...',
+	'Making sure nothing conflicts with allergies...',
+	'Ranking what to do first...',
+	'Keeping suggestions practical...',
+	'Drafting next steps...',
+	'Tightening the wording...',
+	'Running a final safety check...',
+	'Still on it, this one takes a bit longer...',
+];
+
+export const MEDICATIONS_THINKING_MESSAGES = [
+	'Pulling the current medication list...',
+	'Reading each dose and schedule...',
+	'Checking how long each drug has been used...',
+	'Looking for overlapping therapies...',
+	'Screening for interactions...',
+	'Comparing doses with lab results...',
+	'Checking kidney and liver markers...',
+	'Cross-checking against known allergies...',
+	'Thinking about what could be adjusted...',
+	'Considering safer alternatives...',
+	'Spelling out doses and frequencies...',
+	'Writing the reasons for each change...',
+	'Verifying nothing is stopped by mistake...',
+	'Hang tight, double-checking the numbers...',
+];

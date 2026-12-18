@@ -12,6 +12,7 @@ import {
 } from '../../../store/chatSlice';
 import { ChatChart } from './ChatChart';
 import { ThinkingIndicator } from './ThinkingIndicator';
+import { CHAT_THINKING_MESSAGES } from './thinkingMessages';
 import { ChatHistory } from './ChatHistory';
 
 const HINT_POOL = [
@@ -32,17 +33,6 @@ const pickRandomHints = () =>
 // Keep in sync with MAX_MESSAGES_PER_CONVERSATION in server/routers/chat.py.
 const MAX_MESSAGES = 40;
 const CAP_WARNING_THRESHOLD = 5;
-
-const THINKING_MESSAGES = [
-	'Thinking...',
-	'Checking the chart...',
-	'Reviewing recent data...',
-	'Looking at vitals and labs...',
-	'Cross-referencing medications...',
-	'Scanning visit notes...',
-	'Double-checking the details...',
-	'Putting together an answer...',
-];
 
 export const AIChat = () => {
 	const { id: patientSerial } = useParams();
@@ -259,7 +249,7 @@ export const AIChat = () => {
 
 					{sending && (
 						<div className='ai-chat__message ai-chat__message--thinking'>
-							<ThinkingIndicator messages={THINKING_MESSAGES} />
+							<ThinkingIndicator messages={CHAT_THINKING_MESSAGES} />
 						</div>
 					)}
 

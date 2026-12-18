@@ -292,10 +292,6 @@
 	font-size: var(--fs-base);
 }
 
-.ai-loading p {
-	margin: 0;
-}
-
 .ai-spinner {
 	display: inline-block;
 	width: 24px;

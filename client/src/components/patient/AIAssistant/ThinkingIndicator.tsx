@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import './ThinkingIndicator.css';
 
 const shuffled = <T,>(items: T[]): T[] => {
 	const copy = [...items];
@@ -32,8 +33,8 @@ export const ThinkingIndicator = ({ messages, intervalMs = 3200 }: Props) => {
 	}, [order.length, intervalMs]);
 
 	return (
-		<span className='ai-chat__thinking' role='status'>
-			<span key={index} className='ai-chat__thinking-caption'>
+		<span className='ai-thinking' role='status'>
+			<span key={index} className='ai-thinking__caption'>
 				{order[index]}
 			</span>
 		</span>

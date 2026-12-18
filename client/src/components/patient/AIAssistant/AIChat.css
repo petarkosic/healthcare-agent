@@ -128,61 +128,6 @@
 	r: 4;
 }
 
-.ai-chat__thinking {
-	position: relative;
-	display: inline-block;
-	min-height: 1.2em;
-}
-
-.ai-chat__thinking-caption {
-	display: inline-block;
-	font-size: var(--fs-base);
-	background: linear-gradient(
-		100deg,
-		var(--text-muted) 40%,
-		var(--text) 50%,
-		var(--text-muted) 60%
-	);
-	background-size: 250% 100%;
-	background-repeat: repeat;
-	background-clip: text;
-	-webkit-background-clip: text;
-	-webkit-text-fill-color: transparent;
-	color: transparent;
-	animation:
-		ai-chat-caption-in 0.4s ease,
-		ai-chat-text-sweep 1.6s linear infinite;
-}
-
-@keyframes ai-chat-caption-in {
-	from {
-		opacity: 0;
-		transform: translateY(2px);
-	}
-	to {
-		opacity: 1;
-		transform: translateY(0);
-	}
-}
-
-@keyframes ai-chat-text-sweep {
-	from {
-		background-position: 0% 0;
-	}
-	to {
-		background-position: -166.667% 0;
-	}
-}
-
-@media (prefers-reduced-motion: reduce) {
-	.ai-chat__thinking-caption {
-		animation: none;
-		background: none;
-		-webkit-text-fill-color: currentColor;
-		color: var(--text-muted);
-	}
-}
-
 .ai-chat__header {
 	display: flex;
 	align-items: center;

@@ -6,6 +6,7 @@ import { ThemeToggle } from '../../components/ThemeToggle/ThemeToggle';
 import { BrandMark } from '../../components/landing/ArrowIcon';
 import { Hero } from '../../components/landing/Hero';
 import { HonestyBand } from '../../components/landing/HonestyBand';
+import { FeatureShowcase } from '../../components/landing/FeatureShowcase';
 import { FeatureRows } from '../../components/landing/FeatureRows';
 import { HowItWorks } from '../../components/landing/HowItWorks';
 import { Capabilities } from '../../components/landing/Capabilities';
@@ -39,6 +40,7 @@ const LandingPage = () => {
 
 			<Hero onSignIn={signIn} />
 			<HonestyBand />
+			<FeatureShowcase />
 			<FeatureRows />
 			<HowItWorks />
 			<Capabilities />

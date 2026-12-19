@@ -80,11 +80,11 @@ export const Hero = ({ onSignIn }: HeroProps) => {
 								<div className='lp-shot-card'>
 									<div className='lp-shot-alert'>
 										<span className='lp-shot-badge'>Critical</span>
-										Potassium 5.3 mmol/L &middot; Eleanor Whitfield
+										Potassium 5.3 mmol/L
 									</div>
 									<div className='lp-shot-alert'>
 										<span className='lp-shot-badge'>Critical</span>
-										Troponin I 0.90 ng/mL &middot; Harold Baines
+										Troponin I 0.90 ng/mL
 									</div>
 									<div className='lp-shot-line' style={{ width: '75%' }} />
 								</div>

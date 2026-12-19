@@ -618,10 +618,6 @@
 	gap: 8px;
 }
 
-.lp-cm--full {
-	grid-column: 1 / -1;
-}
-
 .lp-cm-t {
 	font-size: 9.5px;
 	font-weight: var(--fw-semibold);
@@ -726,6 +722,220 @@
 	font-size: 11.5px;
 	color: var(--text-faint);
 	margin-top: 3px;
+}
+
+/* recommendations mock */
+.lp-mm-act--high {
+	background: var(--danger-wash);
+	color: var(--danger);
+}
+
+.lp-mm-act--med {
+	background: var(--accent-wash);
+	color: var(--accent-ink);
+}
+
+.lp-mm-act--low {
+	background: var(--ok-wash);
+	color: var(--ok);
+}
+
+.lp-rec-follow {
+	display: inline-flex;
+	margin-top: 8px;
+	padding: 3px 8px;
+	border: 1px solid var(--border-strong);
+	border-radius: var(--radius-xs);
+	font-size: 10.5px;
+	font-weight: var(--fw-medium);
+	color: var(--accent-ink);
+}
+
+/* chat mock */
+.lp-chat-b {
+	padding: 15px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.lp-chat-u {
+	align-self: flex-end;
+	max-width: 85%;
+	padding: 8px 11px;
+	border-radius: 12px 12px 3px 12px;
+	background: var(--accent);
+	color: #fff;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.lp-chat-a {
+	align-self: flex-start;
+	max-width: 95%;
+	padding: 9px 11px;
+	border: 1px solid var(--border);
+	border-radius: 12px 12px 12px 3px;
+	background: var(--surface-2);
+	color: var(--text);
+	font-size: 12px;
+	line-height: 1.55;
+}
+
+.lp-chat-a svg {
+	display: block;
+	width: 100%;
+	height: 56px;
+	margin-top: 8px;
+}
+
+.lp-chat-a polyline {
+	fill: none;
+	stroke: var(--accent);
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.lp-chat-a circle {
+	fill: var(--accent);
+}
+
+.lp-chat-src {
+	display: block;
+	margin-top: 6px;
+	font-size: 10.5px;
+	color: var(--text-faint);
+}
+
+.lp-chat-in {
+	margin: 0 15px 15px;
+	padding: 9px 11px;
+	border: 1px solid var(--border-strong);
+	border-radius: var(--radius-sm);
+	font-size: 12px;
+	color: var(--text-faint);
+}
+
+/* feature showcase (auto-advancing tabs) */
+.lp-show-tabs {
+	max-width: 1160px;
+	margin: 0 auto 44px;
+	padding: 0 40px;
+	display: flex;
+	gap: 14px;
+}
+
+.lp-show-tab {
+	flex: 1;
+	min-width: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	font: inherit;
+	text-align: left;
+	cursor: pointer;
+	color: var(--text-faint);
+}
+
+.lp-show-tab[data-state='active'] {
+	color: var(--text);
+}
+
+.lp-show-tab:hover {
+	color: var(--text);
+}
+
+.lp-show-tab:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 4px;
+	border-radius: var(--radius-xs);
+}
+
+.lp-show-tab-label {
+	display: block;
+	padding-bottom: 10px;
+	font-size: 13.5px;
+	font-weight: var(--fw-semibold);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.lp-show-bar {
+	display: block;
+	height: 3px;
+	border-radius: var(--radius-pill);
+	background: var(--border);
+	overflow: hidden;
+}
+
+.lp-show-bar i {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: var(--accent);
+}
+
+.lp-show-bar i[data-state='done'] {
+	width: 100%;
+	background: var(--text);
+}
+
+.lp-show-bar i[data-state='active'] {
+	animation: lp-show-fill var(--stage-ms) linear forwards;
+}
+
+.lp-show-tabs[data-paused='true'] .lp-show-bar i[data-state='active'] {
+	animation-play-state: paused;
+}
+
+@keyframes lp-show-fill {
+	from {
+		width: 0;
+	}
+	to {
+		width: 100%;
+	}
+}
+
+/* every stage shares one grid cell so the section height never jumps */
+.lp-show-stages {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.lp-show-stage {
+	grid-area: 1 / 1;
+	width: 100%;
+	visibility: hidden;
+}
+
+.lp-show-stage[data-active='true'] {
+	visibility: visible;
+	animation: lp-show-in 0.45s ease both;
+}
+
+@keyframes lp-show-in {
+	from {
+		opacity: 0;
+		transform: translateY(8px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lp-show-stage[data-active='true'] {
+		animation: none;
+	}
+
+	.lp-show-bar i[data-state='active'] {
+		animation: none;
+		width: 100%;
+	}
 }
 
 /* --- how it works --- */
@@ -1021,10 +1231,20 @@
 	.lp-wrap,
 	.lp-hero-grid,
 	.lp-feat-grid,
+	.lp-show-tabs,
 	.lp-steps,
 	.lp-cap-grid {
 		padding-left: 20px;
 		padding-right: 20px;
+	}
+
+	.lp-show-tabs {
+		gap: 8px;
+		margin-bottom: 32px;
+	}
+
+	.lp-show-tab-label {
+		font-size: 12px;
 	}
 
 	.lp-hero {
